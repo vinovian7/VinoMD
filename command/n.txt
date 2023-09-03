@@ -1,0 +1,53 @@
+const fs = require("fs");
+const petik = '```'
+let setting = JSON.parse(fs.readFileSync('./config.json'))
+const { getLimit, getBalance, cekGLimit } = require("../lib/limit")
+
+
+function toCommas(x) {
+    x = x.toString()
+    var pattern = /(-?\d+)(\d{3})/;
+     while (pattern.test(x))
+       x = x.replace(pattern, "$1,$2");
+    return x;
+}
+
+exports.allMenu = (role, ucapanWaktu, pushname, mundur, upload, download, ownerName, botName, jam, tanggal, runtime, isCreator, isPremium, sender, limitCount, limit, gcount, glimit, balance, prefix) => {
+    return`${ucapanWaktu} ${pushname !== undefined ? pushname : 'Kak'}
+
+Hitung Mundur Idul Fitri 🌙 
+${mundur}
+
+*STATISTICS*
+ • Upload : ${upload}
+ • Downloads : ${download}
+
+*BOT INFO*
+ • Creator : ${ownerName}
+ • Bot Name : ${botName}
+ • Time : ${jam}
+ • Date : ${tanggal(new Date())}
+ • Runtime : ${runtime(process.uptime())}
+
+*USER INFO*
+ • Name : ${pushname !== undefined ? pushname : '-'}
+ • Status : ${isCreator ? 'Owner' : isPremium ? 'Premium' : 'Free'}
+ • Limit : ${isCreator ? 'Unlimited' : isPremium ? 'Unlimited' : getLimit(sender, limitCount, limit)}
+ • Limit Game : ${isCreator ? 'Unlimited' : cekGLimit(sender, gcount, glimit)}
+ • Balance : ${getBalance(sender, balance)}
+ • Role : ${role}
+ 
+
+ 
+
+
+*
+`
+}
+
+exports.donate = (pushname, ownerNumber) => {
+    return`Contact  Owner:
+wa.me/${ownerNumber} (Owner)`
+}
+
+exports.sewanya = `Untuk List Sewa ubah sendiri di folder command, file help.js 👌 baris ke 521`
