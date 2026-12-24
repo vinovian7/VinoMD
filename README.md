@@ -266,7 +266,7 @@ Salin `config.example.json` menjadi `config.json`. File ini **khusus** mengatur 
   - `grammy` — framework Bot API Telegram
   - `discord.js` — library Discord API v10
   - `lowdb`, `axios`, `cheerio`, `sharp`, `@napi-rs/canvas`, `fluent-ffmpeg`, `wa-sticker-formatter`, `tesseract.js`, `yt-search`, dan seluruh library open-source yang tercantum di `package.json`.
-- **Lisensi proyek**: **ISC** (sesuai `package.json`).
+- **Lisensi proyek**: **MIT** (sesuai `package.json`).
 
 ---
 
