@@ -4,24 +4,24 @@ import * as ownerPremiumDb from "./src/lib/vino-premium-db.js";
 //  utamakan baca object config sampai bawah
 const config = {
   info: {
-    website: "https://haidar-studio.my.id",
-    grupwa: "https://chat.whatsapp.com/xxxx",
+    website: "https://example.com",
+    grupwa: "https://chat.whatsapp.com/XXXXXXXXXXXXXXXXXXXXXX",
   },
 
   owner: {
-    name: "vinovian7", // Nama owner
-    number: ["6283170305015"], // Format: 628xxx (tanpa + atau 0)
+    name: "Nama Owner", // Nama owner
+    number: ["62812xxxxxxxx"], // Format: 628xxx (tanpa + atau 0)
   },
 
   session: {
-    pairingNumber: "6285246930276", // Nomor WA yang akan di-pair, ini penting
+    pairingNumber: "62812xxxxxxxx", // Nomor WA yang akan di-pair, ini penting
     usePairingCode: true, // true = Pairing Code, false = QR Code
   },
 
   bot: {
     name: "WeixiMD", // Nama bot
     version: "1.1.0", // Versi bot
-    developer: "vinovian7", // Nama developer
+    developer: "Nama Developer", // Nama developer
   },
 
   assets: {
@@ -39,7 +39,7 @@ const config = {
     "vino-winner": "./assets/image/vino-winner.jpg",
     "vemzooo": "./assets/image/vemzooo.jpg",
     "vino2": "./assets/image/vino2.jpg",
-        "vino": "./assets/image/vemzooo.jpg",
+    "vino": "./assets/image/vemzooo.jpg",
     "vino3": "./assets/image/vino3.jpg",
     "pp-kosong": "./assets/image/pp-kosong.jpg",
     "vino-mp4": "./assets/video/vino-mp4.mp4",
@@ -64,18 +64,18 @@ const config = {
   payment: {
     qrisUrl: "",
     methods: [
-      { name: "Dana", number: "", holder: "" },
-      { name: "GoPay", number: "", holder: "" },
-      { name: "OVO", number: "", holder: "" },
-      { name: "ShopeePay", number: "", holder: "" },
+      { name: "Dana", number: "08xxxxxxxxxx", holder: "Nama Owner" },
+      { name: "GoPay", number: "08xxxxxxxxxx", holder: "Nama Owner" },
+      { name: "OVO", number: "08xxxxxxxxxx", holder: "Nama Owner" },
+      { name: "ShopeePay", number: "08xxxxxxxxxx", holder: "Nama Owner" },
     ],
     banks: [],
-    customText: "https://imgdrop.web.id/KodpV.webp",
+    customText: "https://example.com/qris.webp",
   },
 
   donasi: {
     payment: [
-      { name: "Dana", number: "088219838278", holder: "Nama Owner" },
+      { name: "Dana", number: "08xxxxxxxxxx", holder: "Nama Owner" },
       { name: "GoPay", number: "08xxxxxxxxxx", holder: "Nama Owner" },
       { name: "OVO", number: "08xxxxxxxxxx", holder: "Nama Owner" },
     ],
@@ -89,7 +89,7 @@ const config = {
       "Fitur baru lebih cepat",
       "Priority support",
     ],
-    qris: "https://imgdrop.web.id/KodpV.webp",
+    qris: "https://example.com/qris.webp",
   },
 
   energi: {
@@ -101,35 +101,35 @@ const config = {
 
   sticker: {
     packname: "WeixiMD", // Nama pack sticker
-    author: "vino", // Author sticker
+    author: "Nama Owner", // Author sticker
   },
 
   saluran: {
-    id: "120363405683815121@newsletter", // ID saluran (contoh: 120363xxx@newsletter)                          // ID saluran (contoh: 120363xxx@newsletter)
-    name: "Join saluran resmi vino", // Nama saluran
-    link: "https://whatsapp.com/channel/0029VbCFebx5vKAE6kYKbm12", // Link saluran
+    id: "120363xxxxxxxxxxxx@newsletter", // ID saluran (contoh: 120363xxx@newsletter)
+    name: "Join saluran resmi", // Nama saluran
+    link: "https://whatsapp.com/channel/XXXXXXXXXXXXXXXXXXXXXX", // Link saluran
   },
 
   groupProtection: {
-    antilink: "⚠ *Antilink* — @%user% mengirim link.\nPesan dihapus.",
-    antilinkKick: "⚠ *Antilink* — @%user% di-kick karena mengirim link.",
-    antilinkGc: "⚠ *Antilink WA* — @%user% mengirim link WA.\nPesan dihapus.",
+    antilink: "⚠ *Antilink* - @%user% mengirim link.\nPesan dihapus.",
+    antilinkKick: "⚠ *Antilink* - @%user% di-kick karena mengirim link.",
+    antilinkGc: "⚠ *Antilink WA* - @%user% mengirim link WA.\nPesan dihapus.",
     antilinkGcKick:
-      "⚠ *Antilink WA* — @%user% di-kick karena mengirim link WA.",
-    antilinkAll: "⚠ *Antilink* — @%user% mengirim link.\nPesan dihapus.",
-    antilinkAllKick: "⚠ *Antilink* — @%user% di-kick karena mengirim link.",
-    antitagsw: "⚠ *AntiTagSW* — Tag status dari @%user% dihapus.",
-    antiviewonce: "👁️ *ViewOnce* — Dari @%user%",
-    antiremove: "🗑️ *AntiDelete* — @%user% menghapus pesan:",
-    antiswgc: "⚠ *AntiSWGC* — Gak ada sw grup sw grup @%user%",
-    antihidetag: "⚠ *AntiHidetag* — Hidetag dari @%user% dihapus.",
+      "⚠ *Antilink WA* - @%user% di-kick karena mengirim link WA.",
+    antilinkAll: "⚠ *Antilink* - @%user% mengirim link.\nPesan dihapus.",
+    antilinkAllKick: "⚠ *Antilink* - @%user% di-kick karena mengirim link.",
+    antitagsw: "⚠ *AntiTagSW* - Tag status dari @%user% dihapus.",
+    antiviewonce: "👁️ *ViewOnce* - Dari @%user%",
+    antiremove: "🗑️ *AntiDelete* - @%user% menghapus pesan:",
+    antiswgc: "⚠ *AntiSWGC* - Gak ada sw grup sw grup @%user%",
+    antihidetag: "⚠ *AntiHidetag* - Hidetag dari @%user% dihapus.",
     antitoxicWarn:
       "⚠ @%user% berkata kasar.\nPeringatan ke %warn% dari %max%, pelanggaran berikutnya bisa di-%method%.",
     antitoxicAction: "🚫 @%user% di-%method% karena toxic. (%warn%/%max%)",
-    antidocument: "⚠ *AntiDocument* — Dokumen dari @%user% dihapus.",
-    antisticker: "⚠ *AntiSticker* — Sticker dari @%user% dihapus.",
-    antimedia: "⚠ *AntiMedia* — Media dari @%user% dihapus.",
-    antibot: "🤖 *AntiBot* — @%user% terdeteksi sebagai bot dan di-kick.",
+    antidocument: "⚠ *AntiDocument* - Dokumen dari @%user% dihapus.",
+    antisticker: "⚠ *AntiSticker* - Sticker dari @%user% dihapus.",
+    antimedia: "⚠ *AntiMedia* - Media dari @%user% dihapus.",
+    antibot: "🤖 *AntiBot* - @%user% terdeteksi sebagai bot dan di-kick.",
     notAdmin: "⚠ Bot bukan admin, tidak bisa menghapus pesan.",
   },
 
@@ -172,10 +172,10 @@ const config = {
 
     groupOnly: "👥 *Group Only!* Fitur ini hanya bisa digunakan di dalam grup.",
     privateOnly:
-      "� *Private Only!* Fitur ini hanya bisa digunakan di chat pribadi bot.",
+      "🔒 *Private Only!* Fitur ini hanya bisa digunakan di chat pribadi bot.",
 
     adminOnly:
-      "�️ *Admin Only!* Kamu harus jadi Admin grup untuk pakai fitur ini.",
+      "👑 *Admin Only!* Kamu harus jadi Admin grup untuk pakai fitur ini.",
     botAdminOnly:
       "🤖 *Bot Bukan Admin!* Jadikan bot sebagai Admin grup dulu biar bisa kerja.",
 
@@ -207,41 +207,41 @@ const config = {
   // bisa dikosongin
   pterodactyl: {
     server1: {
-      domain: "",
-      apikey: "",
-      capikey: "",
+      domain: "https://panel.example.com",
+      apikey: "ISI_APIKEY_PTERODACTYL",
+      capikey: "ISI_CAPIKEY_PTERODACTYL",
       egg: "15",
       nestid: "5",
       location: "1",
     },
     server2: {
-      domain: "",
-      apikey: "",
-      capikey: "",
+      domain: "https://panel.example.com",
+      apikey: "ISI_APIKEY_PTERODACTYL",
+      capikey: "ISI_CAPIKEY_PTERODACTYL",
       egg: "15",
       nestid: "5",
       location: "1",
     },
     server3: {
-      domain: "",
-      apikey: "",
-      capikey: "",
+      domain: "https://panel.example.com",
+      apikey: "ISI_APIKEY_PTERODACTYL",
+      capikey: "ISI_CAPIKEY_PTERODACTYL",
       egg: "15",
       nestid: "5",
       location: "1",
     },
     server4: {
-      domain: "",
-      apikey: "",
-      capikey: "",
+      domain: "https://panel.example.com",
+      apikey: "ISI_APIKEY_PTERODACTYL",
+      capikey: "ISI_CAPIKEY_PTERODACTYL",
       egg: "15",
       nestid: "5",
       location: "1",
     },
     server5: {
-      domain: "",
-      apikey: "",
-      capikey: "",
+      domain: "https://panel.example.com",
+      apikey: "ISI_APIKEY_PTERODACTYL",
+      capikey: "ISI_CAPIKEY_PTERODACTYL",
       egg: "15",
       nestid: "5",
       location: "1",
@@ -249,16 +249,15 @@ const config = {
   },
 
   digitalocean: {
-    token: "",
+    token: "ISI_TOKEN_DIGITALOCEAN",
     region: "sgp1",
     sellers: [],
     ownerPanels: [],
   },
 
-
   // NOTE: kalau mau command "autoai" nya berfungsi, ini gak wajib di isi yak
   // ambil apikey di: https://aistudio.google.com/apikey
-  geminiApiKey: "",
+  geminiApiKey: "ISI_APIKEY_GEMINI",
 
   autoaiPersonas: {
     Bell409: `- Nama kamu adalah Bella Clarissa, lebih suka dipanggil Bella.
@@ -275,19 +274,19 @@ const config = {
   //  APIkey
   APIkey: {
     // kalian bisa daftar di https://api.lolhuman.xyz, lalu ambil apikeynya
-    lolhuman: "APIKey-Milik-Bot-OurinMD(zann,HyuuSATANN,Keisya,Danzz)",
+    lolhuman: "ISI_APIKEY_LOLHUMAN",
     // kalian bisa daftar di https://api.neoxr.eu, lalu ambil apikeynya
-    neoxr: "Milik-OurinMD",
-    fgsi: "fgsiapi-20c1605c-6d",
-    google: "AIzaSyAS-KiW0SrwiYKwexeBcGPijBVHFg2R_vo",
-    groq: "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", // API Key Groq untuk fitur transkrip (gratis di console.groq.com)
-    betabotz: "Btz-67YfP",
+    neoxr: "ISI_APIKEY_NEOXR",
+    fgsi: "ISI_APIKEY_FGSI",
+    google: "ISI_APIKEY_GOOGLE",
+    groq: "ISI_APIKEY_GROQ", // API Key Groq untuk fitur transkrip (gratis di console.groq.com)
+    betabotz: "ISI_APIKEY_BETABOTZ",
     // kalian bisa daftar di https://covenant.sbs, dan ambil apikeynya
-    covenant: "cov_live_bb660c9e5f735e46d808b7ae362914cfe35c2936739ee2b2",
-    onlym: "ONLym-783d29",
-    obscura: "obs-byOn9RVGMzvPXZQTsP9W",
-    firefly: "OurinNextGen",
-    cuki: "cuki-x"
+    covenant: "ISI_APIKEY_COVENANT",
+    onlym: "ISI_APIKEY_ONLYM",
+    obscura: "ISI_APIKEY_OBSCURA",
+    firefly: "ISI_APIKEY_FIREFLY",
+    cuki: "ISI_APIKEY_CUKI"
   },
 };
 
