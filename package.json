@@ -19,7 +19,7 @@
     "plugin"
   ],
   "author": "vinovian7",
-  "license": "ISC",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=20.0.0"
