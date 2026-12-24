@@ -1,0 +1,302 @@
+{
+  "daftar": {
+    "description": "Daftar sebagai user bot dan buat profil virtual.",
+    "usage": ".daftar",
+    "examples": [".daftar"],
+    "alias": ["register", "reg"]
+  },
+  "addbalance": {
+    "description": "Owner memberi atau mengurangi balance virtual user.",
+    "usage": ".addbalance <jumlah> @user",
+    "examples": [".addbalance 100000 @6281234567890", ".addbalance -10000 @6281234567890"],
+    "alias": ["givebalance", "setbalance", "setsaldo"]
+  },
+  "addmybalance": {
+    "description": "User plan Pro menambahkan balance virtual ke saldo sendiri.",
+    "usage": ".addmybalance <jumlah>",
+    "examples": [".addmybalance 100000"],
+    "alias": ["claimbalance", "probalance"]
+  },
+  "balance": {
+    "description": "Melihat saldo balance virtual milik sendiri.",
+    "usage": ".balance",
+    "examples": [".balance"],
+    "alias": ["saldo", "bal"]
+  },
+  "weather": {
+    "description": "Melihat cuaca terkini berdasarkan nama kota.",
+    "usage": ".weather <nama kota>",
+    "examples": [".weather Jakarta"],
+    "alias": ["cuaca"]
+  },
+  "sticker": {
+    "description": "Membuat sticker dari gambar/video; reply audio agar audio dikirim terpisah bersama sticker.",
+    "usage": ".sticker [opsi]",
+    "examples": [".sticker", ".sticker --crop"],
+    "alias": ["s", "stiker", "stickergif"]
+  },
+  "news": {
+    "description": "Membuka berita terkini dari sumber yang tersedia.",
+    "usage": ".news [sumber]",
+    "examples": [".news", ".news cnn"],
+    "alias": ["berita"]
+  },
+  "alive": {
+    "description": "Memeriksa apakah bot aktif.",
+    "usage": ".alive",
+    "examples": [".alive"],
+    "alias": []
+  },
+  "slot": {
+    "description": "Memutar mesin slot dengan taruhan balance.",
+    "usage": ".slot <taruhan>",
+    "examples": [".slot 100"],
+    "alias": ["slots"]
+  },
+  "flip": {
+    "description": "Menebak sisi koin head atau tail.",
+    "usage": ".flip <head|tail> <taruhan>",
+    "examples": [".flip head 100", ".flip tail 500"],
+    "alias": ["coinflip", "cf"]
+  },
+  "dice": {
+    "description": "Memilih hasil dadu over atau under terhadap target.",
+    "usage": ".dice <over|under> <target> <taruhan>",
+    "examples": [".dice over 60 100", ".dice under 40 250"],
+    "alias": []
+  },
+  "diceduel": {
+    "description": "Mengadu lemparan dadu satu lawan satu melawan bot.",
+    "usage": ".diceduel <taruhan>",
+    "examples": [".diceduel 500"],
+    "alias": []
+  },
+  "sicbo": {
+    "description": "Menebak besar atau kecil dari tiga dadu Sic Bo.",
+    "usage": ".sicbo <besar|kecil> <taruhan>",
+    "examples": [".sicbo besar 200", ".sicbo kecil 300"],
+    "alias": []
+  },
+  "roulette": {
+    "description": "Memasang taruhan roulette berdasarkan angka atau warna.",
+    "usage": ".roulette <angka|merah|hitam> <taruhan>",
+    "examples": [".roulette 17 100", ".roulette merah 250"],
+    "alias": []
+  },
+  "baccarat": {
+    "description": "Menebak sisi Player, Banker, atau Tie dalam Baccarat.",
+    "usage": ".baccarat <player|banker|tie> <taruhan>",
+    "examples": [".baccarat player 100", ".baccarat banker 200"],
+    "alias": []
+  },
+  "dragontiger": {
+    "description": "Menebak kartu Dragon, Tiger, atau Tie.",
+    "usage": ".dragontiger <dragon|tiger|tie> <taruhan>",
+    "examples": [".dragontiger dragon 100"],
+    "alias": []
+  },
+  "rps": {
+    "description": "Bermain batu-gunting-kertas melawan bot.",
+    "usage": ".rps <batu|gunting|kertas> <taruhan>",
+    "examples": [".rps batu 100", ".rps kertas 500"],
+    "alias": ["suit"]
+  },
+  "wheel": {
+    "description": "Memutar roda pengali balance virtual.",
+    "usage": ".wheel <taruhan>",
+    "examples": [".wheel 100"],
+    "alias": []
+  },
+  "limbo": {
+    "description": "Menebak apakah multiplier acak mencapai target.",
+    "usage": ".limbo <target-x> <taruhan>",
+    "examples": [".limbo 2.5 100", ".limbo 10 50"],
+    "alias": []
+  },
+  "plinko": {
+    "description": "Menjatuhkan bola Plinko sesuai jalur pilihan.",
+    "usage": ".plinko <k/b-kombinasi> <taruhan>",
+    "examples": [".plinko k-k-k 100", ".plinko b-k-b 250"],
+    "alias": []
+  },
+  "oddeven": {
+    "description": "Menebak angka acak sebagai ganjil atau genap.",
+    "usage": ".oddeven <ganjil|genap> <taruhan>",
+    "examples": [".oddeven ganjil 100"],
+    "alias": ["ganjilgenap"]
+  },
+  "numberguess": {
+    "description": "Menebak satu angka dari rentang 1 sampai 50.",
+    "usage": ".numberguess <angka> <taruhan>",
+    "examples": [".numberguess 25 100"],
+    "alias": ["tebakangka"]
+  },
+  "mysterybox": {
+    "description": "Membeli kotak misterius berisi rugi, modal, atau jackpot.",
+    "usage": ".mysterybox <taruhan>",
+    "examples": [".mysterybox 100"],
+    "alias": []
+  },
+  "bj": {
+    "description": "Memulai sesi Blackjack melawan bot.",
+    "usage": ".bj <taruhan>",
+    "examples": [".bj 100"],
+    "alias": ["blackjack"]
+  },
+  "hit": {
+    "description": "Menambah kartu pada sesi Blackjack aktif.",
+    "usage": ".hit",
+    "examples": [".hit"],
+    "alias": []
+  },
+  "stand": {
+    "description": "Mengakhiri giliran dan membandingkan kartu Blackjack.",
+    "usage": ".stand",
+    "examples": [".stand"],
+    "alias": []
+  },
+  "double": {
+    "description": "Menggandakan taruhan Blackjack lalu menarik satu kartu akhir.",
+    "usage": ".double",
+    "examples": [".double"],
+    "alias": []
+  },
+  "mines": {
+    "description": "Memulai grid Mines dengan taruhan virtual.",
+    "usage": ".mines <taruhan>",
+    "examples": [".mines 100"],
+    "alias": ["ranjau"]
+  },
+  "buka": {
+    "description": "Membuka satu kotak pada sesi Mines aktif.",
+    "usage": ".buka <1-25>",
+    "examples": [".buka 12"],
+    "alias": []
+  },
+  "cashout": {
+    "description": "Mengambil hasil aman dari sesi Mines atau Hi-Lo.",
+    "usage": ".cashout",
+    "examples": [".cashout"],
+    "alias": []
+  },
+  "hilo": {
+    "description": "Memulai sesi tebakan kartu High-Low.",
+    "usage": ".hilo <taruhan>",
+    "examples": [".hilo 100"],
+    "alias": ["highlow"]
+  },
+  "hi": {
+    "description": "Menebak kartu berikutnya lebih tinggi pada sesi Hi-Lo.",
+    "usage": ".hi",
+    "examples": [".hi"],
+    "alias": []
+  },
+  "lo": {
+    "description": "Menebak kartu berikutnya lebih rendah pada sesi Hi-Lo.",
+    "usage": ".lo",
+    "examples": [".lo"],
+    "alias": []
+  },
+  "life": {
+    "description": "Simulasi kehidupan RPG: bertani, ternak, karir, crafting, properti, dan survival.",
+    "usage": ".life <subcommand> [nilai]",
+    "examples": [".life status", ".life tanam padi", ".life ternak ayam", ".life kerja programmer"],
+    "alias": ["rpglife", "hidup", "lifestatus", "survival"]
+  },
+  "war": {
+    "description": "Sistem pertarungan virtual dengan arsenal, armor, stamina, amunisi, cover, dan duel.",
+    "usage": ".war <subcommand> [nilai]",
+    "examples": [".war katalog", ".war beli pistol", ".war duel @6281234567890 katana", ".attack"],
+    "alias": ["battle", "combat", "warfight", "arsenal", "attack", "reload", "cover", "equip"]
+  },
+  "duel": {
+    "description": "Menantang user lain ke duel PvP dengan senjata.",
+    "usage": ".duel @user <senjata>",
+    "examples": [".duel @6281234567890 katana", ".duel @6281234567890 pistol"],
+    "alias": ["pvp", "fight"]
+  },
+  "leaderboard": {
+    "description": "Menampilkan peringkat balance atau koin teratas.",
+    "usage": ".leaderboard",
+    "examples": [".leaderboard"],
+    "alias": ["topbalance", "topbal"]
+  },
+  "dailybalance": {
+    "description": "Mengklaim bonus balance harian dan streak.",
+    "usage": ".dailybalance",
+    "examples": [".dailybalance"],
+    "alias": ["dailycoin", "bonus"]
+  },
+  "workcoin": {
+    "description": "Mendapatkan balance virtual dengan kerja singkat.",
+    "usage": ".workcoin",
+    "examples": [".workcoin"],
+    "alias": ["begcoin", "kerja"]
+  },
+  "transfercoin": {
+    "description": "Mengirim balance virtual ke user lain.",
+    "usage": ".transfercoin <jumlah> @user",
+    "examples": [".transfercoin 500 @6281234567890"],
+    "alias": ["giftcoin", "tfcoin"]
+  },
+  "listprefix": {
+    "description": "Menampilkan daftar prefix yang aktif.",
+    "usage": ".listprefix",
+    "examples": [".listprefix"],
+    "alias": ["multiprefix"]
+  },
+  "addprefix": {
+    "description": "Menambah satu prefix baru untuk command.",
+    "usage": ".addprefix <prefix>",
+    "examples": [".addprefix =", ".addprefix ~"],
+    "alias": ["gantiprefix", "setprefix"]
+  },
+  "delprefix": {
+    "description": "Menghapus satu prefix yang terdaftar.",
+    "usage": ".delprefix <prefix>",
+    "examples": [".delprefix !", ".delprefix /"],
+    "alias": []
+  },
+  "allsymbol": {
+    "description": "Mengaktifkan atau menonaktifkan semua simbol awalan command.",
+    "usage": ".allsymbol <on|off>",
+    "examples": [".allsymbol on", ".allsymbol off"],
+    "alias": []
+  },
+  "noprefix": {
+    "description": "Mengaktifkan atau menonaktifkan command langsung tanpa prefix.",
+    "usage": ".noprefix <on|off>",
+    "examples": [".noprefix on", ".noprefix off"],
+    "alias": []
+  },
+  "help": {
+    "description": "Menampilkan deskripsi, cara pakai, dan contoh untuk satu command.",
+    "usage": ".help <command>",
+    "examples": [".help war", ".help life", ".help noprefix"],
+    "alias": ["bantuan", "panduan", "commandhelp"]
+  },
+  "plan": {
+    "description": "Melihat plan akun, pemakaian, dan sisa kuota main harian.",
+    "usage": ".plan",
+    "examples": [".plan"],
+    "alias": ["paket", "kuota"]
+  },
+  "setplan": {
+    "description": "Owner menetapkan plan free, plus, atau pro untuk user.",
+    "usage": ".setplan @user <free|plus|pro>",
+    "examples": [".setplan @user plus", ".setplan @user pro"],
+    "alias": ["planuser", "ubahplan"]
+  },
+  "mainmenu": {
+    "description": "Melihat katalog gabungan fitur main non-game, seperti downloader, sticker, grup, dan utilitas.",
+    "usage": ".mainmenu [halaman]",
+    "examples": [".mainmenu", ".mainmenu 2"],
+    "alias": ["featuremenu", "fiturutama"]
+  },
+  "gamemenu": {
+    "description": "Melihat katalog game, RPG, dan battle.",
+    "usage": ".gamemenu [halaman]",
+    "examples": [".gamemenu", ".gamemenu 2"],
+    "alias": ["menugame", "gamefeatures"]
+  }
+}

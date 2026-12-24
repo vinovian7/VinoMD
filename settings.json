@@ -1,0 +1,48 @@
+{
+  "login": {
+    "method": "pairing",
+    "customPairingCode": "",
+    "printQRSmall": true
+  },
+  "prefix": {
+    "multiPrefix": true,
+    "allSymbols": true,
+    "prefixes": [
+      ".",
+      "!",
+      "/",
+      "#",
+      "$",
+      "?",
+      "~",
+      "+",
+      "-",
+      "*",
+      "%",
+      "&",
+      "@",
+      "^",
+      ":",
+      ";",
+      "|",
+      "\\",
+      "_"
+    ],
+    "noPrefix": true
+  },
+  "typo": {
+    "enabled": true,
+    "maxResults": 3,
+    "minSimilarity": 0.55,
+    "maxDistance": 3,
+    "suggestOnNoPrefix": true,
+    "noPrefixMinSimilarity": 0.78
+  },
+  "bot": {
+    "name": "WeixiMD",
+    "version": "1.1.0",
+    "developer": "vinovian7",
+    "mode": "public",
+    "theme": "fungame"
+  }
+}

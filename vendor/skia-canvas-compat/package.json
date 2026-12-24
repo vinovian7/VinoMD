@@ -1,0 +1,7 @@
+{
+  "name": "skia-canvas",
+  "version": "0.0.0-termux-compat",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {}
+}

@@ -1,0 +1,1765 @@
+========================================================================
+           DAFTAR LENGKAP COMMAND & PLUGIN BOT WHATSAPP
+========================================================================
+Total File Plugin : 818 plugin (+ 3 case commands di case/vino.js)
+Total Command     : 989 command utama
+Total Alias       : 1882 alias
+Prefix            : Multi-simbol (. ! / # $ ? dll.) atau langsung ketik command (tanpa prefix)
+========================================================================
+
+[AI] (45 item)
+------------------------------------------------------------------------
+1. .ai | Alias: .ai4chat, .gemini
+   File: plugins/ai/ai.js - Chat cerdas dengan AI (mendukung tabel, kode, dll via AIRich)
+2. .anime-gen | Alias: .animegen, .aianimegen, .genai-anime
+   File: plugins/ai/anime-gen.js - Generate AI anime art dari prompt
+3. .claudehaiku | Alias: .claude, .haiku, .chiku
+   File: plugins/ai/claudehaiku.js - Chat dengan Claude Haiku 4.5 via OverChat
+4. .deepseek | Alias: .ds, .dsv4, .deepthink
+   File: plugins/ai/deepseek.js - Chat dengan DeepSeek V4 (thinking/reasoning)
+5. .dolphin | Alias: .dolphinai, .dphn
+   File: plugins/ai/dolphin.js - Chat dengan Dolphin AI (24B Model)
+6. .dpsteai | Alias: .dpste, .dipasteai
+   File: plugins/ai/dpsteai.js - Chat dengan AI dari dipastebin.web.id (mendukung session per-user)
+7. .feelbetter | Alias: .fb, .feelbetterbot, .healing
+   File: plugins/ai/feelbetter.js - Chat dengan FeelBetterBot — AI yang siap mendengarkan tanpa menghakimi
+8. .gita | Alias: .gitagpt, .bhagavadgita
+   File: plugins/ai/gita.js - Chat dengan Gita GPT (Bhagavad Gita AI)
+9. .gpt4o | Alias: .gpt4
+   File: plugins/ai/gpt4o.js - Chat dengan GPT-4o
+10. .gpt5 | Alias: .gpt5nano, .gpt41
+   File: plugins/ai/gpt5.js - Chat dengan GPT-4.1 Nano via OverChat
+11. .vino-ai | Alias: .vinoai, .vino
+   File: plugins/ai/vino-ai.js - Chat dengan vino AI — Asisten bot cerdas
+12. .vinobanana
+   File: plugins/ai/vinobanana.js - Edit gambar dengan AI mengguvinon prompt
+13. .vinobanana2
+   File: plugins/ai/vinobanana2.js - Buat gambar dengan AI mengguvinon prompt
+14. .jokowi-ai | Alias: .jokowiai, .jokowi, .pakjokowi
+   File: plugins/ai/jokowi-ai.js - Chat dengan Pak Jokowi — Pria Solo
+15. .kobo-ai | Alias: .koboai, .kobo
+   File: plugins/ai/kobo-ai.js - Chat dengan Kobo Kanaeru — VTuber Hololive ID
+16. .matematika | Alias: .mathgpt, .math, .mathsolver
+   File: plugins/ai/matematika.js - AI untuk menyelesaikan soal matematika
+17. .musicmaker | Alias: .bikinlagu, .suno
+   File: plugins/ai/musicmaker.js - Membuat musik atau lagu mengguvinon AI dari teks (prompt)
+18. .muslimai | Alias: .islamai, .quranai
+   File: plugins/ai/muslimai.js - AI untuk bertanya tentang Islam dan Al-Quran
+19. .prabowo-ai | Alias: .prabowoi, .prabowo, .pakprabowo
+   File: plugins/ai/prabowo-ai.js - Chat dengan Pak Prabowo — Pria Sawit
+20. .quilbot | Alias: .quillbot, .parafrase
+   File: plugins/ai/quillbot.js - AI Quillbot untuk menulis ulang atau menyempurvinon kalimat
+21. .qwen3 | Alias: .qwen, .qw3
+   File: plugins/ai/qwen3.js - Chat dengan Qwen3 80B via OverChat
+22. .simi | Alias: .simisimi
+   File: plugins/ai/simi.js - Ngobrol santai bareng SimiSimi
+23. .sologo | Alias: .ailogo, .bikinlogo
+   File: plugins/ai/sologo.js - Membuat logo mengguvinon AI dari teks (prompt)
+24. .text2img
+   File: plugins/ai/text2img.js - Buat gambar dari teks
+25. .text2img2 | Alias: .t2i2, .genimg
+   File: plugins/ai/text2img2.js - Generate image from text using AI
+26. .text2img3
+   File: plugins/ai/txt2img.js - Generate gambar dari teks dengan AI
+27. .text2img4 | Alias: .t2i2, .imggen2, .flux
+   File: plugins/ai/txt2img2.js - Buat gambar dari teks pakai Flux Klein 4B
+28. .to3d | Alias: .3d, .3dfy, .to3dmodel [Premium]
+   File: plugins/ai/to3d.js - Ubah foto menjadi gaya 3D render
+29. .toanime | Alias: .anime, .animefy, .ghibli [Premium]
+   File: plugins/ai/toanime.js - Ubah foto menjadi gaya anime/Ghibli Studio
+30. .toblack | Alias: .black, .hitamkan, .hitam, .tohitam
+   File: plugins/ai/toblack.js - Ubah gambar ke skin tone lebih gelap
+31. .tocartoon | Alias: .cartoon, .cartoonify, .tooncartoon [Premium]
+   File: plugins/ai/tocartoon.js - Ubah foto menjadi gaya kartun
+32. .tocermin | Alias: .mirror, .tomirror [Premium]
+   File: plugins/ai/tocermin.js - Ubah foto menjadi efek cermin (mirror reflection)
+33. .tochibi | Alias: .chibi, .chibistyle
+   File: plugins/ai/tochibi.js - Ubah gambar ke style Chibi
+34. .toemotebatu | Alias: .emotebatu, .moai, .tomoai
+   File: plugins/ai/toemotebatu.js - Ubah gambar ke emote batu 🗿
+35. .tofigure | Alias: .figure, .figurestyle
+   File: plugins/ai/tofigure.js - Ubah gambar ke style Figure/Action
+36. .tofigure3 | Alias: .figurine3, .tofigure3, .bandai3, .actionfigure3 [Premium]
+   File: plugins/ai/tofigurine.js - Ubah foto menjadi action figure/figurine koleksi
+37. .tofigurev2 | Alias: .figurev2, .figure2
+   File: plugins/ai/tofigurev2.js - Ubah gambar ke style Figure v2
+38. .toghibli | Alias: .ghibli, .ghiblistyle
+   File: plugins/ai/toghibli.js - Ubah gambar ke style Ghibli
+39. .tohijab | Alias: .hijab, .hijabstyle, .addhijab
+   File: plugins/ai/tohijab.js - Tambahkan hijab ke gambar
+40. .toisland | Alias: .island, .tropical [Premium]
+   File: plugins/ai/toisland.js - Ubah foto menjadi suasana pulau tropis
+41. .tojapanese | Alias: .japanese, .japanesestyle
+   File: plugins/ai/tojapanese.js - Ubah gambar ke style Japanese
+42. .tomanga | Alias: .manga, .mangafy, .mangastyle [Premium]
+   File: plugins/ai/tomanga.js - Ubah foto menjadi gaya manga Jepang
+43. .tomekah | Alias: .mekah, .mecca, .tomecca
+   File: plugins/ai/tomekah.js - Ubah background gambar ke Mekah
+44. .tooilpainting | Alias: .oilpainting, .tooil, .oil [Premium]
+   File: plugins/ai/tooilpainting.js - Ubah foto menjadi gaya lukisan minyak (oil painting)
+45. .waguri-ai | Alias: .waguriai, .waguri
+   File: plugins/ai/waguri-ai.js - Chat dengan Waguri-san — Gadis pemalu yang lupa kacamata
+
+[ANIME] (2 item)
+------------------------------------------------------------------------
+1. .autoanimewinbu | Alias: .aaw, .autoanime [Owner]
+   File: plugins/anime/autoanimewinbu.js - Auto upload ongoing anime & donghua dari winbu.net (720p Pixeldrain)
+2. .mywaifu | Alias: .waifuim, .waifu, .waifus
+   File: plugins/anime/mywaifu.js - Mencari sekumpulan gambar waifu (SFW / NSFW) mengguvinon API Waifu.im.
+
+[ASUPAN] (4 item)
+------------------------------------------------------------------------
+1. .asupan | Alias: .asupanrandom
+   File: plugins/asupan/asupan.js - Random video asupan
+2. .asupantiktok | Alias: .tiktokasupan, .ttasupan
+   File: plugins/asupan/asupantiktok.js - Video TikTok dari username random atau spesifik
+3. .bocil | Alias: .bocilvid
+   File: plugins/asupan/bocil.js - Video bocil
+4. .ukhty | Alias: .ukht
+   File: plugins/asupan/ukhty.js - Video ukhty
+
+[BERITA] (1 item)
+------------------------------------------------------------------------
+1. .antara, .cnn, .cnbc, .sindonews, .berita | Alias: .news
+   File: plugins/info/berita.js - Mendapatkan berita terkini dari berbagai sumber
+
+[CANVAS] (19 item)
+------------------------------------------------------------------------
+1. .balogo | Alias: .bluearchivelogo, .ba
+   File: plugins/canvas/balogo.js - Membuat logo Blue Archive style
+2. .bratlocal | Alias: .bratgojo, .bratgojovid, .bratvermeil, .bratvermeilvid
+   File: plugins/sticker/bratlocal.js - Bikin brat versi lokal (Gojo & Vermeil)
+3. .buatquotes | Alias: .bq, .quoteanime, .animequote
+   File: plugins/canvas/buatquotes.js - Membuat gambar quote bertema anime secara custom.
+4. .fakebankjago | Alias: .fakebankjago
+   File: plugins/canvas/fakebankjago.js - Membuat gambar chat iPhone style
+5. .fakecall, .fakecallwa
+   File: plugins/canvas/fakecall.js - Membuat gambar fake call WhatsApp
+6. .fakedana | Alias: .danafake
+   File: plugins/canvas/fakedana.js - Membuat gambar fake dana
+7. .fakedev7
+   File: plugins/canvas/fakedev7.js - Membuat fake developer (Python Theme)
+8. .fakeml | Alias: .mlbbfake, .mlcard, .mlfake
+   File: plugins/canvas/fakeml.js - Membuat fake ML profile card
+9. .fakestory | Alias: .fstory, .fakeinsta, .igstory
+   File: plugins/canvas/fakestory.js - Membuat fake Instagram story dengan 2 gambar
+10. .fakestory2 | Alias: .fstory2, .igstory2
+   File: plugins/canvas/fakestory2.js - Fake Instagram story dengan 1 gambar full
+11. .fakestory3 | Alias: .fstory3, .igstory3, .quotestory
+   File: plugins/canvas/fakestory3.js - Fake Instagram story dengan text overlay
+12. .fakestory4 | Alias: .fstory4, .igstory4, .albumstory
+   File: plugins/canvas/fakestory4.js - Fake Instagram story dengan 2 gambar berbeda
+13. .gura | Alias: .guracanvas
+   File: plugins/canvas/gura.js - Bikin efek canvas gura dari fotomu
+14. .igstory | Alias: .igstorypost
+   File: plugins/canvas/igstory.js - Membuat gambar simulasi post Instagram Story dari foto profil dan gambarmu.
+15. .igstoryimg | Alias: .igstory, .igstoryimage
+   File: plugins/canvas/igstoryimg.js - Membuat gambar layout Instagram Story dari gambarmu.
+16. .iqc | Alias: .qc2
+   File: plugins/canvas/iqc.js - Membuat Fake Quote iOS style.
+17. .iqcpink
+   File: plugins/canvas/iqcpink.js - Membuat Fake Quote iOS style versi pink.
+18. .kalender | Alias: .calendar, .tanggalan
+   File: plugins/canvas/kalender.js - Melihat kalender lengkap tahun 2026 atau per bulan.
+19. .topixel | Alias: .pixelate, .pixelart
+   File: plugins/canvas/topixel.js - Ubah foto kamu jadi gambar pixel art yang keren
+
+[CASE (INFO)] (3 item)
+------------------------------------------------------------------------
+1. .cping | Alias: .cspeed, .clatency
+   File: case/vino.js - Cek ping & latensi case system
+2. .listallcase | Alias: .lcase, .caselist, .allcase
+   File: case/vino.js - Menampilkan daftar semua case commands
+3. .listallplugin | Alias: .lplugin, .pluginlist, .allplugin
+   File: case/vino.js - Menampilkan daftar semua plugin commands
+
+[CECAN] (6 item)
+------------------------------------------------------------------------
+1. .cecanchina | Alias: .cewekchina, .cewekcina
+   File: plugins/random/cecanchina.js - Random gambar cewek cantik China
+2. .cecanindo | Alias: .cewekindo, .cewekindonesia
+   File: plugins/random/cecanindo.js - Random gambar cewek cantik Indonesia
+3. .cecanjepang | Alias: .cewekjepang, .cewekjpn
+   File: plugins/random/cecanjepang.js - Random gambar cewek cantik Jepang
+4. .cecankorea | Alias: .cewekkorea, .cewekkor
+   File: plugins/random/cecankorea.js - Random gambar cewek cantik Korea
+5. .cecanthai | Alias: .cewekthai, .cewekthailand
+   File: plugins/random/cecanthai.js - Random gambar cewek cantik Thailand
+6. .cecanvietnam | Alias: .cewekvietnam, .cewekvn
+   File: plugins/random/cecanvietnam.js - Random gambar cewek cantik Vietnam
+
+[CEK] (48 item)
+------------------------------------------------------------------------
+1. .cekbaik | Alias: .baik, .kind
+   File: plugins/cek/cekbaik.js - Cek seberapa baik kamu
+2. .cekberat | Alias: .berat, .weight
+   File: plugins/cek/cekberat.js - Cek berat badan random
+3. .cekbucin | Alias: .bucin
+   File: plugins/cek/cekbucin.js - Cek seberapa bucin kamu
+4. .cekcantik | Alias: .cantik, .beautiful
+   File: plugins/cek/cekcantik.js - Cek seberapa cantik kamu
+5. .cekcreative | Alias: .creative, .kreatif
+   File: plugins/cek/cekcreative.js - Cek tingkat kreativitas kamu
+6. .cekcupu | Alias: .cupu, .noob
+   File: plugins/cek/cekcupu.js - Cek tingkat kecupuan kamu
+7. .cekfemboy | Alias: .femboy
+   File: plugins/cek/cekfemboy.js - Cek seberapa femboy kamu
+8. .cekgabut | Alias: .gabut, .bored
+   File: plugins/cek/cekgabut.js - Cek tingkat keGabutan kamu
+9. .cekgacha | Alias: .gacha, .luck
+   File: plugins/cek/cekgacha.js - Cek hoki gacha kamu
+10. .cekgamer | Alias: .gamer, .pro
+   File: plugins/cek/cekgamer.js - Cek seberapa pro gamer kamu
+11. .cekganteng | Alias: .ganteng, .handsome
+   File: plugins/cek/cekganteng.js - Cek seberapa ganteng kamu
+12. .cekgila | Alias: .gila, .crazy
+   File: plugins/cek/cekgila.js - Cek seberapa gila kamu
+13. .cekhoki | Alias: .hoki, .lucky
+   File: plugins/cek/cekhoki.js - Cek seberapa hoki kamu
+14. .cekimut | Alias: .imut, .cute
+   File: plugins/cek/cekimut.js - Cek seberapa imut kamu
+15. .cekintrovert | Alias: .introvert
+   File: plugins/cek/cekintrovert.js - Cek tingkat introvert kamu
+16. .cekjahat | Alias: .jahat, .evil
+   File: plugins/cek/cekjahat.js - Cek seberapa jahat kamu
+17. .cekjodoh | Alias: .jodoh, .match
+   File: plugins/cek/cekjodoh.js - Cek kecocokan jodoh
+18. .cekjomblo | Alias: .jomblo, .single
+   File: plugins/cek/cekjomblo.js - Cek tingkat kejombloan kamu
+19. .cekkarma | Alias: .karma
+   File: plugins/cek/cekkarma.js - Cek tingkat karma kamu
+20. .cekkaya | Alias: .kaya, .rich
+   File: plugins/cek/cekkaya.js - Cek seberapa kaya kamu
+21. .cekkece | Alias: .kece, .cool
+   File: plugins/cek/cekkece.js - Cek seberapa kece kamu
+22. .cekkepribadian | Alias: .kepribadian, .personality
+   File: plugins/cek/cekkepribadian.js - Cek kepribadian kamu
+23. .cekkpopers | Alias: .kpopers, .kpop
+   File: plugins/cek/cekkpopers.js - Cek tingkat kpopers kamu
+24. .ceklapar | Alias: .lapar, .hungry
+   File: plugins/cek/ceklapar.js - Cek tingkat kelaparan kamu
+25. .cekmalas | Alias: .malas, .lazy
+   File: plugins/cek/cekmalas.js - Cek seberapa malas kamu
+26. .cekmesum | Alias: .mesum
+   File: plugins/cek/cekmesum.js - Cek seberapa mesum kamu
+27. .cekngantuk | Alias: .ngantuk, .sleepy
+   File: plugins/cek/cekngantuk.js - Cek tingkat ngantuk kamu
+28. .cekotaku | Alias: .otaku
+   File: plugins/cek/cekotaku.js - Cek tingkat otaku kamu
+29. .cekoverpower | Alias: .overpower, .op
+   File: plugins/cek/cekoverpower.js - Cek tingkat overpower kamu
+30. .cekowner | Alias: .ownerinfo [Premium]
+   File: plugins/cek/cekowner.js - Cek apakah user adalah owner bot
+31. .cekpartner | Alias: .partnerinfo [Premium]
+   File: plugins/cek/cekpartner.js - Cek detail status partner user
+32. .cekpelit | Alias: .pelit, .kikir
+   File: plugins/cek/cekpelit.js - Cek seberapa pelit kamu
+33. .cekpintar | Alias: .pintar, .iq, .smart
+   File: plugins/cek/cekpintar.js - Cek seberapa pintar kamu
+34. .cekprem | Alias: .cekpremium, .preminfo [Premium]
+   File: plugins/cek/cekprem.js - Cek detail status premium user
+35. .cekprocastinator | Alias: .procrastinator, .nunda
+   File: plugins/cek/cekprocastinator.js - Cek tingkat suka menunda
+36. .cekpsikopat | Alias: .psikopat, .psycho
+   File: plugins/cek/cekpsikopat.js - Cek seberapa psikopat kamu
+37. .cekrezeki | Alias: .rezeki, .fortune
+   File: plugins/cek/cekrezeki.js - Cek tingkat rezeki kamu hari ini
+38. .ceksabar | Alias: .sabar, .patience
+   File: plugins/cek/ceksabar.js - Cek tingkat kesabaran kamu
+39. .ceksetia | Alias: .setia, .loyal
+   File: plugins/cek/ceksetia.js - Cek tingkat kesetiaan kamu
+40. .ceksexy | Alias: .sexy, .hot
+   File: plugins/cek/ceksexy.js - Cek seberapa sexy kamu
+41. .ceksial | Alias: .sial, .apes
+   File: plugins/cek/ceksial.js - Cek seberapa sial kamu
+42. .ceksisaumur | Alias: .sisaumur, .umur
+   File: plugins/cek/ceksisaumur.js - Cek sisa umur kamu
+43. .ceksocmed | Alias: .sosmed, .medsos
+   File: plugins/cek/ceksocmed.js - Cek tingkat kecanduan sosmed
+44. .cektinggi | Alias: .tinggi, .tall
+   File: plugins/cek/cektinggi.js - Cek tinggi badan random
+45. .cektsundere | Alias: .tsundere
+   File: plugins/cek/cektsundere.js - Cek tingkat tsundere kamu
+46. .cekumur | Alias: .umur, .age
+   File: plugins/cek/cekumur.js - Cek umur mental kamu
+47. .cekwibu | Alias: .wibu, .weeb
+   File: plugins/cek/cekwibu.js - Cek seberapa wibu kamu
+48. .cekyandere | Alias: .yandere
+   File: plugins/cek/cekyandere.js - Cek tingkat yandere kamu
+
+[CLAN] (9 item)
+------------------------------------------------------------------------
+1. .clancreate | Alias: .createclan, .guildcreate
+   File: plugins/clan/clancreate.js - Buat clan baru
+2. .claninfo | Alias: .infoclan, .myclan, .guildinfo
+   File: plugins/clan/claninfo.js - Lihat info clan
+3. .claninvite | Alias: .inviteclan
+   File: plugins/clan/claninvite.js - Invite & langsung tambahkan user ke clan
+4. .clanjoin | Alias: .joinclan, .guildjoin
+   File: plugins/clan/clanjoin.js - Gabung ke clan
+5. .clankick | Alias: .kickclan
+   File: plugins/clan/clankick.js - Kick member dari clan (leader only)
+6. .clanleaderboard | Alias: .clanlb, .topclan, .guildrank
+   File: plugins/clan/clanleaderboard.js - Lihat ranking clan
+7. .clanleave | Alias: .leaveclan, .guildleave
+   File: plugins/clan/clanleave.js - Keluar dari clan
+8. .clanmembers | Alias: .clanmember, .guildmembers
+   File: plugins/clan/clanmembers.js - Lihat daftar member clan
+9. .clanwar | Alias: .war, .guildwar
+   File: plugins/clan/clanwar.js - War melawan clan lain
+
+[CONVERT] (1 item)
+------------------------------------------------------------------------
+1. .audiofx
+   File: plugins/convert/audiofx.js - Audio effects & voice changer
+
+[DOWNLOAD] (24 item)
+------------------------------------------------------------------------
+1. .capcutdl | Alias: .ccdl, .capcut, .cc
+   File: plugins/download/capcutdl.js - Download video CapCut
+2. .cocofundl | Alias: .cfdl, .cocofun, .cf
+   File: plugins/download/cocofundl.js - Download video CocoFun
+3. .dailymotiondl | Alias: .dailymotion, .dmdl
+   File: plugins/download/dailymotiondl.js - Download video dari Dailymotion
+4. .douyindl | Alias: .douyin, .dydl
+   File: plugins/download/douyindl.js - Download video/audio dari Douyin (TikTok China)
+5. .facebookdl | Alias: .fbdown, .fb, .facebook, .fbdl
+   File: plugins/download/facebookdl.js - Download video Facebook
+6. .githubdl | Alias: .gitdl, .gitclone, .repodownload
+   File: plugins/download/githubdl.js - Download repository GitHub sebagai ZIP
+7. .instagramdl | Alias: .igdl, .ig, .instagram
+   File: plugins/download/instagramdl.js - Download video/foto Instagram
+8. .likeedl | Alias: .lkdl, .likee, .lk
+   File: plugins/download/likeedl.js - Download video Likee
+9. .mediafiredl | Alias: .mfdl, .mediafire, .mf
+   File: plugins/download/mediafiredl.js - Download file dari MediaFire
+10. .pindl | Alias: .pinterestdl, .pindownload, .pintdl
+   File: plugins/download/pindl.js - Download gambar/video dari Pinterest
+11. .pixeldraindl | Alias: .pddl, .pixeldrain, .pddownload
+   File: plugins/download/pixeldraindl.js - Download file dari Pixeldrain
+12. .rednotedl | Alias: .rednote, .xhsdl, .xiaohongshu
+   File: plugins/download/rednotedl.js - Download video/foto dari RedNote (XiaoHongShu)
+13. .sfiledl | Alias: .sfile, .sfiledownload
+   File: plugins/download/sfiledl.js - Download file dari Sfile.mobi
+14. .shopeedl | Alias: .shopeevideo, .shopeevid
+   File: plugins/download/shopeedl.js - Download video dari Shopee
+15. .snackvideodl | Alias: .svdl, .snackvideo, .sv
+   File: plugins/download/snackvideodl.js - Download video SnackVideo
+16. .spotifydl | Alias: .spdl, .spotify-dl, .spotdl
+   File: plugins/download/spotifydl.js - Unduh lagu favoritmu langsung dari Spotify tanpa ribet!
+17. .terabox | Alias: .tb, .tera, .teraboxdl, .tbdl
+   File: plugins/download/terabox.js - Download video/file dari TeraBox
+18. .threaddl | Alias: .tdl, .threads, .threadsdl
+   File: plugins/download/threaddl.js - Download foto dan video dari postingan Threads tanpa repot!
+19. .tiktok, .tt, .ttmp4 | Alias: .tiktokdl, .ttdown
+   File: plugins/download/tiktokdl.js - Download video/slide TikTok tanpa watermark
+20. .tiktok2, .tt2, .ttmp4 | Alias: .tiktokdl2, .ttdown2
+   File: plugins/download/tiktokdl2.js - Download video/slide TikTok tanpa watermark
+21. .ttmp3 | Alias: .ttmusic, .tiktokmusic
+   File: plugins/download/ttmp3.js - Download audio TikTok
+22. .videy | Alias: .vdl, .videydownload, .videydl
+   File: plugins/download/videy.js - Download video dari videy.co
+23. .ytmp3 | Alias: .youtubemp3, .ytaudio
+   File: plugins/download/ytmp3.js - Download audio YouTube
+24. .ytmp4 | Alias: .youtubemp4, .ytvideo
+   File: plugins/download/ytmp4.js - Download video YouTube
+
+[DOWNLOADER] (1 item)
+------------------------------------------------------------------------
+1. .aio | Alias: .allinone, .download, .dl
+   File: plugins/download/aio.js - All in one downloader (IG, TikTok, FB, Twitter, YouTube, Pinterest, CapCut, dll)
+
+[EPHOTO] (1 item)
+------------------------------------------------------------------------
+1. .glitchtext, .writetext, .advancedglow, .typographytext, .pixelglitch, .neonglitch, .flagtext, .flag3dtext, .deletingtext, .blackpinkstyle, .glowingtext, .underwatertext, .logomaker, .cartoonstyle, .papercutstyle, .watercolortext, .effectclouds, .blackpinklogo, .gradienttext, .summerbeach, .luxurygold, .multicoloredneon, .sandsummer, .galaxywallpaper, .1917style, .makingneon, .royaltext, .freecreate, .galaxystyle, .amongustext, .rainytext, .lighteffects | Alias: .ephoto
+   File: plugins/ephoto/ephoto.js - Buat efek text keren dengan berbagai style
+
+[FUN] (42 item)
+------------------------------------------------------------------------
+1. .8ball | Alias: .eightball, .bola8, .ramal
+   File: plugins/fun/eightball.js - Tanya Magic 8-Ball untuk jawaban acak seru
+2. .akankah | Alias: .akan, .will
+   File: plugins/fun/akankah.js - Tanya bot akankah sesuatu terjadi
+3. .apakah | Alias: .apa
+   File: plugins/fun/apakah.js - Tanya bot apakah sesuatu
+4. .bagaimana | Alias: .gimana, .how
+   File: plugins/fun/bagaimana.js - Tanya bot bagaimana sesuatu
+5. .bego, .goblok, .janda, .perawan, .babi, .tolol, .pekok, .jancok, .pinter, .pintar, .asu, .bodoh, .gay, .lesby, .bajingan, .anjing, .anjg, .anjj, .anj, .ngentod, .ngentot, .monyet, .mastah, .newbie, .bangsat, .bangke, .sange, .sangean, .dakjal, .horny, .wibu, .puki, .puqi, .peak, .pantex, .pantek, .setan, .iblis, .cacat, .yatim, .piatu, .ganteng, .cantik, .jelek, .keren, .cupu, .noob, .pro, .sultan, .miskin, .kaya, .siapa [Group]
+   File: plugins/fun/siapa.js - Random pilih member untuk kategori tertentu
+6. .berapa | Alias: .howmuch, .howmany
+   File: plugins/fun/berapa.js - Tanya bot berapa sesuatu
+7. .bisakah | Alias: .bisa
+   File: plugins/fun/bisakah.js - Tanya bot bisakah sesuatu
+8. .bucin | Alias: .gombal, .love, .romantis
+   File: plugins/fun/bucin.js - Random kata-kata bucin/romantis
+9. .cekkhodam | Alias: .khodam, .cekhodam
+   File: plugins/fun/cekkhodam.js - Cek khodam diri sendiri atau orang lain
+10. .cekpacar | Alias: .pacar, .pasangan, .gebetan [Group]
+   File: plugins/fun/cekpacar.js - Cek status hubungan seseorang
+11. .character | Alias: .karakter, .ceksifat
+   File: plugins/fun/character.js - Analisis sifat & kepribadian random seorang member
+12. .coba | Alias: .try
+   File: plugins/fun/coba.js - Coba tanyakan sesuatu ke bot
+13. .compliment | Alias: .puji, .pujian
+   File: plugins/fun/compliment.js - Beri pujian manis ke teman yang di-tag atau di-reply
+14. .confess | Alias: .confession, .menfess, .anonim [Premium]
+   File: plugins/fun/confess.js - Kirim pesan anonim ke seseorang
+15. .dare | Alias: .dareq, .tantang
+   File: plugins/fun/dare.js - Random tantangan dare
+16. .dimana | Alias: .where, .mana
+   File: plugins/fun/dimana.js - Tanya bot dimana sesuatu
+17. .fact | Alias: .fakta, .faktaunik
+   File: plugins/fun/fact.js - Kirim fakta unik random yang menarik
+18. .flirt | Alias: .gombal, .gombalan
+   File: plugins/fun/flirt.js - Kirim gombalan random seru
+19. .fuckmylife | Alias: .fml
+   File: plugins/fun/fuckmylife.js - Random FML story
+20. .gay | Alias: .howgay [Group]
+   File: plugins/fun/gay.js - Menunjuk member paling gay di grup
+21. .haruskah | Alias: .harus, .should
+   File: plugins/fun/haruskah.js - Tanya bot haruskah sesuatu
+22. .insult | Alias: .roast, .roasting, .sindir
+   File: plugins/fun/insult.js - Roasting bercanda ke teman yang di-tag atau di-reply
+23. .jodoh | Alias: .match, .shipcouple, .ship [Group]
+   File: plugins/fun/jodoh.js - Jodohkan 2 member random dengan kecocokan
+24. .joke | Alias: .jokes, .lelucon, .receh
+   File: plugins/fun/joke.js - Kirim jokes atau tebak-tebakan receh random
+25. .kapan | Alias: .when
+   File: plugins/fun/kapan.js - Tanya bot kapan sesuatu
+26. .mengapa | Alias: .kenapa, .why
+   File: plugins/fun/mengapa.js - Tanya bot mengapa sesuatu
+27. .mimpi | Alias: .dream, .dreamworld
+   File: plugins/fun/mimpi.js - Jelajahi dunia mimpimu berdasarkan nama
+28. .pakustad, .pak-ustad, .tanyaustad
+   File: plugins/canvas/pakustad.js - Tanya pak ustad (gambar)
+29. .puisi | Alias: .puisiku, .sajak
+   File: plugins/fun/puisi.js - Random puisi Indonesia
+30. .putus | Alias: .breakup, .cerai [Group]
+   File: plugins/fun/putus.js - Memutuskan hubungan dengan pasangan
+31. .quote | Alias: .quotes, .katabijak, .motivasi
+   File: plugins/fun/quote.js - Kirim quotes atau kata bijak random
+32. .rate | Alias: .nilai, .rating
+   File: plugins/fun/rate.js - Minta bot memberi rating sesuatu
+33. .renungan | Alias: .motivasi, .mutiara
+   File: plugins/fun/renungan.js - Random gambar renungan/motivasi
+34. .senja | Alias: .katacinta, .romanticquotes
+   File: plugins/fun/senja.js - Random kata-kata senja/romantis
+35. .soulmatch
+   File: plugins/fun/soulmatch.js - Cek kecocokan jiwa dengan seseorang
+36. .sulap | Alias: .magic, .magictrick [Admin, BotAdmin, Group]
+   File: plugins/fun/sulap.js - Pertunjukan sulap - kick member secara dramatis
+37. .tembak | Alias: .nembak, .propose [Group]
+   File: plugins/fun/tembak.js - Menembak seseorang untuk pacaran
+38. .terima | Alias: .accept, .yes [Group]
+   File: plugins/fun/terima.js - Menerima tembakan dari seseorang
+39. .tolak | Alias: .reject, .no, .gaktau [Group]
+   File: plugins/fun/tolak.js - Menolak tembakan dari seseorang
+40. .top | Alias: .top5, .toplist [Group]
+   File: plugins/fun/top.js - Random top 5 member untuk kategori tertentu
+41. .truth | Alias: .truthq
+   File: plugins/fun/truth.js - Random pertanyaan truth
+42. .wasted, .simp, .stupid, .jail, .triggered, .passed, .glass, .comrade, .heart, .circle, .tweet, .ytcomment | Alias: .simpcard, .its-so-stupid, .gaycard
+   File: plugins/fun/memeoverlay.js - Efek overlay gambar & meme lucu dari foto profil atau gambar yang di-reply
+
+[GAME] (39 item)
+------------------------------------------------------------------------
+1. .asahotak
+   File: plugins/game/asahotak.js
+2. .caklontong
+   File: plugins/game/caklontong.js
+3. .dungeon | Alias: .dg, .explore, .labirin
+   File: plugins/game/dungeon.js - Jelajahi dungeon dan lawan monster secara interaktif
+4. .family100 | Alias: .f100, .survei [Group]
+   File: plugins/game/family100.js - Survey says! Tebak jawaban teratas survei
+5. .fisht | Alias: .fishit
+   File: plugins/game/fisch.js - Fishit - Fishing Rod Game
+6. .gamemenu | Alias: .menugame, .gamefeatures
+   File: plugins/game/gamemenu.js - Menampilkan katalog game, RPG, dan battle
+7. .hangman | Alias: .hm, .guess, .tebakhuruf
+   File: plugins/game/hangman.js - Main tebak kata Hangman (ketik huruf atau reply pesan)
+8. .kataacak
+   File: plugins/game/kataacak.js
+9. .kyubigame | Alias: .kyubi, .naruto, .shinobi
+   File: plugins/game/kyubigame.js - Jelajahi dunia shinobi dan hadapi musuh Ninja terkuat
+10. .mct | Alias: .minecraft
+   File: plugins/game/minecraft.js - Minecraft - Mining & Crafting Game
+11. .riddle
+   File: plugins/game/riddle.js
+12. .siapakahaku
+   File: plugins/game/siapakahaku.js
+13. .suitpvp | Alias: .suit, .rps, .janken [Group]
+   File: plugins/game/suitpvp.js - Main suit (batu gunting kertas) dengan player lain
+14. .susunkata
+   File: plugins/game/susunkata.js
+15. .tebakbendera
+   File: plugins/game/tebakbendera.js
+16. .tebakdrakor
+   File: plugins/game/tebakdrakor.js
+17. .tebakepep
+   File: plugins/game/tebakepep.js
+18. .tebakfilm
+   File: plugins/game/tebakfilm.js
+19. .tebakgambar
+   File: plugins/game/tebakgambar.js
+20. .tebakhewan
+   File: plugins/game/tebakhewan.js
+21. .tebakjkt48
+   File: plugins/game/tebakjkt48.js
+22. .tebakkalimat
+   File: plugins/game/tebakkalimat.js
+23. .tebakkata
+   File: plugins/game/tebakkata.js
+24. .tebakkimia
+   File: plugins/game/tebakkimia.js
+25. .tebaklagu
+   File: plugins/game/tebaklagu.js
+26. .tebaklirik
+   File: plugins/game/tebaklirik.js
+27. .tebakmakanan
+   File: plugins/game/tebakmakanan.js
+28. .tebaknegara
+   File: plugins/game/tebaknegara.js
+29. .tebakprofesi
+   File: plugins/game/tebakprofesi.js
+30. .tebaktebakan
+   File: plugins/game/tebaktebakan.js
+31. .tekateki
+   File: plugins/game/tekateki.js
+32. .tictactoe | Alias: .ttt, .xo [Group]
+   File: plugins/game/tictactoe.js - Main TicTacToe dengan player lain
+33. .trivia | Alias: .kuis, .quiz, .answer, .jawabkuis
+   File: plugins/game/trivia.js - Kuis Trivia pilihan ganda seru berhadiah Koin & EXP
+34. .ulartangga | Alias: .ut, .snakeladder, .sl [Group]
+   File: plugins/game/ulartangga.js - Main ular tangga bersama player lain dengan visual board
+35. .werewolf | Alias: .ww, .wwgc [Group]
+   File: plugins/game/werewolf.js - Main Werewolf Game bersama player lain
+36. .wwkill | Alias: .wolfkill, .wk [Private]
+   File: plugins/game/wwkill.js - Werewolf night action - Kill target
+37. .wwprotect | Alias: .protect, .guardian, .wpr [Private]
+   File: plugins/game/wwprotect.js - Guardian night action - Protect target
+38. .wwsee | Alias: .seer, .vision, .wse [Private]
+   File: plugins/game/wwsee.js - Seer night action - See target role
+39. .wwsorcerer | Alias: .sorcerer, .wws [Private]
+   File: plugins/game/wwsorcerer.js - Sorcerer night action - Check if target is Seer
+
+[GROUP] (105 item)
+------------------------------------------------------------------------
+1. .absen | Alias: .hadir, .present [Group]
+   File: plugins/group/absen.js - Tandai kehadiran di sesi absen
+2. .acc | Alias: .accall, .joinrequest, .reqjoin [Admin, BotAdmin, Group]
+   File: plugins/group/acc.js - Kelola permintaan masuk grup (accept/reject)
+3. .add | Alias: .addmember, .invite [Admin, BotAdmin]
+   File: plugins/group/add.js - Menambahkan member ke grup (support multiple)
+4. .addantilink | Alias: .addalink, .addblocklink [Admin, Group]
+   File: plugins/group/addantilink.js - Menambah link ke daftar antilink
+5. .addcmdsticker | Alias: .addstickercmd, .setsticker, .stickeradd
+   File: plugins/group/addcmdsticker.js - Jadikan sticker sebagai shortcut command
+6. .addtoxic | Alias: .tambahtoxic, .addkata [Admin, Group]
+   File: plugins/group/addtoxic.js - Tambah kata toxic ke daftar
+7. .afk | Alias: .away, .brb
+   File: plugins/group/afk.js - Set status AFK dengan alasan
+8. .antibot, .botdetect [Admin, BotAdmin, Group]
+   File: plugins/group/antibot.js - Deteksi dan kick bot WhatsApp (baileys) dari grup
+9. .anticulik | Alias: .antikidnap, .antiileng, .anticulikgc [Owner, Group]
+   File: plugins/group/anticulik.js - Bot otomatis keluar grup jika ditambah tanpa izin
+10. .anticustom | Alias: .antiaddcustom, .customanti [Admin, BotAdmin, Group]
+   File: plugins/group/anticustom.js - Bikin AntiCustom lewat sesi tanya jawab per langkah
+11. .antidocument | Alias: .antidoc, .nodocument, .nodoc [Admin, BotAdmin, Group]
+   File: plugins/group/antidocument.js - Mengatur antidocument di grup
+12. .antijudol | Alias: .antijudi, .nojudi, .antislot [Admin, BotAdmin, Group]
+   File: plugins/group/antijudol.js - Deteksi konten judol di grup
+13. .antilinkall | Alias: .alall, .antialllink [Admin, BotAdmin, Group]
+   File: plugins/group/antilinkall.js - Anti semua jenis link (deteksi domain extension)
+14. .antilinkgc | Alias: .algc, .antilinkgrup [Admin, BotAdmin, Group]
+   File: plugins/group/antilinkgc.js - Anti link WhatsApp (grup, saluran, wa.me)
+15. .antimedia | Alias: .am, .nomedia [Admin, BotAdmin, Group]
+   File: plugins/group/antimedia.js - Mengatur antimedia di grup (blokir gambar/video/audio/dokumen)
+16. .antiphising | Alias: .antiphishing, .antiscamlink, .nophising [Admin, BotAdmin, Group]
+   File: plugins/group/antiphising.js - Deteksi konten phising di grup
+17. .antiremove | Alias: .antidelete, .antihapus, .ar [Admin, Group]
+   File: plugins/group/antiremove.js - Mengaktifkan/menonaktifkan anti hapus pesan di grup
+18. .antispam | Alias: .antispamgc [Admin, Group]
+   File: plugins/group/antispam.js - Mengatur fitur perlindungan grup dari pesan spam secara brutal
+19. .antisticker | Alias: .as, .nosticker [Admin, BotAdmin, Group]
+   File: plugins/group/antisticker.js - Mengatur antisticker di grup
+20. .antiswgc | Alias: .antiswgroup, .antiswmentiongc, .antiswtaggc [Admin, BotAdmin, Group]
+   File: plugins/group/antiswgc.js - Deteksi tipe SW group mention atau status mention yang masuk ke grup
+21. .antitagsw | Alias: .antitag, .antistatustag [Admin, BotAdmin, Group]
+   File: plugins/group/antitagsw.js - Mengaktifkan/menonaktifkan anti tag status di grup
+22. .antitoxic | Alias: .toxic, .antitoxik [Admin, Group]
+   File: plugins/group/antitoxic.js - Mengatur antitoxic di grup
+23. .autoai | Alias: .aai [Group]
+   File: plugins/group/autoai.js - Toggle auto AI response untuk grup dengan pilihan text atau voice
+24. .autodl, .autodownload [Admin, Group]
+   File: plugins/group/autodl.js - Toggle auto download link sosmed
+25. .autoforward | Alias: .autofw, .autofwd [Admin, Group]
+   File: plugins/group/autoforward.js - Auto forward pesan yang masuk ke grup ke grup ini
+26. .automedia | Alias: .automedi, .am [Admin, Group]
+   File: plugins/group/automedia.js - Toggle auto media - otomatis jadikan sticker jadi gambar/video
+27. .autoreply | Alias: .smarttrigger, .smarttriggers, .ar
+   File: plugins/group/autoreply.js - Mengatur autoreply/smart triggers per grup
+28. .autosambut | Alias: .sambutowner [Owner, Group]
+   File: plugins/owner/autosambut.js - Mengatur fitur sambutan otomatis saat owner muncul setelah lama idle
+29. .autosticker | Alias: .autostiker, .as [Admin, Group]
+   File: plugins/group/autosticker.js - Toggle auto sticker - otomatis jadikan gambar/video jadi sticker
+30. .banchat | Alias: .bangroup, .bangrup, .unbanchat, .unbangroup [Owner, Group]
+   File: plugins/group/banchat.js - Ban grup dari penggunaan bot (hanya owner yang bisa akses)
+31. .botmode | Alias: .setmode, .mode [Admin, Group]
+   File: plugins/group/botmode.js - Atur mode bot untuk grup ini (all / fungame / game / rpg)
+32. .cekabsen | Alias: .listabsen, .daftarabsen, .lihathadir [Group]
+   File: plugins/group/cekabsen.js - Lihat daftar peserta yang sudah absen
+33. .cekidgc | Alias: .idgc, .idgrup, .groupid, .infogc, .groupinfo
+   File: plugins/group/cekidgc.js - Cek ID dan info lengkap grup
+34. .cekonline | Alias: .checkonline, .online, .siapayangonline, .whosonline [Group]
+   File: plugins/group/cekonline.js - Cek member yang online di grup
+35. .checksewa | Alias: .ceksewa, .sisasewa [Group]
+   File: plugins/group/checksewa.js - Cek sisa waktu sewa bot di grup ini
+36. .clearchat, .cc, .cleangc, .deletechat, .delchat [Admin, BotAdmin, Group]
+   File: plugins/group/clearchat.js - Membersihkan chat grup
+37. .close | Alias: .tutup, .closegroup, .tutupgroup [Admin, BotAdmin, Group]
+   File: plugins/group/close.js - Menutup grup agar hanya admin yang bisa chat
+38. .delantilink | Alias: .delalink, .delblocklink, .remantilink [Admin, Group]
+   File: plugins/group/delantilink.js - Menghapus link dari daftar antilink
+39. .delete | Alias: .del, .hapus, .d [Admin, Group]
+   File: plugins/group/delete.js - Hapus pesan dengan reply
+40. .delppgc | Alias: .delprofilegc, .delppgroup, .hapusppgc [Admin, BotAdmin, Group]
+   File: plugins/group/delppgc.js - Menghapus foto profil grup
+41. .delstickercmd | Alias: .delcmdsticker, .removesticker, .unsticker
+   File: plugins/group/delstickercmd.js - Hapus sticker command
+42. .deltoxic | Alias: .hapustoxic, .remtoxic, .removetoxic [Admin, Group]
+   File: plugins/group/deltoxic.js - Hapus kata toxic dari daftar
+43. .demote | Alias: .unadmin, .turunkan [Admin, BotAdmin, Group]
+   File: plugins/group/demote.js - Turunkan admin menjadi member biasa
+44. .game | Alias: .togglegame [Admin, Group]
+   File: plugins/group/game.js - Mengaktifkan atau menonaktifkan fitur game di grup
+45. .getpp | Alias: .pp, .profilepic, .avatar
+   File: plugins/group/getpp.js - Ambil foto profil target (mention/reply)
+46. .giveaway | Alias: .ga
+   File: plugins/group/giveaway.js - Sistem giveaway dengan interactive buttons
+47. .goodbye | Alias: .bye, .leave [Admin, Group]
+   File: plugins/group/goodbye.js - Mengatur goodbye message untuk grup
+48. .groupinfo | Alias: .infogroup, .gcinfo, .infogc, .gc [Group]
+   File: plugins/group/groupinfo.js - Menampilkan informasi lengkap grup
+49. .hapusabsen | Alias: .deleteabsen, .tutupabsen, .closeabsen, .resetabsen [Admin, Group]
+   File: plugins/group/hapusabsen.js - Hapus/tutup sesi absen (admin only)
+50. .hidetag2 | Alias: .h2, .ht2 [Admin, BotAdmin, Group]
+   File: plugins/group/hidetag2.js - Hidetag dengan fakeQuoted styling
+51. .ht, .hidetag [Admin, Group]
+   File: plugins/group/ht.js - Hidetag dengan support reply pesan (teks/media)
+52. .htpremium, .hidetagpremium, .htprem [Admin, Group]
+   File: plugins/group/htpremium.js - Hidetag dengan support reply pesan (teks/media)
+53. .intro | Alias: .perkenalan, .selamatdatang [Group]
+   File: plugins/group/intro.js - Tampilkan pesan intro grup
+54. .jadwalgroup | Alias: .schedulegroup, .jdwlgrup, .autoopenclose [Admin, BotAdmin, Group]
+   File: plugins/group/jadwalgroup.js - Jadwal buka/tutup grup otomatis
+55. .kick | Alias: .remove, .tendang [Admin, BotAdmin, Group]
+   File: plugins/group/kick.js - Kick member dari grup
+56. .linkgc | Alias: .linkgrup, .getlink, .gclink [Admin, BotAdmin, Group]
+   File: plugins/group/linkgc.js - Dapatkan link invite grup
+57. .listadmin | Alias: .admins, .adminlist [Group]
+   File: plugins/group/listadmin.js - Menampilkan daftar admin grup
+58. .listantilink | Alias: .antilinklist, .cekantilink [Admin, Group]
+   File: plugins/group/listantilink.js - Melihat daftar link yang diblokir
+59. .listtoxic | Alias: .toxiclist, .katatoxic, .lihatkata [Admin, Group]
+   File: plugins/group/listtoxic.js - Lihat daftar kata toxic
+60. .listwarn | Alias: .warnings, .cekwarn, .warnlist [Admin, Group]
+   File: plugins/group/listwarn.js - Melihat daftar warning member
+61. .mulaiabsen | Alias: .startabsen, .bukaabsen, .openabsen [Admin, Group]
+   File: plugins/group/mulaiabsen.js - Mulai sesi absen di grup (admin only)
+62. .mute | Alias: .bisukan [Admin, Group]
+   File: plugins/group/mute.js - Bisukan seluruh grup (hanya admin yang bisa kirim pesan)
+63. .mutegc | Alias: .mutegrup, .mutebot, .blockbot, .lockbot [Admin, Group]
+   File: plugins/group/mutegc.js - Blokir command bot untuk member, hanya admin/owner yang bisa pakai
+64. .mutemember | Alias: .mutmember, .silentmember, .bisukanmember [Admin, BotAdmin, Group]
+   File: plugins/group/mutemember.js - Bisukan member tertentu (pesan akan dihapus bot)
+65. .notifclosegroup | Alias: .notifclose [Group]
+   File: plugins/group/notifclosegroup.js - Toggle notifikasi saat grup ditutup
+66. .notifdemote [Group]
+   File: plugins/group/notifdemote.js - Toggle notifikasi saat ada yang dicopot dari admin
+67. .notifgantitag | Alias: .notiflabel, .notiftag, .labeltag [Admin, Group]
+   File: plugins/group/notifgantitag.js - Mengatur notifikasi perubahan label/tag member
+68. .notifmakan | Alias: .jadwalmakan, .makanreminder
+   File: plugins/utility/notifmakan.js - Atur pengingat waktu makan otomatis
+69. .notifopengroup | Alias: .notifopen [Group]
+   File: plugins/group/notifopengroup.js - Toggle notifikasi saat grup dibuka
+70. .notifpromote [Group]
+   File: plugins/group/notifpromote.js - Toggle notifikasi saat ada yang dijadikan admin
+71. .notifsholat | Alias: .notifsolat [Group]
+   File: plugins/group/notifsholat.js - Toggle notifikasi sholat untuk grup ini
+72. .notiftidur | Alias: .jadwaltidur, .tidurreminder, .sleepreminder
+   File: plugins/utility/notiftidur.js - Atur pengingat waktu tidur otomatis
+73. .open | Alias: .buka, .opengroup, .bukagroup [Admin, BotAdmin, Group]
+   File: plugins/group/open.js - Membuka grup agar semua member bisa chat
+74. .pin | Alias: .pinmsg, .pinpesan [Admin, BotAdmin, Group]
+   File: plugins/group/pin.js - Pin pesan penting di grup
+75. .poll | Alias: .voting, .vote, .survei [Group]
+   File: plugins/group/poll.js - Buat polling/voting di grup
+76. .promote | Alias: .jadiadmin, .admin [Admin, BotAdmin, Group]
+   File: plugins/group/promote.js - Jadikan member sebagai admin
+77. .publicthisgc | Alias: .publicgc, .publicgroup, .publicthisgroup [Owner, Group]
+   File: plugins/group/publicthisgc.js - Aktifkan mode public hanya di grup ini
+78. .resetgoodbye | Alias: .delgoodbye, .cleargoodbye [Admin, Group]
+   File: plugins/group/resetgoodbye.js - Reset goodbye message ke default
+79. .resetintro | Alias: .introdel, .delintro, .deleteintro [Admin, Group]
+   File: plugins/group/resetintro.js - Reset intro grup ke default (admin only)
+80. .resetlinkgc | Alias: .resetlink, .revokelink, .newlink [Admin, BotAdmin, Group]
+   File: plugins/group/resetlinkgc.js - Reset link invite grup
+81. .resetrulesgrup | Alias: .resetgrouprules [Admin, Group]
+   File: plugins/group/resetrulesgrup.js - Reset rules grup ke default (admin only)
+82. .resetwarn | Alias: .clearwarn, .hapuswarn, .delwarn [Admin, Group]
+   File: plugins/group/resetwarn.js - Reset warning member
+83. .resetwelcome | Alias: .delwelcome, .clearwelcome [Admin, Group]
+   File: plugins/group/resetwelcome.js - Reset welcome message ke default
+84. .rpg | Alias: .togglerpg [Admin, Group]
+   File: plugins/group/rpg.js - Mengaktifkan atau menonaktifkan fitur RPG di grup
+85. .rulesgrup | Alias: .grouprules, .aturangrup, .grules [Group]
+   File: plugins/group/rulesgrup.js - Menampilkan rules/aturan grup
+86. .rvo
+   File: plugins/group/openvo.js - Membuka pesan 1x lihat yang di-reply
+87. .selfthisgc | Alias: .selfgc, .selfgroup, .selfthisgroup [Owner, Group]
+   File: plugins/group/selfthisgc.js - Aktifkan mode self hanya di grup ini
+88. .setdeskgc | Alias: .setdesc, .setdescgc, .setdeskripsi, .setdesk [Admin, BotAdmin, Group]
+   File: plugins/group/setdeskgc.js - Mengubah deskripsi grup
+89. .setgoodbye | Alias: .customgoodbye [Admin, Group]
+   File: plugins/group/setgoodbye.js - Set custom goodbye message
+90. .setintro | Alias: .setperkenalan, .introset [Admin, Group]
+   File: plugins/group/setintro.js - Set pesan intro grup (admin only)
+91. .setnamegc | Alias: .setnamegrup, .setgcname, .setnamegroup, .setnamagrup [Admin, BotAdmin, Group]
+   File: plugins/group/setnamegc.js - Mengubah nama grup
+92. .setppgc | Alias: .setprofilegc, .setppgroup, .setppgrup [Admin, BotAdmin, Group]
+   File: plugins/group/setppgc.js - Mengubah foto profil grup
+93. .setrulesgrup | Alias: .setgrouprules, .setaturangrup [Admin, Group]
+   File: plugins/group/setrulesgrup.js - Set rules/aturan grup custom (admin only)
+94. .setwelcome | Alias: .customwelcome [Admin, Group]
+   File: plugins/group/setwelcome.js - Set custom welcome message
+95. .slowmode | Alias: .slow, .setslowmode [Admin, Group]
+   File: plugins/group/slowmode.js - Slowmode grup — batasi kecepatan pesan member
+96. .tagall | Alias: .all, .everyone [Admin, Group]
+   File: plugins/group/tagall.js - Tag semua member grup
+97. .tagnotadmin | Alias: .tagnonadmin, .tagmember [Admin, Group]
+   File: plugins/group/tagnotadmin.js - Tag semua member yang bukan admin di grup
+98. .tam | Alias: .topactive, .topmember [Group]
+   File: plugins/group/tam.js - Lihat top member paling aktif di grup
+99. .topchat | Alias: .chatstat, .chatstats, .totalchat, .topmembers, .leaderboard [Group]
+   File: plugins/group/topchat.js - Lihat statistik chat member di grup
+100. .totag | Alias: .tagall2, .mentionall [Admin, BotAdmin, Group]
+   File: plugins/group/totag.js - Tag semua member dengan reply pesan
+101. .unmute | Alias: .unbisukan [Admin, Group]
+   File: plugins/group/unmute.js - Membuka mute grup
+102. .unmutegc | Alias: .unmutegrup, .unmutebot, .unblockbot, .unlockbot [Admin, Group]
+   File: plugins/group/unmutegc.js - Buka blokir command bot untuk member di grup
+103. .unmutemember | Alias: .unmutmember, .unsilentmember, .unbisukanmember, .listmutemember, .listmute [Admin, BotAdmin, Group]
+   File: plugins/group/unmutemember.js - Membuka mute member tertentu
+104. .warn | Alias: .warning, .peringatan [Admin, Group]
+   File: plugins/group/warn.js - Memberi peringatan kepada member
+105. .welcome | Alias: .wc [Admin, Group]
+   File: plugins/group/welcome.js - Mengatur welcome message untuk grup
+
+[INFO] (12 item)
+------------------------------------------------------------------------
+1. .benefitpartner | Alias: .partnerbenefits, .keuntunganpartner
+   File: plugins/info/benefitpartner.js - Lihat keuntungan menjadi partner bot
+2. .bluearchive-char | Alias: .bachar
+   File: plugins/info/bluearchive-char.js - Lihat info character Blue Archive
+3. .fiturpremium | Alias: .listprem, .listpremium, .fiturprem
+   File: plugins/info/fiturpremium.js - Melihat daftar seluruh fitur premium bot
+4. .gag | Alias: .growagarden, .gaginfo
+   File: plugins/info/gag.js - Menampilkan informasi stok Grow a Garden
+5. .gag2 | Alias: .growagarden2
+   File: plugins/info/gag2.js - Cek stock Grow a Garden dengan fitur watch
+6. .gempa | Alias: .bmkg, .infogempa, .earthquake
+   File: plugins/info/gempa.js - Info gempa terkini dari BMKG
+7. .harilibur | Alias: .libur, .harinasional
+   File: plugins/info/harilibur.js - Menampilkan informasi hari libur dan hari nasional mendatang
+8. .howmuchenergy | Alias: .cekenergi
+   File: plugins/info/howmuchenergy.js - Mengecek penggunaan energi banyak fitur sekaligus
+9. .infotourney | Alias: .tourney, .turnamen, .mltourney
+   File: plugins/info/infotourney.js - Info turnamen Mobile Legends terbaru
+10. .jadwalbola | Alias: .bola, .football, .soccer, .jadwalsepakbola
+   File: plugins/info/jadwalbola.js - Lihat jadwal pertandingan sepak bola
+11. .livescore | Alias: .skorbola, .livebola, .skor
+   File: plugins/info/livescore.js - Menampilkan live score pertandingan sepak bola dari Goal.com
+12. .whatrolethis | Alias: .whatrole, .cekrole, .cekakses
+   File: plugins/info/whatrolethis.js - Cek persyaratan akses banyak fitur sekaligus
+
+[ISLAMIC] (2 item)
+------------------------------------------------------------------------
+1. .murrotal | Alias: .murottal, .audioquran, .quraudio
+   File: plugins/islamic/murrotal.js - Dengarkan audio murottal Al-Quran berdasarkan surah
+2. .quran | Alias: .surah, .alquran, .bacaquran
+   File: plugins/islamic/quran.js - Baca ayat Al-Quran berdasarkan nama surah
+
+[JPM] (1 item)
+------------------------------------------------------------------------
+1. .jpm | Alias: .jasher, .jaser, .jpmht, .jpmhidetag, .jpmch, .jpmchannel, .autojpm, .autojasher, .stopjpm, .stopjasher, .setdelayjpm, .delayjpm, .jedajpm, .setjedajpm, .jpmupdate, .updatejpm, .broadcastupdate, .blacklistjpm, .bljpm, .jpmbl, .jpmblacklist, .blautojpm, .blacklistautojpm, .autojpmbl [Owner]
+   File: plugins/jpm/jpm.js - Sistem JPM lengkap: broadcast, hidetag, channel, auto, blacklist, delay, update
+
+[LINODE] (1 item)
+------------------------------------------------------------------------
+1. .linode2gb, .linode4gb, .linode8gb, .linode16gb, .listlinode, .onlinode, .offlinode, .rebootlinode, .rebuildlinode, .delinode, .saldolinode, .sisalinode, .cekvpslinode [Owner]
+   File: plugins/panel/linode.js - Linode VPS Management
+
+[MAIN] (22 item)
+------------------------------------------------------------------------
+1. .allmenu | Alias: .fullmenu, .am, .allcommand, .semua
+   File: plugins/main/allmenu.js - Menampilkan semua command lengkap per kategori
+2. .benefitowner | Alias: .ownerbenefits, .ownerfitur
+   File: plugins/main/benefitowner.js - Lihat penjelasan dan daftar fitur khusus Owner
+3. .benefitpremium | Alias: .premiumbenefits, .premiumfitur, .benefitprem
+   File: plugins/main/benefitpremium.js - Lihat penjelasan dan daftar fitur khusus Premium
+4. .carifitur | Alias: .searchcmd, .findcmd, .cari, .search, .cf
+   File: plugins/main/carifitur.js - Mencari fitur berdasarkan keyword dengan detail lengkap
+5. .donasi | Alias: .donate, .donation, .support, .saweria, .trakteer
+   File: plugins/main/donasi.js - Informasi donasi untuk mendukung bot dengan QRIS
+6. .help | Alias: .bantuan, .panduan, .commandhelp
+   File: plugins/main/help.js - Menampilkan deskripsi dan contoh penggunaan sebuah command
+7. .jadibot | Alias: .jadibotqr, .becomebot, .bot [Premium]
+   File: plugins/main/jadibot.js - Jadikan nomor kamu menjadi bot (Pairing Code / QR)
+8. .leaderboard | Alias: .lb, .top, .leaderboard, .ranking, .rank, .topglobal, .topbalance, .topbal, .topkoin, .topcoin, .topmoney, .toplimit, .topexp, .topxp, .toplevel, .topenergi, .topenergy
+   File: plugins/main/leaderboard.js - Lihat leaderboard global (koin, exp, energi)
+9. .mainmenu | Alias: .featuremenu, .fiturutama
+   File: plugins/main/featuremenu.js - Katalog terpadu fitur main dan game bot
+10. .menu | Alias: .commands, .m
+   File: plugins/main/menu.js - Menampilkan menu utama bot
+11. .menucat | Alias: .mc, .category, .cat
+   File: plugins/main/menucat.js - Menampilkan commands dalam kategori tertentu
+12. .owner | Alias: .creator, .dev, .developer
+   File: plugins/main/owner.js - Menampilkan kontak owner bot
+13. .ping | Alias: .speed, .p, .latency, .sys, .status, .alive
+   File: plugins/main/ping.js - Cek performa dan status sistem bot secara real-time
+14. .ping2 | Alias: .speed2, .p2, .latency2, .sys2, .status2
+   File: plugins/main/ping2.js - Cek performa dan status sistem bot secara real-time
+15. .rules | Alias: .aturanbot, .botrules
+   File: plugins/main/rules.js - Menampilkan rules/aturan bot
+16. .sc | Alias: .script
+   File: plugins/main/sc.js - Link script bot wa terbaru
+17. .stats | Alias: .botstats, .status, .stat
+   File: plugins/main/stats.js - Menampilkan statistik bot
+18. .stopjadibot | Alias: .berhentijadibot, .stopbot, .unjadibot
+   File: plugins/main/stopjadibot.js - Hentikan sesi jadibot kamu
+19. .system | Alias: .ram, .cpu, .disk, .latency, .ping
+   File: plugins/main/system.js - Menampilkan informasi sistem (RAM, CPU, Disk, Latency)
+20. .totalfitur | Alias: .totalfeature, .totalcmd, .countplugin, .distribusi
+   File: plugins/main/totalfitur.js - Lihat total fitur/command bot
+21. .tqto | Alias: .thanksto, .credits, .kredit
+   File: plugins/main/tqto.js - Menampilkan daftar kontributor bot
+22. .weather | Alias: .cuaca
+   File: plugins/main/weather.js - Melihat cuaca terkini berdasarkan nama kota
+
+[MAKER] (2 item)
+------------------------------------------------------------------------
+1. .musiccard | Alias: .mcard, .spotifycard
+   File: plugins/canvas/musiccard.js - Membuat kartu musik (music card) keren dari gambar yang dikirim.
+2. .ttp | Alias: .texttopicture
+   File: plugins/sticker/ttp.js - Membuat stiker keren dari teks
+
+[MEDIA] (2 item)
+------------------------------------------------------------------------
+1. .mengkane
+   File: plugins/media/mengkane.js - Kirim musik mengkane (mengkane1 - mengkane55)
+2. .music
+   File: plugins/media/music.js - Koleksi musik 1-65
+
+[OWNER] (152 item)
+------------------------------------------------------------------------
+1. .addbalance | Alias: .givebalance, .setbalance, .setsaldo [Owner]
+   File: plugins/owner/addbalance.js - Memberikan atau mengatur balance virtual user
+2. .addenergi | Alias: .tambahenergi, .giveenergi, .addenergy [Owner]
+   File: plugins/owner/addenergi.js - Tambah energi user
+3. .addenergiall | Alias: .addenergianall, .bonusenergiall [Owner, Group]
+   File: plugins/owner/addlimitall.js - Menambahkan limit/energi ke semua member grup
+4. .addexp | Alias: .tambahexp, .giveexp, .addxp [Owner]
+   File: plugins/owner/addexp.js - Tambah exp user (max 9 Miliar)
+5. .addkoin | Alias: .tambahkoin, .givekoin, .addcoin, .adddcoin [Owner]
+   File: plugins/owner/addkoin.js - Tambah koin user (max 9 Triliun)
+6. .addlevel | Alias: .tambahlevel, .givelevel, .addlvl [Owner]
+   File: plugins/owner/addlevel.js - Tambah level user (via exp)
+7. .addowner | Alias: .addown, .setowner, .delowner, .dedown, .ownerlist, .listowner [Owner]
+   File: plugins/owner/addowner.js - Kelola owner bot (mode-aware)
+8. .addpartner | Alias: .delpartner, .listpartner [Owner]
+   File: plugins/owner/addpartner.js - Kelola daftar partner bot
+9. .addplugin | Alias: .addpl, .tambahplugin [Owner]
+   File: plugins/owner/addplugin.js - Tambah plugin baru dari code yang di-reply
+10. .addprefix, .gantiprefix, .setprefix, .delprefix, .listprefix, .resetprefix, .allsymbol, .noprefix | Alias: .multiprefix [Owner]
+   File: plugins/owner/prefix.js - Manajemen multiprefix (semua simbol awalan & tanpa prefix)
+11. .addprem | Alias: .addpremium, .setprem, .delprem, .delpremium, .listprem, .premlist [Owner]
+   File: plugins/owner/addprem.js - Kelola premium users
+12. .addpremall | Alias: .addpremiumall, .setpremall [Owner, Group]
+   File: plugins/owner/addpremall.js - Menambahkan semua member grup ke premium
+13. .addsewa | Alias: .sewaadd, .tambahsewa [Owner]
+   File: plugins/owner/addsewa.js - Tambah grup ke whitelist sewa + auto join
+14. .akses | Alias: .addakses, .delakses, .listakses, .addaccess, .delaccess, .listaccess [Owner]
+   File: plugins/owner/akses.js - Grant temporary/permanent command access to users
+15. .aksesbot | Alias: .botakses, .botaccess, .accessbot [Owner]
+   File: plugins/owner/aksesbot.js - Mengatur siapa dan dari chat mana bot dapat digunakan
+16. .aktifaudiomenu | Alias: .audiomenu, .setaudiomenu, .toggleaudiomenu [Owner]
+   File: plugins/owner/aktifaudiomenu.js - Toggle audio saat menampilkan menu
+17. .anticall | Alias: .antitelpon, .antitelp, .rejectcall [Owner]
+   File: plugins/owner/anticall.js - Auto tolak panggilan masuk
+18. .arsip, .archive [Owner]
+   File: plugins/owner/arsip.js - Arsipkan/buka arsip chat
+19. .autobackup | Alias: .backup, .ab [Owner]
+   File: plugins/owner/autobackup.js - Kelola sistem auto backup
+20. .autobio | Alias: .autostatus [Owner]
+   File: plugins/owner/autobio.js - Mengatur pembaruan bio WhatsApp bot secara otomatis
+21. .autojoingc | Alias: .autojoin, .autojoingroup [Owner]
+   File: plugins/owner/autojoingc.js - Auto join grup dari link yang terdeteksi di chat
+22. .autoreactsw | Alias: .autoreaksi, .reactsw, .autoreactstory [Owner]
+   File: plugins/owner/autoreactsw.js - Auto react semua status/story WA
+23. .autoread | Alias: .readchat, .autobaca [Owner]
+   File: plugins/owner/autoread.js - Auto read pesan masuk
+24. .autoreadsw | Alias: .autoreadstory, .readstory, .bacasw [Owner]
+   File: plugins/owner/autoreadsw.js - Auto read semua status/story WA
+25. .autosholat | Alias: .sholat, .autoadzan [Owner]
+   File: plugins/owner/autosholat.js - Toggle pengingat waktu sholat otomatis dengan audio adzan dan tutup grup
+26. .autotyping | Alias: .typing, .autoketik [Owner]
+   File: plugins/owner/autotyping.js - Auto typing indicator saat menerima pesan
+27. .baca, .read, .markread [Owner]
+   File: plugins/owner/baca.js - Tandai pesan sebagai sudah dibaca
+28. .backupdb | Alias: .dbbackup, .backupstore, .storebackup [Owner]
+   File: plugins/owner/backupdb.js - Backup database/store dan kirim ke owner
+29. .backupsc | Alias: .backup, .backupscript, .backupsource [Owner]
+   File: plugins/owner/backupsc.js - Backup script bot dalam bentuk zip
+30. .ban | Alias: .addban, .block [Owner]
+   File: plugins/owner/ban.js - Memblokir user dari mengguvinon bot
+31. .bcgc | Alias: .broadcastgc, .bcgroup, .jedabcgc, .delaybcgc, .setjedabcgc, .stopbcgc, .stopbroadcastgc [Owner]
+   File: plugins/owner/bcgc.js - Broadcast pesan ke semua grup dengan dukungan semua jenis media
+32. .bcpc | Alias: .broadcastpc, .bcprivate [Owner]
+   File: plugins/owner/bcpc.js - Broadcast pesan ke semua kontak private chat
+33. .bcpcjeda | Alias: .delaybcpc, .jedabcpc, .setjedabcpc [Owner]
+   File: plugins/owner/bcpcjeda.js - Atur jeda broadcast private chat
+34. .block, .blokir [Owner]
+   File: plugins/owner/block.js - Blokir nomor WhatsApp
+35. .botafk | Alias: .afkbot, .afkmode [Owner]
+   File: plugins/owner/botafk.js - Mode AFK untuk bot - bot tidak merespon command, hanya reply pesan AFK
+36. .botmode | Alias: .setmode, .mode [Owner]
+   File: plugins/owner/botmode.js - Mengatur mode bot (md/cpanel/store/pushkontak/all)
+37. .buatgrup, .creategroup, .newgroup [Owner]
+   File: plugins/owner/buatgrup.js - Buat grup baru
+38. .buatsaluran, .createsaluran, .createnewsletter [Owner]
+   File: plugins/owner/buatsaluran.js - Buat saluran/newsletter baru
+39. .capenergi | Alias: .setenergi [Owner]
+   File: plugins/owner/capenergi.js - Mengubah potongan energi banyak fitur sekaligus
+40. .capfree | Alias: .capgratis, .setfree [Owner]
+   File: plugins/owner/capfree.js - Mengecap banyak fitur sekaligus menjadi gratis
+41. .capprem | Alias: .cappremium, .setprem [Owner]
+   File: plugins/owner/capprem.js - Mengecap banyak fitur sekaligus menjadi premium
+42. .cekschedule | Alias: .cekscheduler, .schedulerstatus, .schedstatus [Owner]
+   File: plugins/owner/cekschedule.js - Melihat status semua scheduler bot
+43. .checkban [Owner]
+   File: plugins/owner/checkban.js - Check actual ban state
+44. .clearsessions | Alias: .clearsession, .delsession, .delsessions [Owner]
+   File: plugins/owner/clearsessions.js - Menghapus semua session di storage/sessions/
+45. .cmdvn | Alias: .voicecommand, .vncmd [Owner]
+   File: plugins/owner/cmdvn.js - Aktifkan command via voice note
+46. .colongpp | Alias: .stealpp, .malingpp, .ambilpp [Owner]
+   File: plugins/owner/colongpp.js - Ambil & pakai foto profil target sebagai PP bot
+47. .custompayment | Alias: .setpayment, .setpaytext [Owner]
+   File: plugins/owner/custompayment.js - Atur teks custom untuk .payment dengan placeholder
+48. .delenergi | Alias: .kurangenergi, .removeenergi, .hapusenergi, .delenergy [Owner]
+   File: plugins/owner/delenergi.js - Kurangi energi user
+49. .delexp | Alias: .kurangexp, .removeexp, .delxp [Owner]
+   File: plugins/owner/delexp.js - Kurangi exp user
+50. .delkoin | Alias: .kurangkoin, .removekoin, .delcoin, .delmoney [Owner]
+   File: plugins/owner/delkoin.js - Kurangi koin user
+51. .dellevel | Alias: .kuranglevel, .removelevel, .dellvl [Owner]
+   File: plugins/owner/dellevel.js - Kurangi level user (via exp)
+52. .delplugin | Alias: .delpl, .hapusplugin, .removeplugin [Owner]
+   File: plugins/owner/delplugin.js - Hapus plugin berdasarkan nama
+53. .delpremall | Alias: .delpremiumall, .removepremall [Owner, Group]
+   File: plugins/owner/delpremall.js - Menghapus semua member grup dari premium
+54. .delsewa | Alias: .sewadel, .hapussewa, .removesewa [Owner]
+   File: plugins/owner/delsewa.js - Hapus grup dari whitelist sewa
+55. .deploy | Alias: .vercel [Owner]
+   File: plugins/tools/deploy.js - Deploy HTML ke Vercel (reply code / file)
+56. .disableenergi, .enableenergi | Alias: .offenergi, .onenergi [Owner]
+   File: plugins/owner/energitoggle.js - Enable/disable sistem energi
+57. .disableplugin | Alias: .dplugin, .plugindisable, .offplugin [Owner]
+   File: plugins/owner/disableplugin.js - Menonaktifkan plugin tertentu
+58. .enableplugin | Alias: .eplugin, .pluginenable, .onplugin [Owner]
+   File: plugins/owner/enableplugin.js - Mengaktifkan kembali plugin yang dinonaktifkan
+59. .eval | Alias: .$, .ev, .evaluate, .=> [Owner]
+   File: plugins/owner/eval.js - Jalankan kode JavaScript (Owner Only)
+60. .exec | Alias: .>, .run, .execute [Owner]
+   File: plugins/owner/exec.js - Jalankan kode JS dari pesan yang di-reply (Owner Only)
+61. .ganti-asset | Alias: .gantiasset, .setasset [Owner]
+   File: plugins/owner/ganti-asset.js - All-in-one tools untuk ganti asset secara interaktif
+62. .ganticode | Alias: .replaceplugin, .updateplugin, .gantiplugin [Owner]
+   File: plugins/owner/ganticode.js - Ganti code plugin yang sudah ada
+63. .ganti-vino.jpg | Alias: .gantivino, .setvino [Owner]
+   File: plugins/owner/ganti-vino.js - Ganti gambar vino.jpg (thumbnail menu)
+64. .ganti-vino.mp3 | Alias: .gantivinoaudio, .setvinoaudio [Owner]
+   File: plugins/owner/ganti-vino-mp3.js - Ganti audio vino.mp3
+65. .ganti-vino.mp4 | Alias: .gantivinovideo, .setvinovideo [Owner]
+   File: plugins/owner/ganti-vino-mp4.js - Ganti video vino.mp4
+66. .ganti-vino2.jpg | Alias: .gantivino2, .setvino2 [Owner]
+   File: plugins/owner/ganti-vino2.js - Ganti gambar vino2.jpg
+67. .ganti-vino3.jpg | Alias: .gantivino3, .setvino3 [Owner]
+   File: plugins/owner/ganti-vino3.js - Ganti gambar vino3.jpg
+68. .ganti-vino-demote.jpg | Alias: .gantivinodemote, .setvinodemote [Owner]
+   File: plugins/owner/ganti-vino-demote.js - Ganti gambar vino-demote.jpg
+69. .ganti-vino-games.jpg | Alias: .gantigames, .setvinogames [Owner]
+   File: plugins/owner/ganti-vino-games.js - Ganti gambar vino-games.jpg (thumbnail games)
+70. .ganti-vino-goodbye.jpg | Alias: .gantigoodbye, .setvinogoodbye [Owner]
+   File: plugins/owner/ganti-vino-goodbye.js - Ganti gambar vino-goodbye.jpg (thumbnail goodbye)
+71. .ganti-vino-levelup.jpg | Alias: .gantivinolevelup, .setvinolevelup [Owner]
+   File: plugins/owner/ganti-vino-levelup.js - Ganti gambar vino-levelup.jpg
+72. .ganti-vino-promote.jpg | Alias: .gantivinopromote, .setvinopromote [Owner]
+   File: plugins/owner/ganti-vino-promote.js - Ganti gambar vino-promote.jpg
+73. .ganti-vino-rpg.jpg | Alias: .gantirpg, .setvinorpg [Owner]
+   File: plugins/owner/ganti-vino-rpg.js - Ganti gambar vino-rpg.jpg (thumbnail rpg)
+74. .ganti-vino-rules.jpg | Alias: .gantirules, .setvinorules [Owner]
+   File: plugins/owner/ganti-vino-rules.js - Ganti gambar vino-rules.jpg (thumbnail rules)
+75. .ganti-vino-store.jpg | Alias: .gantistore, .setvinostore [Owner]
+   File: plugins/owner/ganti-vino-store.js - Ganti gambar vino-store.jpg (thumbnail store)
+76. .ganti-vino-v8.jpg | Alias: .gantivinov8, .setvinov8 [Owner]
+   File: plugins/owner/ganti-vino-v8.js - Ganti gambar vino-v8.jpg (thumbnail welcome)
+77. .ganti-vino-welcome.jpg | Alias: .gantiwelcome, .setvinowelcome [Owner]
+   File: plugins/owner/ganti-vino-welcome.js - Ganti gambar vino-welcome.jpg (thumbnail welcome)
+78. .ganti-vino-winner.jpg | Alias: .gantivinowinner, .setvinowinner [Owner]
+   File: plugins/owner/ganti-vino-winner.js - Ganti gambar vino-winner.jpg (thumbnail game winner)
+79. .ganti-namabot | Alias: .setnamabot, .setnamebot, .gantibot [Owner]
+   File: plugins/owner/ganti-namabot.js - Ganti nama bot di config.js
+80. .ganti-namadev | Alias: .setnamadev, .setnamedev, .gantideveloper [Owner]
+   File: plugins/owner/ganti-namadev.js - Ganti nama developer di config.js
+81. .ganti-namaowner | Alias: .setnamaowner, .setnameowner, .setownername [Owner]
+   File: plugins/owner/ganti-namaowner.js - Ganti nama owner (utama atau tambahan)
+82. .ganti-pp-kosong.jpg | Alias: .gantippkosong, .setppkosong [Owner]
+   File: plugins/owner/ganti-pp-kosong.js - Ganti gambar pp-kosong.jpg
+83. .gantiscraper | Alias: .replacescraper, .updatescraper, .gantiscrape [Owner]
+   File: plugins/owner/gantiscraper.js - Ganti code scraper yang sudah ada di src/scraper
+84. .get | Alias: .fetch, .http, .request, .curl [Owner]
+   File: plugins/owner/get.js - Advanced HTTP request tool (Owner Only)
+85. .getplugin | Alias: .gp, .getcode, .plugincode, .sourcecode [Owner]
+   File: plugins/owner/getplugin.js - Dapatkan source code plugin
+86. .goodbyeall | Alias: .gball, .globalgoodbye, .leaveall [Owner]
+   File: plugins/owner/goodbyeall.js - Aktifkan/nonaktifkan goodbye di semua grup
+87. .vino-large | Alias: .setvinolarge, .gantivinolarge [Owner]
+   File: plugins/owner/ganti-vino-large.js - Preset: Ganti gambar vino.jpg, serta vino-v7 hingga vino-v11.jpg sekaligus
+88. .hapusdata | Alias: .resetdata, .cleardata, .wipedata [Owner]
+   File: plugins/owner/hapusdata.js - Reset semua data database ke default
+89. .hapusgrup, .deletegrup, .delgrup [Owner]
+   File: plugins/owner/hapusgrup.js - Keluar dari grup / hapus grup
+90. .hapussaluran, .deletesaluran, .deletenewsletter [Owner]
+   File: plugins/owner/hapussaluran.js - Hapus saluran/newsletter
+91. .join | Alias: .joingrup, .joingroup, .gabung [Owner]
+   File: plugins/owner/join.js - Bot join ke grup via link invite, support reply pesan yang mengandung link
+92. .leave | Alias: .leavegrup, .leavegroup, .keluar, .bye [Owner]
+   File: plugins/owner/leave.js - Bot keluar dari grup
+93. .listban | Alias: .listbanned, .banlist [Owner]
+   File: plugins/owner/listban.js - Melihat daftar banned user
+94. .listjadibot | Alias: .jadibotlist, .alljadibot [Owner]
+   File: plugins/owner/listjadibot.js - Lihat semua session jadibot yang tersimpan
+95. .listjadibotaktif | Alias: .jadibotaktif, .activejadibots [Owner]
+   File: plugins/owner/listjadibotaktif.js - Lihat jadibot yang sedang aktif dengan detail
+96. .listsewa | Alias: .sewalist, .daftarsewa [Owner]
+   File: plugins/owner/listsewa.js - Lihat daftar grup yang terdaftar sewa
+97. .mutechat, .mute [Owner]
+   File: plugins/owner/mutechat.js - Mute/unmute chat
+98. .notiflimit | Alias: .notifenergi [Owner]
+   File: plugins/user/notiflimit.js - Mengaktifkan atau mematikan notifikasi potong limit secara global.
+99. .onlyadmin | Alias: .selfadmin, .publicadmin, .adminonly [Owner]
+   File: plugins/owner/onlyadmin.js - Hanya admin grup yang bisa akses command bot
+100. .onlygc | Alias: .onlygroup, .grouponly [Owner]
+   File: plugins/owner/onlygc.js - Toggle mode bot hanya di grup
+101. .onlypc | Alias: .onlyprivate, .privateonly [Owner]
+   File: plugins/owner/onlypc.js - Toggle mode bot hanya di private chat
+102. .onlythisgrup | Alias: .onlythisgroup, .lockgrup, .lockgroup [Owner, Group]
+   File: plugins/owner/onlythisgrup.js - Bot hanya aktif di grup ini saja
+103. .payment | Alias: .pay, .qris
+   File: plugins/owner/payment.js - Menampilkan info payment
+104. .pinchat, .pin [Owner]
+   File: plugins/owner/pinchat.js - Pin/unpin chat
+105. .pmblocker | Alias: .blockpm, .antipm [Owner]
+   File: plugins/owner/pmblocker.js - Blokir chat pribadi (DM) dari non-owner jika aktif
+106. .ptvch | Alias: .ptvchanel, .ptvstory [Owner]
+   File: plugins/owner/ptvch.js - Kirim video sebagai PTV ke channel
+107. .public | Alias: .publicmode, .open [Owner]
+   File: plugins/owner/public.js - Mengaktifkan mode public (semua user bisa akses)
+108. .renewsewa | Alias: .perpanjangsewa, .extendsewa [Owner]
+   File: plugins/owner/renewsewa.js - Perpanjang durasi sewa grup
+109. .resetdb | Alias: .cleardb, .wipedb [Owner]
+   File: plugins/owner/resetdb.js - Reset semua data database
+110. .resetlimitdefault | Alias: .defaultlimitreset [Owner]
+   File: plugins/owner/resetlimitdefault.js - Reset default limit ke config asli
+111. .resetrules | Alias: .resetbotrules [Owner]
+   File: plugins/owner/resetrules.js - Reset rules bot ke default
+112. .restart | Alias: .reset, .reboot, .restartbot [Owner]
+   File: plugins/owner/restart.js - Restart bot process (real restart)
+113. .sampah | Alias: .clearsampah, .cleartemp, .deltemp [Owner]
+   File: plugins/owner/sampah.js - Menghapus semua sampah di temp
+114. .savedb | Alias: .backupdb, .downloaddb, .getdb [Owner]
+   File: plugins/owner/savedb.js - Download file database
+115. .savekontak | Alias: .sv, .svkontak [Owner, Private]
+   File: plugins/owner/savekontak.js - Menyimpan kontak dari grup menjadi file VCF
+116. .schedule | Alias: .sched, .jadwal, .timer [Owner]
+   File: plugins/owner/schedule.js - Bikin reminder atau jadwal bebas dengan text custom
+117. .searchplugin | Alias: .splugin, .findplugin, .infoplugin [Owner]
+   File: plugins/owner/searchplugin.js - Cari dan tampilkan info plugin
+118. .self | Alias: .selfmode, .private-mode [Owner]
+   File: plugins/owner/self.js - Mengaktifkan mode self (hanya owner & bot yang bisa akses)
+119. .setallmenu | Alias: .allmenuvariant, .allmenustyle [Owner]
+   File: plugins/owner/setallmenu.js - Mengatur variant tampilan allmenu
+120. .setaudioallmenu | Alias: .setaudioam, .audioallmenu [Owner]
+   File: plugins/owner/setaudioallmenu.js - Mengatur gaya audio untuk All Menu
+121. .setgoodbyetype | Alias: .goodbyetype, .goodbyevariant, .goodbyestyle [Owner]
+   File: plugins/owner/setgoodbyetype.js - Mengatur variant tampilan goodbye message
+122. .setlimitdefault | Alias: .setdefaultlimit, .limitdefault [Owner]
+   File: plugins/owner/setlimitdefault.js - Set default limit untuk user baru
+123. .setlogin | Alias: .loginmethod, .setqr, .setpairing [Owner]
+   File: plugins/owner/setlogin.js - Mengatur metode login bot (QR Code atau Pairing Code)
+124. .setmenu | Alias: .menuvariant, .menustyle [Owner]
+   File: plugins/owner/setmenu.js - Mengatur variant tampilan menu
+125. .setmenucat | Alias: .menucatvariant, .menucatstyle [Owner]
+   File: plugins/owner/setmenucat.js - Mengatur variant tampilan menucat
+126. .setownertype | Alias: .ownertype, .ownervariant, .ownerstyle [Owner]
+   File: plugins/owner/setownertype.js - Mengatur variant tampilan owner message
+127. .setplan | Alias: .planuser, .ubahplan [Owner]
+   File: plugins/owner/setplan.js - Mengatur plan free, plus, atau pro untuk user
+128. .setreply | Alias: .replyvariant, .replystyle [Owner]
+   File: plugins/owner/setreply.js - Mengatur variant tampilan reply
+129. .setrules | Alias: .setbotrules, .setaturanbot [Owner]
+   File: plugins/owner/setrules.js - Set rules/aturan bot custom
+130. .setwelcometype | Alias: .welcometype, .welcomevariant, .welcomestyle [Owner]
+   File: plugins/owner/setwelcometype.js - Mengatur variant tampilan welcome message
+131. .sewabot | Alias: .sewa [Owner]
+   File: plugins/owner/sewabot.js - Toggle dan kelola sistem sewa bot
+132. .similarity | Alias: .setsimilarity, .sim [Owner]
+   File: plugins/owner/similarity.js - Mengaktifkan/menonaktifkan fitur similarity (saran typo)
+133. .sistemdaftar | Alias: .regmode, .wajibdaftar, .togglereg [Owner]
+   File: plugins/owner/sistemdaftar.js - Kelola sistem wajib daftar dan statistik pendaftaran
+134. .sistemenergi | Alias: .sistemlimit, .energimode, .limitmode [Owner]
+   File: plugins/owner/sistemenergi.js - Mengecek, menghidupkan, atau mematikan sistem energi secara global
+135. .sprem, .stickerpremium, .premiumsticker [Owner]
+   File: plugins/owner/sprem.js - Kirim ulang sticker sebagai premium (Lottie/AI)
+136. .srt | Alias: .shufflereplythumb, .shufflereply [Owner]
+   File: plugins/owner/srt.js - Sistem Shuffle Reply Thumb (SRT) untuk reply random image interaktif
+137. .star, .bintang [Owner]
+   File: plugins/owner/star.js - Beri/hapus bintang pada pesan
+138. .startschedule | Alias: .startscheduler, .schedstart, .resumeschedule [Owner]
+   File: plugins/owner/startschedule.js - Memulai ulang scheduler tertentu atau semua
+139. .stop | Alias: .shutdown, .kill [Owner]
+   File: plugins/owner/stop.js - Stop bot process
+140. .stopalljadibot | Alias: .stopsemuajadibot, .killalljadibots [Owner]
+   File: plugins/owner/stopalljadibot.js - Hentikan semua jadibot yang aktif
+141. .stopbcpc | Alias: .stopbroadcastpc [Owner]
+   File: plugins/owner/stopbcpc.js - Hentikan broadcast private yang sedang berjalan
+142. .stopdandeletejadibot | Alias: .deletejadibot, .removejadibot, .hapusjadibot [Owner]
+   File: plugins/owner/stopdandeletejadibot.js - Stop dan hapus session jadibot user secara permanen
+143. .stopschedule | Alias: .stopscheduler, .schedstop, .pauseschedule [Owner]
+   File: plugins/owner/stopschedule.js - Menghentikan scheduler tertentu atau semua
+144. .swgc | Alias: .statusgrup, .swgroup, .groupstory, .toswgc [Owner]
+   File: plugins/owner/swgc.js - Post Group Status/Story ke grup pilihan (border hijau)
+145. .swgcall | Alias: .swgcsemua, .swgcbroadcast, .swgcbc, .groupstoryall [Owner]
+   File: plugins/owner/swgcall.js - Post Group Status/Story ke SEMUA grup sekaligus (border hijau)
+146. .swgcv2 | Alias: .statusgrupv2 [Owner]
+   File: plugins/owner/swgcv2.js - Post Group Status V2 ke grup pilihan
+147. .swgcv2all | Alias: .statusgrupv2all [Owner]
+   File: plugins/owner/swgcv2all.js - Post Group Status V2 ke SEMUA grup
+148. .templateplugin | Alias: .tplplugin, .plugin-template [Owner]
+   File: plugins/owner/templateplugin.js - Generate plugin template (Owner Only)
+149. .unban | Alias: .delban, .unblock [Owner]
+   File: plugins/owner/unban.js - Menghapus user dari daftar banned
+150. .unblock, .unblocknomor [Owner]
+   File: plugins/owner/unblock.js - Buka blokir nomor WhatsApp
+151. .upch | Alias: .uploadch, .uploadsaluran, .uch [Owner]
+   File: plugins/owner/upch.js - Upload gambar, audio, video, atau teks ke saluran
+152. .welcomeall | Alias: .wcall, .globalwelcome [Owner]
+   File: plugins/owner/welcomeall.js - Aktifkan/nonaktifkan welcome di semua grup
+
+[PANEL] (21 item)
+------------------------------------------------------------------------
+1. .addseller | Alias: .addreseller, .delseller, .delreseller, .listseller, .listreseller
+   File: plugins/panel/seller.js - Kelola seller/reseller panel
+2. .addseller | Alias: .addreseller, .delseller, .delreseller, .listseller, .listreseller
+   File: plugins/panel/addseller.js - Kelola seller/reseller panel
+3. .cadmin
+   File: plugins/panel/cadmin.js - Buat admin panel baru (v1-v5)
+4. .cekjeda | Alias: .jedastatus, .statusjeda
+   File: plugins/panel/cekjeda.js - Cek status jeda panel create
+5. .cpanel | Alias: .panelmenu, .menupanel
+   File: plugins/panel/cpanel.js - Menu panel pterodactyl (v1-v5)
+6. .createserver | Alias: .unlimited
+   File: plugins/panel/createserver.js - Create server panel dengan spesifikasi RAM (v1-v5)
+7. .deladmin
+   File: plugins/panel/deladmin.js - Hapus admin panel (v1-v5)
+8. .delpanel | Alias: .hapuspanel, .deletepanel [Owner]
+   File: plugins/panel/delpanel.js - Hapus panel (server + user)
+9. .delserver
+   File: plugins/panel/delserver.js - Hapus server dari panel (v1-v5)
+10. .gcseller [Owner, Group]
+   File: plugins/panel/gcseller.js - Daftarkan grup sebagai GC Seller panel (akses command create server)
+11. .installtemabilling | Alias: .installthemabilling, .temabilling [Owner]
+   File: plugins/panel/installtemabilling.js - Install tema Billing untuk panel Pterodactyl via SSH
+12. .installtemaenigma | Alias: .installthemaenigma, .temaenigma [Owner]
+   File: plugins/panel/installtemaenigma.js - Install tema Enigma untuk panel Pterodactyl via SSH
+13. .installtemanebula | Alias: .installthemanebula, .temanebula, .nebulatheme [Owner]
+   File: plugins/panel/installtemanebula.js - Install tema Nebula (AtasBawahCantik) untuk panel Pterodactyl via SSH
+14. .installtemastellar | Alias: .installthemastellar, .temastellar [Owner]
+   File: plugins/panel/installtemastellar.js - Install tema Stellar untuk panel Pterodactyl via SSH
+15. .jedacreate | Alias: .setjeda, .paneljeda, .jedapanel [Owner]
+   File: plugins/panel/jedacreate.js - Set jeda waktu untuk semua panel create command
+16. .listadmin
+   File: plugins/panel/listadmin.js - List semua admin panel (v1-v5)
+17. .listserver
+   File: plugins/panel/listserver.js - List semua server di panel (v1-v5)
+18. .listuser
+   File: plugins/panel/listuser.js - List semua user di panel (v1-v5)
+19. .rolemanager
+   File: plugins/panel/rolemanager.js - Kelola owner/ceo/reseller per server
+20. .serverinfo
+   File: plugins/panel/serverinfo.js - Info detail server (v1-v5)
+21. .uinstalltema, .uninstalltema, .removetema, .hapustema [Owner]
+   File: plugins/panel/uninstalltema.js - Uninstall tema Pterodactyl via SSH
+
+[PRIMBON] (8 item)
+------------------------------------------------------------------------
+1. .artinama | Alias: .namameaning, .artinamaku
+   File: plugins/primbon/artinama.js - Cek arti nama menurut primbon
+2. .kecocokannamapasangan | Alias: .cocoknama, .matchname
+   File: plugins/primbon/kecocokannamapasangan.js - Cek kecocokan nama pasangan
+3. .nomerhoki | Alias: .nomorhoki, .ceknomor
+   File: plugins/primbon/nomerhoki.js - Cek keberuntungan nomor HP
+4. .potensipenyakit | Alias: .cekpenyakit, .penyakit
+   File: plugins/primbon/potensipenyakit.js - Cek potensi penyakit berdasarkan tanggal lahir
+5. .ramalanjodoh | Alias: .jodoh, .cekjodoh
+   File: plugins/primbon/ramalanjodoh.js - Ramalan jodoh berdasarkan primbon Jawa
+6. .sifatusahabisnis | Alias: .usahabisnis, .sifatbisnis
+   File: plugins/primbon/sifatusahabisnis.js - Cek sifat usaha/bisnis berdasarkan tanggal lahir
+7. .tafsirmimpi | Alias: .artimimpi, .mimpi
+   File: plugins/primbon/tafsirmimpi.js - Cari tafsir mimpi
+8. .zodiak | Alias: .horoscope, .ramalan
+   File: plugins/primbon/zodiak.js - Ramalan zodiak
+
+[RANDOM] (6 item)
+------------------------------------------------------------------------
+1. .barandom | Alias: .bluearchive, .ba
+   File: plugins/random/barandom.js - Random gambar Blue Archive
+2. .lahelu | Alias: .randommeme
+   File: plugins/random/lahelu.js - Random gambar lahelu
+3. .loli
+   File: plugins/random/anime.js - Random gambar anime/reaction (Nexray Source)
+4. .meme | Alias: .randommeme, .memeindonesia
+   File: plugins/random/meme.js - Random meme Indonesia
+5. .ppcouple | Alias: .cp, .ppcp [Group]
+   File: plugins/random/couple.js - Random gambar pp couple
+6. .quotesimage | Alias: .quoteimg, .quotes-image, .qimg
+   File: plugins/random/quotesimage.js - Random quotes image
+
+[RELIGI] (4 item)
+------------------------------------------------------------------------
+1. .asmaulhusna | Alias: .asmaul, .husna, .99names
+   File: plugins/religi/asmaulhusna.js - 99 Nama Allah (Asmaul Husna)
+2. .audioquran | Alias: .audio-quran, .murottal
+   File: plugins/religi/audioquran.js - Cari dan putar audio Al-Quran dari berbagai Qari (mp3quran)
+3. .islami | Alias: .asmaulhusna, .niatsholat, .niatshalat, .surah, .doa, .berdoa, .gislam
+   File: plugins/religi/islami.js - Kumpulan fitur Islami (Asmaul Husna, Niat Sholat, Surah, Doa, Artikel, Kata Mutiara)
+4. .jadwalsholat | Alias: .sholat, .prayertime, .jadwalsolat, .waktusolat, .waktusholat
+   File: plugins/religi/jadwalsholat.js - Menampilkan jadwal sholat real-time dari myquran.com
+
+[RPG] (73 item)
+------------------------------------------------------------------------
+1. .addmybalance | Alias: .claimbalance, .probalance
+   File: plugins/rpg/addmybalance.js - Pro menambahkan balance virtual ke saldo sendiri
+2. .adventure | Alias: .adv, .petualangan
+   File: plugins/rpg/adventure.js - Berpetualang untuk mendapat Exp dan hadiah
+3. .alchemy | Alias: .potion, .brew, .ramuan
+   File: plugins/rpg/alchemy.js - Buat potion dan ramuan dari herba
+4. .arena | Alias: .pvp, .battle, .fight [Group]
+   File: plugins/rpg/arena.js - Bertarung di arena PvP
+5. .bank | Alias: .atm, .nabung, .deposit, .tarik, .withdraw
+   File: plugins/rpg/bank.js - Bank system untuk menyimpan uang aman dari rampok
+6. .beg | Alias: .ngemis, .minta
+   File: plugins/rpg/beg.js - Mengemis untuk mendapatkan uang receh
+7. .berburu | Alias: .huntanimal, .buru
+   File: plugins/rpg/berburu.js - Berburu hewan untuk mendapat item
+8. .berladang | Alias: .farm, .tanam, .berkebun
+   File: plugins/rpg/berladang.js - Berladang untuk mendapat hasil panen
+9. .blacksmith | Alias: .tempa, .forge, .pandai
+   File: plugins/rpg/blacksmith.js - Tempa senjata dan armor dari material
+10. .boss | Alias: .raidboss, .bigboss
+   File: plugins/rpg/boss.js - Lawan boss untuk hadiah besar
+11. .breeding | Alias: .breed, .kawin, .petbreed [Group]
+   File: plugins/rpg/breeding.js - Breeding pets untuk mendapat pet baru
+12. .buykoin | Alias: .belikoin, .belicoin, .exptokoin, .exptocoin
+   File: plugins/rpg/buykoin.js - Tukar EXP menjadi Koin
+13. .casino | Alias: .judi, .gamble
+   File: plugins/rpg/casino.js - Bermain casino untuk judi
+14. .casino | Alias: .casinosuite, .coincasino, .slotcasino, .flipcasino, .dicecasino, .roulettecasino, .baccarat, .dragontiger, .sicbo, .suitguess, .limbo, .plinko, .oddeven, .numberguess, .fishguess, .mysterybox, .balance, .saldo, .leaderboard, .transfercoin, .dailybalance, .workcoin, .robcoin
+   File: plugins/rpg/casino-suite.js - Suite game kasino dan ekonomi balance virtual
+15. .casinostate | Alias: .bj, .hit, .stand, .double, .mines, .buka, .cashout, .hilo, .hi, .lo, .bank, .deposit, .withdraw, .achievement
+   File: plugins/rpg/casino-state.js - Game kasino sesi aktif dan bank balance virtual
+16. .challenge | Alias: .daily, .dailychallenge, .tantangan
+   File: plugins/rpg/challenge.js - Daily challenge untuk hadiah spesial
+17. .coinflip | Alias: .cf, .flip, .toss
+   File: plugins/rpg/coinflip.js - Gambling coin flip
+18. .cook | Alias: .masak
+   File: plugins/rpg/cook.js - Memasak makanan untuk menambah health
+19. .cooking | Alias: .chef
+   File: plugins/rpg/cooking.js - Masak makanan untuk stamina dan HP
+20. .craft | Alias: .buat, .create
+   File: plugins/rpg/craft.js - Craft item dari materials
+21. .crime | Alias: .curi, .jahat
+   File: plugins/rpg/crime.js - Melakukan kejahatan membobol ATM (risiko tinggi)
+22. .daily | Alias: .harian, .claim
+   File: plugins/rpg/daily.js - Klaim hadiah harian
+23. .dice | Alias: .dadu, .roll
+   File: plugins/rpg/dice.js - Lempar dadu untuk gambling
+24. .divorce | Alias: .cerai, .pisah
+   File: plugins/rpg/divorce.js - Bercerai dari pasangan
+25. .duel | Alias: .pvp, .fight [Group]
+   File: plugins/rpg/duel.js - Duel PvP dengan player lain
+26. .enchant | Alias: .upgrade, .enhance, .tingkatkan
+   File: plugins/rpg/enchant.js - Upgrade equipment dengan enchantment
+27. .expedition | Alias: .ekspedisi, .exp, .explore
+   File: plugins/rpg/expedition.js - Kirim ekspedisi otomatis untuk item
+28. .fishing | Alias: .rpgfish, .mancing
+   File: plugins/rpg/fishing.js - Memancing untuk mendapatkan ikan (RPG)
+29. .freelance | Alias: .desain, .koding
+   File: plugins/rpg/freelance.js - Mengerjakan project online klien bule
+30. .gacha | Alias: .spin, .pull, .lucky
+   File: plugins/main/gacha.js - Gacha untuk dapat hadiah random
+31. .garden | Alias: .kebun, .farm, .tanam
+   File: plugins/rpg/garden.js - Berkebun dan panen tanaman
+32. .gift | Alias: .kasih, .hadiah
+   File: plugins/rpg/gift.js - Beri hadiah ke pasangan untuk meningkatkan love
+33. .guild | Alias: .clan, .team, .kelompok
+   File: plugins/rpg/guild.js - Sistem guild/clan
+34. .heal | Alias: .sembuh, .recover
+   File: plugins/rpg/heal.js - Pulihkan health dengan istirahat (gratis tapi lama)
+35. .hourly | Alias: .jam, .perjam
+   File: plugins/rpg/hourly.js - Klaim hadiah per jam
+36. .hunt | Alias: .berburu, .hunting
+   File: plugins/rpg/hunt.js - Berburu hewan untuk mendapatkan daging dan kulit
+37. .inventory | Alias: .inv, .tas, .bag
+   File: plugins/rpg/inventory.js - Melihat isi inventory RPG
+38. .jualan | Alias: .dagang, .pedagang
+   File: plugins/rpg/jualan.js - Dagang asongan keliling
+39. .kurir | Alias: .antar, .paket
+   File: plugins/rpg/kurir.js - Nganter paket orang, awas anjing galak!
+40. .leveluprpg | Alias: .lvluprpg, .rpglevelup
+   File: plugins/rpg/leveluprpg.js - Toggle notifikasi level up RPG
+41. .life | Alias: .rpglife, .hidup, .lifestatus, .survival
+   File: plugins/rpg/life.js - Simulasi kehidupan RPG: bertani, ternak, karir, crafting, properti, pasar, dan survival
+42. .lottery | Alias: .gacha, .spin, .undian
+   File: plugins/rpg/lottery.js - Gacha/lottery untuk hadiah random
+43. .maling | Alias: .copet, .pickpocket
+   File: plugins/rpg/maling.js - Mencopet orang di pasar (lebih berisiko dari crime)
+44. .marry | Alias: .nikah, .wedding, .propose [Group]
+   File: plugins/rpg/marry.js - Menikahi player lain
+45. .meditation | Alias: .rest, .istirahat, .tidur, .sleep
+   File: plugins/rpg/meditation.js - Istirahat untuk pulihkan HP dan stamina
+46. .merchant | Alias: .npc, .toko, .tokoku
+   File: plugins/rpg/merchant.js - Jual beli item ke NPC merchant
+47. .mining | Alias: .mine, .tambang
+   File: plugins/rpg/mining.js - Menambang untuk mendapatkan ores dan gems
+48. .mulung | Alias: .scavenge, .kumpulsampah
+   File: plugins/rpg/mulung.js - Memulung untuk mengumpulkan barang
+49. .nambalban | Alias: .tambal, .bengkel
+   File: plugins/rpg/nambalban.js - Buka jasa tambal ban, awas ban meledak!
+50. .ngamen | Alias: .nyanyi, .konser
+   File: plugins/rpg/ngamen.js - Ngamen di jalanan untuk mencari koin
+51. .ngemis | Alias: .minta, .gembel
+   File: plugins/rpg/ngemis.js - Ngemis di jalanan dengan peluang dapat Nasi Bungkus (Tambah stamina)
+52. .ngojek | Alias: .ojek, .gojek, .ojol
+   File: plugins/rpg/ngojek.js - Ngojek untuk mendapat uang
+53. .nulis | Alias: .author, .wattpad
+   File: plugins/rpg/nulis.js - Nulis cerpen atau artikel untuk dapet royalti
+54. .nyapu | Alias: .cleaning, .bersih
+   File: plugins/rpg/nyapu.js - Nyapu jalan, siapa tau nemu barang jatuh!
+55. .parkir | Alias: .kangparkir, .markir
+   File: plugins/rpg/parkir.js - Jadi tukang parkir minimarket, waspada satpol PP!
+56. .pet | Alias: .mypet, .hewanku, .peliharaan
+   File: plugins/rpg/pet.js - Kelola pet/hewan peliharaan
+57. .petshop | Alias: .tokopet, .buypet, .belipet
+   File: plugins/rpg/petshop.js - Beli pet dari toko
+58. .quest | Alias: .misi, .mission, .bounty
+   File: plugins/rpg/quest.js - Ambil quest harian untuk reward bonus
+59. .rob | Alias: .rampok, .mug [Group]
+   File: plugins/rpg/rob.js - Rampok uang player lain (berisiko)
+60. .sellall | Alias: .jualsemua, .quicksell
+   File: plugins/rpg/sellall.js - Jual semua item yang bisa dijual sekaligus
+61. .shop | Alias: .beli, .jual, .toko, .store, .buy, .sell
+   File: plugins/rpg/shop.js - Beli dan jual item RPG
+62. .slot | Alias: .slots, .mesin
+   File: plugins/rpg/slot.js - Main slot machine gambling
+63. .stamina | Alias: .energy, .cekstamina
+   File: plugins/rpg/stamina.js - Cek dan pulihkan stamina
+64. .steal | Alias: .mencuri, .curi, .pickpocket
+   File: plugins/rpg/steal.js - Mencuri dari NPC untuk gold
+65. .streamer | Alias: .live, .vtuber
+   File: plugins/rpg/streamer.js - Live streaming game dapet donasi besar tapi resiko dibanned platform!
+66. .training | Alias: .train, .latihan, .workout
+   File: plugins/rpg/training.js - Latihan untuk meningkatkan stats
+67. .transfer | Alias: .tf, .kirim, .pay [Group]
+   File: plugins/rpg/transfer.js - Transfer uang atau item ke user lain
+68. .treasure | Alias: .chest, .peti, .openbox
+   File: plugins/rpg/treasure.js - Buka treasure chest untuk hadiah random
+69. .use | Alias: .pake, .makan, .open
+   File: plugins/rpg/use.js - Mengguvinon item consumable atau membuka crate
+70. .war | Alias: .battle, .combat, .warfight, .duelwar, .arsenal, .attack, .reload, .cover, .medkit, .equip, .buyweapon [Group]
+   File: plugins/rpg/war.js - Sistem pertarungan virtual dengan senjata, armor, stamina, amunisi, cover, dan duel
+71. .weekly | Alias: .mingguan
+   File: plugins/rpg/weekly.js - Claim hadiah mingguan (lebih besar dari daily)
+72. .woodcut | Alias: .chop, .nebang, .kayu
+   File: plugins/rpg/woodcut.js - Menebang pohon untuk mendapatkan kayu
+73. .work | Alias: .kerja, .job
+   File: plugins/rpg/work.js - Bekerja untuk mendapatkan uang
+
+[SEARCH] (39 item)
+------------------------------------------------------------------------
+1. .android1 | Alias: .an1
+   File: plugins/search/android1.js - Cari dan download APK MOD dari Android1
+2. .android1-get | Alias: .an1get, .an1dl
+   File: plugins/search/android1-get.js - Download APK dari Android1
+3. .animeapaini | Alias: .whatanime, .animesearch, .sauceanime, .searchanime
+   File: plugins/search/animeapaini.js - Identifikasi anime dari gambar/screenshot
+4. .apkmod | Alias: .modapk2, .apkpremium
+   File: plugins/search/apkmod.js - Cari dan download APK MOD Premium
+5. .apkmod-get | Alias: .apkmodget, .getapkmod
+   File: plugins/search/apkmod-get.js - Download APK MOD dari hasil pencarian
+6. .applemusic | Alias: .amusic, .am
+   File: plugins/search/applemusic.js - Cari lagu di Apple Music
+7. .bingimage | Alias: .imagesearch, .carigambar, .bingimg
+   File: plugins/search/bingimage.js - Cari artwork di Pixiv
+8. .chords | Alias: .chord, .kunci, .kuncigitar
+   File: plugins/search/chords.js - Cari chord/kunci gitar lagu
+9. .dafont | Alias: .nerdfont, .font
+   File: plugins/search/nerdfont.js - Cari font di DaFont
+10. .film | Alias: .movie, .nonton, .lk21
+   File: plugins/search/film.js - Cari film dan nonton online
+11. .filmget | Alias: .getfilm, .filmdetail, .filminfo
+   File: plugins/search/filmget.js - Ambil detail film
+12. .google | Alias: .gsearch, .googlenews
+   File: plugins/search/google.js - Cari berita di Google News
+13. .gsmarena | Alias: .gsm, .phonespec, .spesifikasi
+   File: plugins/search/gsmarena.js - Cari spesifikasi HP di GSMArena
+14. .lirik | Alias: .lyric, .lyrics, .liriklagu
+   File: plugins/search/lyrics.js - Cari lirik lagu
+15. .mangatoon | Alias: .mtoon, .mangatoonsearch, .searchmangatoon
+   File: plugins/search/mangatoon.js - Cari komik di Mangatoon
+16. .mcpedl | Alias: .mcpe, .mcpesearch, .searchmcpe
+   File: plugins/search/mcpedl.js - Cari map dan addon Minecraft PE dari MCPEDL
+17. .melolo | Alias: .melolodrama, .dramamelolo
+   File: plugins/search/melolo.js - Cari daftar drama pendek berdasarkan kategori dari Melolo
+18. .movieku | Alias: .movie, .film, .carifilm, .carimovie
+   File: plugins/search/movieku.js - Cari dan tampilkan informasi film lengkap dari Movieku beserta link download dalam berbagai kualitas
+19. .nerdfont-ambil | Alias: .dafont-ambil, .fontambil
+   File: plugins/search/nerdfont-ambil.js - Cari font di DaFont
+20. .npm | Alias: .npmsearch, .npmjs, .npmfind
+   File: plugins/search/npm.js - Search package di NPM registry
+21. .pap | Alias: .papcewe, .papcowo, .papfemboy
+   File: plugins/search/pap.js - Minta pap cewe, cowo, atau femboy dari Pinterest
+22. .pddikti | Alias: .dikti, .carimahasiswa
+   File: plugins/search/pddikti.js - Cari data Mahasiswa, Dosen, PT, dan Prodi dari PDDIKTI
+23. .pin | Alias: .pinsearch, .pinterestsearch, .pins
+   File: plugins/search/pin.js - Cari gambar di Pinterest (album)
+24. .pin2 | Alias: .pinterest2
+   File: plugins/search/pin2.js - Cari satu gambar acak di Pinterest dengan tombol next
+25. .pinvid | Alias: .pinvideo, .pinterestv, .pinv
+   File: plugins/search/pinvid.js - Search video Pinterest (album)
+26. .pixiv | Alias: .pixivsearch, .caripixiv
+   File: plugins/search/pixiv.js - Cari artwork di Pixiv
+27. .play | Alias: .playaudio, .ytplay, .playmusic
+   File: plugins/search/play.js - Putar musik dari YouTube (Nexray API)
+28. .playch | Alias: .pch, .playsaluran
+   File: plugins/search/playch.js - Putar musik ke saluran (convert opus)
+29. .playsoundcloud | Alias: .playsc
+   File: plugins/search/playsoundcloud.js - Cari dan download lagu dari SoundCloud
+30. .playtiktok | Alias: .ttplay, .tiktokplay
+   File: plugins/search/playtiktok.js - Cari dan kirim satu video TikTok terbaik
+31. .ptvsearch | Alias: .ptvs
+   File: plugins/search/ptvsearch.js - Cari video TikTok
+32. .searchthatsong | Alias: .sts, .carilagu
+   File: plugins/search/searchthatsong.js - Mencari detail sebuah lagu dari lirik atau potongan kata
+33. .soundcloud | Alias: .scsearch, .scs
+   File: plugins/search/soundcloud.js - Cari lagu di SoundCloud
+34. .spotify | Alias: .spotifysearch, .spsearch
+   File: plugins/search/spotify.js - Mencari daftar lagu di Spotify berdasarkan judul atau artis
+35. .spotplay | Alias: .splay, .sp
+   File: plugins/search/spotplay.js - Putar musik dari Spotify
+36. .tiktokfoto | Alias: .ttfoto, .ttphotosearch, .searchtiktokfoto
+   File: plugins/search/tiktokfoto.js - Cari foto TikTok dan kirim album gambar
+37. .ttsearch | Alias: .tiktoksearch, .tts, .searchtiktok
+   File: plugins/search/ttsearch.js - Cari video TikTok
+38. .wikipedia | Alias: .wiki, .wp
+   File: plugins/search/wikipedia.js - Mencari artikel lengkap dari Wikipedia
+39. .yts | Alias: .ytsearch, .youtubesearch
+   File: plugins/search/yts.js - Mencari video di YouTube berdasarkan kata kunci dan menampilkan detail lengkap beserta thumbnail.
+
+[STALKER] (14 item)
+------------------------------------------------------------------------
+1. .discordstalk | Alias: .dcstalk, .dsstalk, .stalkdc, .stalkdiscord
+   File: plugins/stalker/discordstalk.js - Stalk akun Discord berdasarkan User ID
+2. .ffstalk | Alias: .freefireid, .stalkff, .ff
+   File: plugins/stalker/ffstalk.js - Melihat informasi lengkap akun Free Fire berdasarkan ID.
+3. .genshinstalk | Alias: .genshin, .stalkgenshin, .gi
+   File: plugins/stalker/genshinstalk.js - Melihat informasi akun Genshin Impact berdasarkan UID.
+4. .githubstalk | Alias: .ghstalk, .stalkgh
+   File: plugins/stalker/githubstalk.js - Stalk akun GitHub
+5. .igstalk | Alias: .instagramstalk, .stalking
+   File: plugins/stalker/igstalk.js - Stalk akun Instagram
+6. .npmstalk | Alias: .stalknpm, .npms
+   File: plugins/stalker/npmstalk.js - Stalk akun NPM (Node Package Manager)
+7. .pintereststalk | Alias: .pinterestid, .stalkpinterest, .stalkpin
+   File: plugins/stalker/pintereststalk.js - Melihat informasi lengkap akun Pinterest berdasarkan username.
+8. .robloxplayer | Alias: .robloxsearch, .searchroblox, .robloxfind
+   File: plugins/stalker/robloxplayer.js - Search Roblox player by username
+9. .robloxstalk | Alias: .rblxstalk, .rbxstalk, .stalkroblox, .stalkrbx
+   File: plugins/stalker/robloxstalk.js - Stalk akun Roblox berdasarkan username
+10. .stalkdc | Alias: .discordstalk, .cekkdc, .stalkdiscord
+   File: plugins/stalker/stalkdc.js - Mengetahui info profil akun Discord berdasarkan ID
+11. .stalkml | Alias: .mlstalk, .ceknickml, .nickml
+   File: plugins/stalker/stalkml.js - Mengetahui nama/nickname akun Mobile Legends berdasarkan ID dan Server.
+12. .tiktokstalk | Alias: .ttstalk, .stalktt
+   File: plugins/stalker/tiktokstalk.js - Stalk akun TikTok
+13. .wastalk | Alias: .whatsappstalk, .stalkwa
+   File: plugins/stalker/wastalk.js - Stalk profile WhatsApp
+14. .ytstalk | Alias: .youtubestalk, .stalkyt
+   File: plugins/stalker/ytstalk.js - Stalk channel YouTube
+
+[STICKER] (22 item)
+------------------------------------------------------------------------
+1. .attp | Alias: .attp2, .attp3
+   File: plugins/sticker/attp.js - Membuat sticker animated text
+2. .brat | Alias: .bratmenu, .bratimg, .brattext
+   File: plugins/sticker/brat.js - Menu variant brat dan generator sticker brat
+3. .bratanime | Alias: .animebrat
+   File: plugins/sticker/bratanime.js - Membuat sticker brat anime
+4. .bratanime | Alias: .animebrat
+   File: plugins/sticker/animebrat.js - Membuat sticker brat
+5. .bratbahlil
+   File: plugins/sticker/bratbahlil.js - Membuat sticker brat bahlil
+6. .bratcewek | Alias: .cewekbrat, .bratperempuan, .bratgirl
+   File: plugins/sticker/bratcewek.js - Membuat sticker brat
+7. .bratgreen | Alias: .brat2
+   File: plugins/sticker/bratgreen.js - Membuat sticker brat ijo
+8. .brathd | Alias: .brathdsticker, .brathds
+   File: plugins/sticker/brathd.js - Membuat sticker brat HD
+9. .bratpatrick
+   File: plugins/sticker/bratpatrick.js - Membuat sticker brat patrick
+10. .bratsquidward
+   File: plugins/sticker/bratsquidward.js - Membuat sticker brat squidward
+11. .bratvid | Alias: .bratgif, .bratvideo
+   File: plugins/sticker/bratvid.js - Membuat sticker brat animated
+12. .bratvid2 | Alias: .bratv2
+   File: plugins/sticker/bratvid2.js - Generate brat video v2
+13. .bratwhite
+   File: plugins/sticker/bratwhite.js - Membuat sticker brat white
+14. .emojimix | Alias: .mixemoji, .emix
+   File: plugins/sticker/emojimix.js - Gabungkan 2 emoji menjadi 1
+15. .linesticker | Alias: .linepack, .line
+   File: plugins/sticker/linesticker.js - Download sticker pack LINE
+16. .pinpack | Alias: .ppack, .pinsticker, .pinsearchpack
+   File: plugins/sticker/pinpack.js - Cari gambar Pinterest lalu jadikan sticker pack
+17. .qc | Alias: .qcstc, .stcqc, .qcstic, .qcstick, .quotesticker
+   File: plugins/sticker/qc.js - Membuat sticker quote chat dengan warna custom
+18. .smeme | Alias: .memesticker, .memes
+   File: plugins/sticker/smeme.js - Membuat sticker meme dari gambar
+19. .smemevid | Alias: .smemevideo, .memevid
+   File: plugins/sticker/smemevid.js - Membuat sticker meme dari video
+20. .sticker | Alias: .s, .stiker, .stickergif
+   File: plugins/sticker/sticker.js - Membuat sticker dari gambar/video; reply audio untuk mengirim sticker dan audio terpisah
+21. .stickerpack | Alias: .sp, .stickersearch, .searchsticker
+   File: plugins/sticker/stickerpack.js - Cari dan kirim sticker pack
+22. .swm | Alias: .wm, .stickerwm, .stickermark, .colong
+   File: plugins/sticker/swm.js - Mengganti packname dan author pada sticker
+
+[STORE] (14 item)
+------------------------------------------------------------------------
+1. .addlist | Alias: .addinfo [Owner, Private]
+   File: plugins/store/addlist.js - ➕ Tambah informasi toko baru (hanya di private chat)
+2. .addproduk | Alias: .addproduct [Owner, Private]
+   File: plugins/store/addproduk.js - ➕ Tambah produk baru ke toko (hanya di private chat)
+3. .addstok | Alias: .addstock, .importstok, .importstock [Owner, Private]
+   File: plugins/store/addstok.js - 📦 Tambah stok item ke produk (hanya di private chat)
+4. .beli | Alias: .order, .pesan, .buy
+   File: plugins/store/beli.js - 🛒 Pesan produk dan dapatkan nomor transaksi
+5. .done | Alias: .selesai, .kirim, .confirm [Owner]
+   File: plugins/store/done.js - ✅ Konfirmasi transaksi selesai dan kirim data ke pembeli (reply pesan pembeli)
+6. .editlist | Alias: .editinfo [Owner, Private]
+   File: plugins/store/editlist.js - ✏️ Edit informasi toko (hanya di private chat)
+7. .editproduk | Alias: .editproduct [Owner, Private]
+   File: plugins/store/editproduk.js - ✏️ Edit produk toko (hanya di private chat)
+8. .editstok | Alias: .editstock [Owner, Private]
+   File: plugins/store/editstok.js - ✏️ Edit stok item produk (hanya di private chat)
+9. .hapuslist | Alias: .dellist, .deletelist [Owner]
+   File: plugins/store/hapuslist.js - 🗑️ Hapus informasi toko
+10. .hapusproduk | Alias: .delproduk, .delproduct, .deleteproduk [Owner]
+   File: plugins/store/hapusproduk.js - 🗑️ Hapus produk dari toko
+11. .hapusstok | Alias: .delstok, .delstock, .deletestok [Owner]
+   File: plugins/store/hapusstok.js - 🗑️ Hapus stok item dari produk
+12. .list | Alias: .liststore, .daftar, .info
+   File: plugins/store/list.js - 📋 Lihat daftar informasi toko
+13. .listproduk | Alias: .produk, .katalog, .catalog
+   File: plugins/store/listproduk.js - 🛍️ Lihat daftar produk yang tersedia
+14. .liststok | Alias: .liststock, .stok, .stock [Owner]
+   File: plugins/store/liststok.js - 📋 Lihat daftar stok item produk
+
+[TOOLS] (50 item)
+------------------------------------------------------------------------
+1. .am-data | Alias: .alightmotion-data
+   File: plugins/tools/am-data.js - Lihat data project Alight Motion dari link share
+2. .bandingkan-hp | Alias: .bandingkanhp, .comparehp
+   File: plugins/tools/bandingkan-hp.js - Membandingkan dua spesifikasi smartphone dari Carisinyal.
+3. .carbon | Alias: .carbonify, .carboncode
+   File: plugins/tools/carbon.js - Membuat gambar kode dengan tampilan carbon style
+4. .caribug | Alias: .debug, .findbug
+   File: plugins/tools/caribug.js - Cari bug di kode pemrograman
+5. .cekidch | Alias: .idch, .channelid, .infoch, .channelinfo
+   File: plugins/tools/cekidch.js - Cek ID dan info lengkap channel dari link
+6. .cekxl | Alias: .checkxl, .xlcheck, .xlcek
+   File: plugins/tools/cekxl.js - Cek informasi paket dan kuota nomor XL/Axis secara detail
+7. .cjstoesm | Alias: .cjs2esm, .cjsconvert
+   File: plugins/tools/cjstoesm.js - Convert CommonJS ke ESM (ES Modules)
+8. .converter | Alias: .convert, .konversi [Premium]
+   File: plugins/tools/converter.js - Convert file ke format lain
+9. .dafont | Alias: .font, .daffont, .carifont
+   File: plugins/tools/dafont.js - Cari dan download font dari DaFont
+10. .delpp | Alias: .delprofilebot, .delppbot, .hapusppbot [Owner]
+   File: plugins/tools/delpp.js - Menghapus foto profil bot
+11. .emojitoanimasi | Alias: .emoji2sticker, .emojisticker, .e2s
+   File: plugins/tools/emojitoanimasi.js - Konversi emoji ke sticker animasi
+12. .emojitoimage | Alias: .emoji2img, .emojiimg, .e2i
+   File: plugins/tools/emojitoimage.js - Konversi emoji ke gambar HD (style Apple)
+13. .esmtocjs | Alias: .esm2cjs, .esmconvert
+   File: plugins/tools/esmtocjs.js - Convert ESM (ES Modules) ke CommonJS
+14. .getpaste | Alias: .pastebin, .getpb
+   File: plugins/tools/getpaste.js - Ambil konten dari Pastebin
+15. .hd | Alias: .enhance2, .upscale2, .aienhancer
+   File: plugins/tools/hd.js - Enhance gambar menjadi HD dengan AI (V3)
+16. .hd2 | Alias: .enhance3, .upscale3
+   File: plugins/tools/hd2.js - Enhance gambar jadi HD (BeautyPlus)
+17. .hdvid | Alias: .hdvideo, .enhancevid, .hdv [Premium]
+   File: plugins/tools/hdvid.js - Meningkatkan kualitas video menjadi HD dengan pure FFMPEG
+18. .imgtoprompt | Alias: .img2prompt, .imagetoprompt, .i2p
+   File: plugins/tools/imgtoprompt.js - Mengubah gambar menjadi prompt AI
+19. .invoicemaker | Alias: .invoice, .faktur, .nota
+   File: plugins/tools/invoicemaker.js - Membuat invoice/nota penjualan
+20. .ipwho | Alias: .ip, .iplookup, .ipinfo
+   File: plugins/tools/ipwho.js - Lookup informasi IP address
+21. .izen | Alias: .skiplink, .izen
+   File: plugins/tools/izen.js - Bypass shortlink / skiplink mengguvinon izen
+22. .kalkulatormbg | Alias: .kkmbg
+   File: plugins/tools/kalkulatormbg.js - Hitung durasi dan perbandingan dana Makan Bergizi Gratis (MBG)
+23. .lookup | Alias: .dnslookup, .dns, .whois
+   File: plugins/tools/lookup.js - DNS Lookup untuk domain
+24. .musikapaini | Alias: .whatmusic, .shazam, .recognizemusic, .mai
+   File: plugins/tools/musikapaini.js - Identifikasi lagu dari audio
+25. .nikparser | Alias: .nik, .ceknik
+   File: plugins/tools/nikparser.js - Parse dan validasi NIK KTP
+26. .nulis | Alias: .tulis, .write
+   File: plugins/tools/nulis.js - Generate tulisan tangan di kertas
+27. .ocr | Alias: .totext, .imagetotext, .readtext
+   File: plugins/tools/ocr.js - Extract teks dari gambar (Offline/Local)
+28. .pastebin | Alias: .paste, .pb
+   File: plugins/tools/pastebin.js - Upload teks ke Pastebin
+29. .ptv | Alias: .pvideo, .circlevideo
+   File: plugins/tools/ptv.js - Kirim video sebagai PTV (circle video)
+30. .q | Alias: .quoted, .inspect [Owner]
+   File: plugins/owner/q.js - Ambil JSON message dari pesan yang direply
+31. .qrcustom, .qrcode, .qr
+   File: plugins/tools/qrcustom.js - Generate QR code custom dengan logo
+32. .qwa | Alias: .quotewa, .fakeqwa
+   File: plugins/tools/qwa.js - Membuat gambar quote WhatsApp
+33. .readmore | Alias: .selengkapnya, .spoiler
+   File: plugins/tools/readmore.js - Membuat teks baca selengkapnya (spoiler)
+34. .removebg | Alias: .rmbg, .nobg, .hapusbg
+   File: plugins/tools/removebg.js - Menghapus background gambar
+35. .rvo | Alias: .readvo, .readviewonce, .readview
+   File: plugins/tools/rvo.js - Baca pesan sekali lihat (view once)
+36. .setbio | Alias: .setbiobot, .setstatus, .setabout [Owner]
+   File: plugins/tools/setbio.js - Mengubah bio/status bot
+37. .setname | Alias: .setnamebot, .setbotnama [Owner]
+   File: plugins/tools/setname.js - Mengubah nama profil bot
+38. .setpp | Alias: .setprofilebot, .setppbot, .setfotobot [Owner]
+   File: plugins/tools/setpp.js - Mengubah foto profil bot
+39. .ssweb | Alias: .screenshot, .ss, .webss
+   File: plugins/tools/ssweb.js - Screenshot website
+40. .styleteks | Alias: .fancytext, .font, .gaya, .tulisan, .fontstyle
+   File: plugins/tools/styleteks.js - Mengubah teks biasa menjadi berbagai gaya tulisan keren (fancy text).
+41. .tempmail | Alias: .tmpmail, .tmp, .trashmail
+   File: plugins/tools/tempmail.js - Buat email sementara & cek inbox
+42. .toaudio | Alias: .tomp3, .videotoaudio, .extractaudio
+   File: plugins/tools/toaudio.js - Mengubah video/voice note menjadi audio MP3
+43. .toimg | Alias: .toimage, .stickertoimage, .stimg
+   File: plugins/tools/toimg.js - Mengubah sticker menjadi gambar
+44. .tourl | Alias: .upload, .catbox, .url
+   File: plugins/tools/tourl.js - Upload media ke multiple host dan dapatkan URL
+45. .tovideo | Alias: .tovid, .stickertovideo, .giftomp4, .webmtomp4
+   File: plugins/tools/tovideo.js - Mengubah sticker animasi menjadi video MP4
+46. .tovn | Alias: .tovoicenote, .toptt, .audiotovn
+   File: plugins/tools/tovn.js - Mengubah audio/video menjadi voice note
+47. .transkrip | Alias: .stt, .speechtotext, .transcribe
+   File: plugins/tools/transkrip.js - Konversi voice note / audio ke teks (Speech-to-Text)
+48. .txt2qr | Alias: .texttoqr, .qrcode, .qrcreate
+   File: plugins/tools/txt2qr.js - Generate QR code dari teks
+49. .videotranscribe | Alias: .video-transcribe, .transkripvideo
+   File: plugins/tools/videotranscribe.js - Transkrip video dari URL menjadi teks (YouTube, mp4, dll)
+50. .wink | Alias: .winkenhance, .winkhd, .wenhance [Premium]
+   File: plugins/tools/wink.js - Meningkatkan kualitas video menjadi Ultra HD dengan Wink AI
+
+[TTS] (2 item)
+------------------------------------------------------------------------
+1. .tts | Alias: .say
+   File: plugins/tts/tts.js - Google Text To Speech
+2. .ttselon | Alias: .elontts, .ttselonmusk
+   File: plugins/tts/ttselon.js - Text to Speech dengan suara Elon Musk
+
+[USER] (17 item)
+------------------------------------------------------------------------
+1. .bataldaftar | Alias: .cancelreg, .canceldaftar, .regcancel
+   File: plugins/user/bataldaftar.js - Batalkan sesi pendaftaran yang sedang aktif
+2. .birthday | Alias: .bday, .ultah, .ulangtahun
+   File: plugins/user/birthday.js - Lihat ulang tahun member
+3. .birthdaylist | Alias: .bdaylist, .listultah, .ultahlist [Group]
+   File: plugins/user/birthdaylist.js - Lihat daftar ulang tahun member
+4. .buyenergi | Alias: .belienergi, .purchaseenergi, .buyenergy
+   File: plugins/user/buyenergi.js - Beli energi dengan koin (1 energi = 100 koin)
+5. .buyfitur | Alias: .belifitur, .purchasefeature, .buyfeature
+   File: plugins/user/buyfitur.js - Beli fitur premium (1 fitur = 3000 koin)
+6. .daftar | Alias: .register, .reg
+   File: plugins/user/daftar.js - Daftar sebagai user bot melalui sesi reply interaktif
+7. .daily | Alias: .claim, .harian, .bonus
+   File: plugins/user/daily.js - Claim hadiah harian (Exp, Money, Potion)
+8. .energi | Alias: .cekenergi, .myenergi, .energy, .limit, .ceklimit
+   File: plugins/user/energi.js - Cek energi user
+9. .exp | Alias: .cekexp, .myexp, .xp
+   File: plugins/user/exp.js - Cek exp user
+10. .koin | Alias: .saldo, .money, .cash, .coin, .coins
+   File: plugins/user/koin.js - Cek koin user
+11. .level | Alias: .lvl, .ceklevel
+   File: plugins/user/level.js - Cek level user
+12. .levelup | Alias: .lvlup, .levelnotif
+   File: plugins/user/levelup.js - Toggle notifikasi level up
+13. .listdaftar | Alias: .listuser, .registeredusers, .daftarlist [Owner]
+   File: plugins/user/listdaftar.js - Lihat daftar user yang sudah terdaftar dengan filter dan pagination
+14. .plan | Alias: .paket, .kuota
+   File: plugins/user/plan.js - Melihat plan dan sisa kuota command main harian
+15. .profile | Alias: .me, .profil, .myprofile, .my, .stats, .status
+   File: plugins/user/profile.js - Melihat profil user dengan RPG stats
+16. .setbirthday | Alias: .setbday, .setultah, .settgl
+   File: plugins/user/setbirthday.js - Set tanggal ulang tahun
+17. .unreg | Alias: .unregister, .hapusdaftar
+   File: plugins/user/unreg.js - Hapus data pendaftaran kamu dari bot
+
+[UTILITY] (1 item)
+------------------------------------------------------------------------
+1. .inspect | Alias: .cekgrup, .ceksaluran, .groupinfo, .channelinfo
+   File: plugins/utility/inspect.js - Inspect info grup atau saluran WhatsApp via link
+
+[VPS] (6 item)
+------------------------------------------------------------------------
+1. .cekvps, .cekdroplet, .vpsstatus, .infovps
+   File: plugins/vps/cekvps.js - Cek detail VPS DigitalOcean
+2. .createvps
+   File: plugins/vps/createvps.js - Create DigitalOcean VPS
+3. .delvps, .deldroplet, .deletevps
+   File: plugins/vps/delvps.js - Hapus VPS DigitalOcean
+4. .listvps, .listdroplet, .vpslist
+   File: plugins/vps/listvps.js - List semua VPS DigitalOcean
+5. .sisavps, .sisadroplet, .vpsquota
+   File: plugins/vps/sisavps.js - Cek sisa kuota VPS
+6. .turnon, .turnoff, .restartvps, .rebootvps
+   File: plugins/vps/vpskontrol.js - Kontrol VPS (on/off/restart)
+

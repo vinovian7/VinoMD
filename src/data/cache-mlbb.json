@@ -1,0 +1,1039 @@
+{
+  "list": {
+    "timestamp": 1798022497582,
+    "data": [
+      {
+        "id": 109,
+        "name": "Aamon",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Aamon"
+      },
+      {
+        "id": 9,
+        "name": "Akai",
+        "role": "Tank",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Akai"
+      },
+      {
+        "id": 64,
+        "name": "Aldous",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 4,
+        "name": "Alice",
+        "role": "Tank / Mage",
+        "lane": "EXP Lane / Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Alice"
+      },
+      {
+        "id": 28,
+        "name": "Alpha",
+        "role": "Fighter",
+        "lane": "Jungle / EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/alpha"
+      },
+      {
+        "id": 7,
+        "name": "Alucard",
+        "role": "Fighter / Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Alucard"
+      },
+      {
+        "id": 55,
+        "name": "Angela",
+        "role": "Support",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 45,
+        "name": "Argus",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 120,
+        "name": "Arlott",
+        "role": "Fighter / Assassin",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Arlott"
+      },
+      {
+        "id": 93,
+        "name": "Atlas",
+        "role": "Tank",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 108,
+        "name": "Aulus",
+        "role": "Fighter",
+        "lane": "Jungle / EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Aulus"
+      },
+      {
+        "id": 36,
+        "name": "Aurora",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/reAurora"
+      },
+      {
+        "id": 77,
+        "name": "Badang",
+        "role": "Fighter",
+        "lane": "Roam / EXP Lane",
+        "url": null
+      },
+      {
+        "id": 2,
+        "name": "Balmond",
+        "role": "Fighter",
+        "lane": "Jungle",
+        "url": null
+      },
+      {
+        "id": 11,
+        "name": "Bane",
+        "role": "Fighter / Mage",
+        "lane": "Jungle / EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Bane"
+      },
+      {
+        "id": 99,
+        "name": "Barats",
+        "role": "Tank / Fighter",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Barats"
+      },
+      {
+        "id": 87,
+        "name": "Baxia",
+        "role": "Tank",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Baxia"
+      },
+      {
+        "id": 105,
+        "name": "Beatrix",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Beatrix"
+      },
+      {
+        "id": 70,
+        "name": "Belerick",
+        "role": "Tank",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 97,
+        "name": "Benedetta",
+        "role": "Assassin / Fighter",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Benedetta"
+      },
+      {
+        "id": 100,
+        "name": "Brody",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Brody"
+      },
+      {
+        "id": 12,
+        "name": "Bruno",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Bruno"
+      },
+      {
+        "id": 92,
+        "name": "Carmilla",
+        "role": "Support / Tank",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Carmilla"
+      },
+      {
+        "id": 91,
+        "name": "Cecilion",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Cecilion"
+      },
+      {
+        "id": 61,
+        "name": "Chang'e",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 124,
+        "name": "Chip",
+        "role": "Support / Tank",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Chip"
+      },
+      {
+        "id": 26,
+        "name": "Chou",
+        "role": "Fighter",
+        "lane": "EXP Lane / Roam",
+        "url": null
+      },
+      {
+        "id": 123,
+        "name": "Cici",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Cici"
+      },
+      {
+        "id": 65,
+        "name": "Claude",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Claude"
+      },
+      {
+        "id": 13,
+        "name": "Clint",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Clint"
+      },
+      {
+        "id": 33,
+        "name": "Cyclops",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 48,
+        "name": "Diggie",
+        "role": "Support",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 134,
+        "name": "Dori",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 85,
+        "name": "Dyrroth",
+        "role": "Fighter",
+        "lane": "EXP Lane / Jungle",
+        "url": null
+      },
+      {
+        "id": 111,
+        "name": "Edith",
+        "role": "Tank / Marksman",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Edith"
+      },
+      {
+        "id": 81,
+        "name": "Esmeralda",
+        "role": "Tank / Mage",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 34,
+        "name": "Estes",
+        "role": "Support",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 15,
+        "name": "Eudora",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Eudora"
+      },
+      {
+        "id": 17,
+        "name": "Fanny",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Fanny"
+      },
+      {
+        "id": 76,
+        "name": "Faramis",
+        "role": "Support / Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Faramis"
+      },
+      {
+        "id": 112,
+        "name": "Floryn",
+        "role": "Support",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Floryn"
+      },
+      {
+        "id": 10,
+        "name": "Franco",
+        "role": "Tank",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Franco"
+      },
+      {
+        "id": 117,
+        "name": "Fredrinn",
+        "role": "Tank / Fighter",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Fredrinn"
+      },
+      {
+        "id": 22,
+        "name": "Freya",
+        "role": "Fighter",
+        "lane": "EXP Lane / Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/FreyaValkyrie?is_preview=1"
+      },
+      {
+        "id": 41,
+        "name": "Gatotkaca",
+        "role": "Tank / Fighter",
+        "lane": "Roam / EXP Lane",
+        "url": null
+      },
+      {
+        "id": 104,
+        "name": "Gloo",
+        "role": "Tank",
+        "lane": "Roam / EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Gloo"
+      },
+      {
+        "id": 23,
+        "name": "Gord",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 79,
+        "name": "Granger",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": null
+      },
+      {
+        "id": 44,
+        "name": "Grock",
+        "role": "Tank / Fighter",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 80,
+        "name": "Guinevere",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 56,
+        "name": "Gusion",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Gusion"
+      },
+      {
+        "id": 60,
+        "name": "Hanabi",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Hanabi"
+      },
+      {
+        "id": 69,
+        "name": "Hanzo",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": null
+      },
+      {
+        "id": 73,
+        "name": "Harith",
+        "role": "Mage",
+        "lane": "Gold Lane",
+        "url": null
+      },
+      {
+        "id": 42,
+        "name": "Harley",
+        "role": "Assassin / Mage",
+        "lane": "Jungle / Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Harley"
+      },
+      {
+        "id": 21,
+        "name": "Hayabusa",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Hayabusa"
+      },
+      {
+        "id": 51,
+        "name": "Helcurt",
+        "role": "Assassin",
+        "lane": "Jungle / Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/HelcurtRE"
+      },
+      {
+        "id": 35,
+        "name": "Hilda",
+        "role": "Fighter / Tank",
+        "lane": "Roam / EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Hilda"
+      },
+      {
+        "id": 133,
+        "name": "Hirara",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": null
+      },
+      {
+        "id": 49,
+        "name": "Hylos",
+        "role": "Tank",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/hylos"
+      },
+      {
+        "id": 43,
+        "name": "Irithel",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": null
+      },
+      {
+        "id": 121,
+        "name": "Ixia",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Lxia"
+      },
+      {
+        "id": 54,
+        "name": "Jawhead",
+        "role": "Fighter",
+        "lane": "EXP Lane / Roam",
+        "url": null
+      },
+      {
+        "id": 32,
+        "name": "Johnson",
+        "role": "Tank / Support",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Johnson"
+      },
+      {
+        "id": 118,
+        "name": "Joy",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Joy"
+      },
+      {
+        "id": 116,
+        "name": "Julian",
+        "role": "Assassin / Fighter",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Julian"
+      },
+      {
+        "id": 75,
+        "name": "Kadita",
+        "role": "Mage / Assassin",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 25,
+        "name": "Kagura",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 62,
+        "name": "Kaja",
+        "role": "Support",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 128,
+        "name": "Kalea",
+        "role": "Support / Fighter",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 8,
+        "name": "Karina",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Karina"
+      },
+      {
+        "id": 40,
+        "name": "Karrie",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": null
+      },
+      {
+        "id": 98,
+        "name": "Khaleed",
+        "role": "Fighter",
+        "lane": "Roam / EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Khaleed"
+      },
+      {
+        "id": 78,
+        "name": "Khufra",
+        "role": "Tank",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 71,
+        "name": "Kimmy",
+        "role": "Marksman / Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 47,
+        "name": "Lancelot",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Lancelot"
+      },
+      {
+        "id": 37,
+        "name": "Lapu-Lapu",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Lapu_Lapu"
+      },
+      {
+        "id": 18,
+        "name": "Layla",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Layla"
+      },
+      {
+        "id": 67,
+        "name": "Leomord",
+        "role": "Fighter",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Leomord"
+      },
+      {
+        "id": 53,
+        "name": "Lesley",
+        "role": "Marksman / Assassin",
+        "lane": "Gold Lane",
+        "url": null
+      },
+      {
+        "id": 84,
+        "name": "Ling",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Ling"
+      },
+      {
+        "id": 20,
+        "name": "Lolita",
+        "role": "Support / Tank",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Lolita"
+      },
+      {
+        "id": 127,
+        "name": "Lukas",
+        "role": "Fighter",
+        "lane": "EXP Lane / Jungle",
+        "url": null
+      },
+      {
+        "id": 68,
+        "name": "Lunox",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 96,
+        "name": "Luo Yi",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/LuoYi"
+      },
+      {
+        "id": 86,
+        "name": "Lylia",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 132,
+        "name": "Marcel",
+        "role": "Support",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 58,
+        "name": "Martis",
+        "role": "Fighter",
+        "lane": "Jungle / EXP Lane",
+        "url": null
+      },
+      {
+        "id": 88,
+        "name": "Masha",
+        "role": "Fighter / Tank",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Masha"
+      },
+      {
+        "id": 102,
+        "name": "Mathilda",
+        "role": "Support / Assassin",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Mathilda"
+      },
+      {
+        "id": 114,
+        "name": "Melissa",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Melissa"
+      },
+      {
+        "id": 19,
+        "name": "Minotaur",
+        "role": "Tank / Support",
+        "lane": "Roam",
+        "url": null
+      },
+      {
+        "id": 74,
+        "name": "Minsitthar",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Minsitthar"
+      },
+      {
+        "id": 1,
+        "name": "Miya",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Miya"
+      },
+      {
+        "id": 31,
+        "name": "Moskov",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Moskov"
+      },
+      {
+        "id": 5,
+        "name": "Nana",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Nana"
+      },
+      {
+        "id": 24,
+        "name": "Natalia",
+        "role": "Assassin",
+        "lane": "Jungle / Roam",
+        "url": null
+      },
+      {
+        "id": 107,
+        "name": "Natan",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Natan"
+      },
+      {
+        "id": 122,
+        "name": "Nolan",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Nolan"
+      },
+      {
+        "id": 119,
+        "name": "Novaria",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Novaria"
+      },
+      {
+        "id": 130,
+        "name": "Obsidia",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": null
+      },
+      {
+        "id": 46,
+        "name": "Odette",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Odette"
+      },
+      {
+        "id": 103,
+        "name": "Paquito",
+        "role": "Fighter / Assassin",
+        "lane": "EXP Lane / Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Paquito"
+      },
+      {
+        "id": 52,
+        "name": "Pharsa",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 106,
+        "name": "Phoveus",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/PhoveusRE"
+      },
+      {
+        "id": 94,
+        "name": "Popol & Kupa",
+        "role": "Marksman",
+        "lane": "Jungle / Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Popol-and-Kupa"
+      },
+      {
+        "id": 14,
+        "name": "Rafaela",
+        "role": "Support",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Rafaela"
+      },
+      {
+        "id": 39,
+        "name": "Roger",
+        "role": "Fighter / Marksman",
+        "lane": "Jungle",
+        "url": null
+      },
+      {
+        "id": 29,
+        "name": "Ruby",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 3,
+        "name": "Saber",
+        "role": "Assassin",
+        "lane": "Jungle / Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Saber"
+      },
+      {
+        "id": 63,
+        "name": "Selena",
+        "role": "Assassin / Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 90,
+        "name": "Silvanna",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 131,
+        "name": "Sora",
+        "role": "Fighter / Assassin",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 27,
+        "name": "Sun",
+        "role": "Fighter",
+        "lane": "EXP Lane / Jungle",
+        "url": null
+      },
+      {
+        "id": 126,
+        "name": "Suyou",
+        "role": "Assassin / Fighter",
+        "lane": "Jungle",
+        "url": null
+      },
+      {
+        "id": 82,
+        "name": "Terizla",
+        "role": "Fighter / Tank",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Terizla"
+      },
+      {
+        "id": 72,
+        "name": "Thamuz",
+        "role": "Fighter",
+        "lane": "EXP Lane / Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Thamuz"
+      },
+      {
+        "id": 6,
+        "name": "Tigreal",
+        "role": "Tank",
+        "lane": "Roam",
+        "url": "https://play.mobilelegends.com/lore/hero/Tigreal"
+      },
+      {
+        "id": 59,
+        "name": "Uranus",
+        "role": "Tank",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 66,
+        "name": "Vale",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 110,
+        "name": "Valentina",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Valentina"
+      },
+      {
+        "id": 57,
+        "name": "Valir",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 38,
+        "name": "Vexana",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Vexana"
+      },
+      {
+        "id": 89,
+        "name": "Wanwan",
+        "role": "Marksman",
+        "lane": "Gold Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Wanwan"
+      },
+      {
+        "id": 83,
+        "name": "X.Borg",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": null
+      },
+      {
+        "id": 115,
+        "name": "Xavier",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Xavier"
+      },
+      {
+        "id": 30,
+        "name": "Yi Sun-shin",
+        "role": "Assassin / Marksman",
+        "lane": "Jungle",
+        "url": "https://play.mobilelegends.com/lore/hero/Yi_Sunshin"
+      },
+      {
+        "id": 113,
+        "name": "Yin",
+        "role": "Fighter / Assassin",
+        "lane": "Jungle / EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Yin"
+      },
+      {
+        "id": 95,
+        "name": "Yu Zhong",
+        "role": "Fighter",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Yu_Zhong"
+      },
+      {
+        "id": 101,
+        "name": "Yve",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Yve"
+      },
+      {
+        "id": 129,
+        "name": "Zetian",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": null
+      },
+      {
+        "id": 50,
+        "name": "Zhask",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Zhask"
+      },
+      {
+        "id": 125,
+        "name": "Zhuxin",
+        "role": "Mage",
+        "lane": "Mid Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Zhuxin"
+      },
+      {
+        "id": 16,
+        "name": "Zilong",
+        "role": "Fighter / Assassin",
+        "lane": "EXP Lane",
+        "url": "https://play.mobilelegends.com/lore/hero/Zilong"
+      }
+    ]
+  },
+  "details": {
+    "2": {
+      "timestamp": 1798022665458,
+      "data": {
+        "game": "mlbb",
+        "name": "Balmond",
+        "role": "Fighter",
+        "lane": "Jungle",
+        "description": "Seorang pejuang Orc yang telah membangkitkan kekuatan purbanya dan bertekad membawa kaumnya kembali berjaya.",
+        "image": "https://akmweb.youngjoygame.com/web/svnres/file/mlbb/homepage/100_8f49801963afcd9b7c6fe6f59153ccc0.jpg",
+        "skills": [
+          {
+            "type": "Pasif",
+            "name": "Bloodthirst",
+            "description": "Balmond memulihkan 5% Max HP saat mengeliminasi minion atau creep, dan 10% Max HP saat mendapatkan eliminasi atau assist hero.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_a9aa00dcaf998c9636e1dbb874a225c5.png"
+          },
+          {
+            "type": "Skill 1",
+            "name": "Soul Lock",
+            "description": "Balmond menerjang ke arah target, memberikan 150 (+0.6 Total Physical Attack) Physical Damage ke lawan di jalurnya.\nSaat mengenai hero lawan, dia akan berhenti, menyebabkan knockback dan 40% slow selama 3 detik.",
+            "cooldown": "8s",
+            "cost": null,
+            "icon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_8bfe9cffa391a97995c46977e95d4be8.png"
+          },
+          {
+            "type": "Skill 2",
+            "name": "Cyclone Sweep",
+            "description": "Balmond mendapatkan 15% Movement Speed dan memutar kapaknya selama 3 detik, memberikan 30 (+0.013 Max HP) (+0.25 Total Physical Attack) Physical Damage per serangan ke lawan di sekitar hingga 14 kali.\nSetiap serangan mengurangi Physical Defense target sebesar 5% (hingga 40%).",
+            "cooldown": "6s",
+            "cost": null,
+            "icon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_5120ddf10175a28628b37ddb846df631.png"
+          },
+          {
+            "type": "Ultimate",
+            "name": "Lethal Counter",
+            "description": "Balmond melepaskan serangan kuat ke arah target, memberikan True Damage sebesar 150 (+0.7 Total Physical Attack) (+ 30% dari HP target yang hilang). Skill ini hanya bisa dihentikan oleh Suppress.\nDamage yang diberikan ke unit non-hero dibatasi hingga 1000 True Damage.",
+            "cooldown": "34s",
+            "cost": null,
+            "icon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_0a7365234448da509cb88a0baf2b92dd.png"
+          }
+        ],
+        "source": "https://play.mobilelegends.com/lore/hero/Balmond"
+      }
+    },
+    "17": {
+      "timestamp": 1798022497732,
+      "data": {
+        "game": "mlbb",
+        "name": "Fanny",
+        "role": "Assassin",
+        "lane": "Jungle",
+        "description": "Seorang penjaga yang terbang di atas medan tempur dengan sayap dari bilah-bilah tajam.",
+        "image": "https://akmweb.youngjoygame.com/web/svnres/file/mlbb/homepage/100_74fabc6c0d5db065fbb836b6879f36ca.jpg",
+        "skills": [
+          {
+            "type": "Pasif",
+            "name": "Air Superiority",
+            "description": "Ketika terbang, Fanny memberikan 10% - 20% damage tambahan ke lawan yang terkena berdasarkan kecepatan terbangnya dan menerapkan 1 stack Prey Mark pada setiap serangan (hingga 2 stack).\nSkill berikutnya ke hero lawan yang memiliki mark akan memulihkan 8 energi per stack. Pemulihan energi dikurangi jika mengenai beberapa hero lawan dalam waktu singkat.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_9010ffb0bfdac45531cb9977a26ae32d.png"
+          },
+          {
+            "type": "Skill 1",
+            "name": "Tornado Strike",
+            "description": "Fanny memutar pedangnya, memberikan 275 (+0.85 Total Physical Attack) Physical Damage kepada lawan yang berada di dekatnya.",
+            "cooldown": "3.5s",
+            "cost": "12 Energy",
+            "icon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_bf2db24c7635421134610a42e0b61005.png"
+          },
+          {
+            "type": "Skill 2",
+            "name": "Steel Cable",
+            "description": "Fanny menembakkan kabel ke arah target, menarik dirinya menuju rintangan pertama yang terkena. Dia bisa menggunakan kembali skill ini dalam 2 detik selama energinya cukup. Setiap penggunaan berturut-turut selama periode ini mengurangi penggunaan energi sebesar 2.\nSaat terbang, Fanny otomatis melancarkan Tornado Strike ketika mengenai lawan jika energinya cukup.",
+            "cooldown": "0s",
+            "cost": "19 Energy",
+            "icon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_0dacda6f2198ccd2a3e1dcd444065d7a.png"
+          },
+          {
+            "type": "Ultimate",
+            "name": "Cut Throat",
+            "description": "Fanny melompat ke hero lawan yang ditargetkan atau creep dengan pedangnya, memberikan 400 (+2 Physical Attack Tambahan) Physical Damage. Setiap stack dari Prey Mark pada target akan meningkatkan damage ini sebesar 30%.",
+            "cooldown": "35s",
+            "cost": "12 Energy",
+            "icon": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_c7f6411c4bb0027e0fbd8ef98ef7e770.png"
+          }
+        ],
+        "source": "https://play.mobilelegends.com/lore/hero/Fanny"
+      }
+    }
+  }
+}

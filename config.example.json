@@ -1,0 +1,46 @@
+{
+  "platforms": {
+    "whatsapp": {
+      "enabled": true
+    },
+    "telegram": {
+      "enabled": false,
+      "token": "ISI_TOKEN_BOTFATHER_DI_SINI",
+      "ownerIds": [
+        "123456789"
+      ]
+    },
+    "discord": {
+      "enabled": false,
+      "token": "ISI_TOKEN_DISCORD_BOT_DI_SINI",
+      "ownerIds": [
+        "987654321098765432"
+      ]
+    },
+    "matrix": {
+      "enabled": false,
+      "homeserver": "https://matrix.org",
+      "accessToken": "ISI_ACCESS_TOKEN_MATRIX_DI_SINI"
+    }
+  },
+  "plugins": {
+    "disabled": [],
+    "onlyWhatsapp": [
+      "sticker",
+      "toimg",
+      "brat",
+      "bratimg",
+      "bratvid",
+      "qc",
+      "swgc",
+      "swgcall",
+      "swgcv2",
+      "swgcv2all",
+      "upch",
+      "jpm",
+      "savekontak",
+      "listjadibot",
+      "listjadibotaktif"
+    ]
+  }
+}

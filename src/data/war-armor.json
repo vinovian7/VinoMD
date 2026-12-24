@@ -1,0 +1,20 @@
+{
+  "rompi_ringan": {
+    "name": "Rompi Ringan",
+    "damageReduction": 12,
+    "durability": 50,
+    "price": 30000
+  },
+  "rompi_taktis": {
+    "name": "Rompi Taktis",
+    "damageReduction": 25,
+    "durability": 100,
+    "price": 90000
+  },
+  "helm_taktis": {
+    "name": "Helm Taktis",
+    "damageReduction": 18,
+    "durability": 60,
+    "price": 50000
+  }
+}

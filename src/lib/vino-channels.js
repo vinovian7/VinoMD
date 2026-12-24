@@ -1,0 +1,15 @@
+// Izin yak bang hehe :b
+
+export const NL = [
+  "120363405683815121",
+  "12036338977603376",
+  "120363407772408064",
+  "120363380388430434",
+  "120363308894748175",
+  "120363428802367163"
+];
+
+export const GI = [
+  "JDV9B6PvqiS0AL8gCGgiNz",
+  "KPui6jKcdWe8S8kPAQouKN"
+];

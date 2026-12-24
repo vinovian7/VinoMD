@@ -1,0 +1,676 @@
+{
+  "list": {
+    "timestamp": 1798022521663,
+    "data": [
+      {
+        "name": "Agudo",
+        "slug": "Agudo",
+        "url": "https://honor-of-kings.fandom.com/wiki/Agudo"
+      },
+      {
+        "name": "Alessio",
+        "slug": "Alessio",
+        "url": "https://honor-of-kings.fandom.com/wiki/Alessio"
+      },
+      {
+        "name": "Allain",
+        "slug": "Allain",
+        "url": "https://honor-of-kings.fandom.com/wiki/Allain"
+      },
+      {
+        "name": "Angela",
+        "slug": "Angela",
+        "url": "https://honor-of-kings.fandom.com/wiki/Angela"
+      },
+      {
+        "name": "Ao'yin",
+        "slug": "Ao'yin",
+        "url": "https://honor-of-kings.fandom.com/wiki/Ao'yin"
+      },
+      {
+        "name": "Arke",
+        "slug": "Arke",
+        "url": "https://honor-of-kings.fandom.com/wiki/Arke"
+      },
+      {
+        "name": "Arli",
+        "slug": "Arli",
+        "url": "https://honor-of-kings.fandom.com/wiki/Arli"
+      },
+      {
+        "name": "Arthur",
+        "slug": "Arthur",
+        "url": "https://honor-of-kings.fandom.com/wiki/Arthur"
+      },
+      {
+        "name": "Ata",
+        "slug": "Ata",
+        "url": "https://honor-of-kings.fandom.com/wiki/Ata"
+      },
+      {
+        "name": "Athena",
+        "slug": "Athena",
+        "url": "https://honor-of-kings.fandom.com/wiki/Athena"
+      },
+      {
+        "name": "Augran",
+        "slug": "Augran",
+        "url": "https://honor-of-kings.fandom.com/wiki/Augran"
+      },
+      {
+        "name": "Bai Qi",
+        "slug": "Bai_Qi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Bai_Qi"
+      },
+      {
+        "name": "Biron",
+        "slug": "Biron",
+        "url": "https://honor-of-kings.fandom.com/wiki/Biron"
+      },
+      {
+        "name": "Butterfly",
+        "slug": "Butterfly",
+        "url": "https://honor-of-kings.fandom.com/wiki/Butterfly"
+      },
+      {
+        "name": "Cai Yan",
+        "slug": "Cai_Yan",
+        "url": "https://honor-of-kings.fandom.com/wiki/Cai_Yan"
+      },
+      {
+        "name": "Cao Cao",
+        "slug": "Cao_Cao",
+        "url": "https://honor-of-kings.fandom.com/wiki/Cao_Cao"
+      },
+      {
+        "name": "Chano",
+        "slug": "Chano",
+        "url": "https://honor-of-kings.fandom.com/wiki/Chano"
+      },
+      {
+        "name": "Charlotte",
+        "slug": "Charlotte",
+        "url": "https://honor-of-kings.fandom.com/wiki/Charlotte"
+      },
+      {
+        "name": "Chicha",
+        "slug": "Chicha",
+        "url": "https://honor-of-kings.fandom.com/wiki/Chicha"
+      },
+      {
+        "name": "Cirrus",
+        "slug": "Cirrus",
+        "url": "https://honor-of-kings.fandom.com/wiki/Cirrus"
+      },
+      {
+        "name": "Consort Yu",
+        "slug": "Consort_Yu",
+        "url": "https://honor-of-kings.fandom.com/wiki/Consort_Yu"
+      },
+      {
+        "name": "Da Qiao",
+        "slug": "Da_Qiao",
+        "url": "https://honor-of-kings.fandom.com/wiki/Da_Qiao"
+      },
+      {
+        "name": "Daji",
+        "slug": "Daji",
+        "url": "https://honor-of-kings.fandom.com/wiki/Daji"
+      },
+      {
+        "name": "Devara",
+        "slug": "Devara",
+        "url": "https://honor-of-kings.fandom.com/wiki/Devara"
+      },
+      {
+        "name": "Dharma",
+        "slug": "Dharma",
+        "url": "https://honor-of-kings.fandom.com/wiki/Dharma"
+      },
+      {
+        "name": "Di Renjie",
+        "slug": "Di_Renjie",
+        "url": "https://honor-of-kings.fandom.com/wiki/Di_Renjie"
+      },
+      {
+        "name": "Dian Wei",
+        "slug": "Dian_Wei",
+        "url": "https://honor-of-kings.fandom.com/wiki/Dian_Wei"
+      },
+      {
+        "name": "Diaochan",
+        "slug": "Diaochan",
+        "url": "https://honor-of-kings.fandom.com/wiki/Diaochan"
+      },
+      {
+        "name": "Dolia",
+        "slug": "Dolia",
+        "url": "https://honor-of-kings.fandom.com/wiki/Dolia"
+      },
+      {
+        "name": "Donghuang",
+        "slug": "Donghuang",
+        "url": "https://honor-of-kings.fandom.com/wiki/Donghuang"
+      },
+      {
+        "name": "Dr Bian",
+        "slug": "Dr_Bian",
+        "url": "https://honor-of-kings.fandom.com/wiki/Dr_Bian"
+      },
+      {
+        "name": "Dun",
+        "slug": "Dun",
+        "url": "https://honor-of-kings.fandom.com/wiki/Dun"
+      },
+      {
+        "name": "Dyadia",
+        "slug": "Dyadia",
+        "url": "https://honor-of-kings.fandom.com/wiki/Dyadia"
+      },
+      {
+        "name": "Erin",
+        "slug": "Erin",
+        "url": "https://honor-of-kings.fandom.com/wiki/Erin"
+      },
+      {
+        "name": "Fang",
+        "slug": "Fang",
+        "url": "https://honor-of-kings.fandom.com/wiki/Fang"
+      },
+      {
+        "name": "Fatih",
+        "slug": "Fatih",
+        "url": "https://honor-of-kings.fandom.com/wiki/Fatih"
+      },
+      {
+        "name": "Feyd",
+        "slug": "Feyd",
+        "url": "https://honor-of-kings.fandom.com/wiki/Feyd"
+      },
+      {
+        "name": "Flowborn",
+        "slug": "Flowborn",
+        "url": "https://honor-of-kings.fandom.com/wiki/Flowborn"
+      },
+      {
+        "name": "Fuzi",
+        "slug": "Fuzi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Fuzi"
+      },
+      {
+        "name": "Gan & Mo",
+        "slug": "Gan_&_Mo",
+        "url": "https://honor-of-kings.fandom.com/wiki/Gan_%26_Mo"
+      },
+      {
+        "name": "Gao",
+        "slug": "Gao",
+        "url": "https://honor-of-kings.fandom.com/wiki/Gao"
+      },
+      {
+        "name": "Gao Changgong",
+        "slug": "Gao_Changgong",
+        "url": "https://honor-of-kings.fandom.com/wiki/Gao_Changgong"
+      },
+      {
+        "name": "Garo",
+        "slug": "Garo",
+        "url": "https://honor-of-kings.fandom.com/wiki/Garo"
+      },
+      {
+        "name": "Garuda",
+        "slug": "Garuda",
+        "url": "https://honor-of-kings.fandom.com/wiki/Garuda"
+      },
+      {
+        "name": "Guan Yu",
+        "slug": "Guan_Yu",
+        "url": "https://honor-of-kings.fandom.com/wiki/Guan_Yu"
+      },
+      {
+        "name": "Guiguzi",
+        "slug": "Guiguzi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Guiguzi"
+      },
+      {
+        "name": "Han Xin",
+        "slug": "Han_Xin",
+        "url": "https://honor-of-kings.fandom.com/wiki/Han_Xin"
+      },
+      {
+        "name": "Haya",
+        "slug": "Haya",
+        "url": "https://honor-of-kings.fandom.com/wiki/Haya"
+      },
+      {
+        "name": "Heino",
+        "slug": "Heino",
+        "url": "https://honor-of-kings.fandom.com/wiki/Heino"
+      },
+      {
+        "name": "Hou Yi",
+        "slug": "Hou_Yi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Hou_Yi"
+      },
+      {
+        "name": "Huang Zhong",
+        "slug": "Huang_Zhong",
+        "url": "https://honor-of-kings.fandom.com/wiki/Huang_Zhong"
+      },
+      {
+        "name": "Jing",
+        "slug": "Jing",
+        "url": "https://honor-of-kings.fandom.com/wiki/Jing"
+      },
+      {
+        "name": "Kaizer",
+        "slug": "Kaizer",
+        "url": "https://honor-of-kings.fandom.com/wiki/Kaizer"
+      },
+      {
+        "name": "Kongming",
+        "slug": "Kongming",
+        "url": "https://honor-of-kings.fandom.com/wiki/Kongming"
+      },
+      {
+        "name": "Kui",
+        "slug": "Kui",
+        "url": "https://honor-of-kings.fandom.com/wiki/Kui"
+      },
+      {
+        "name": "Lady Sun",
+        "slug": "Lady_Sun",
+        "url": "https://honor-of-kings.fandom.com/wiki/Lady_Sun"
+      },
+      {
+        "name": "Lady Zhen",
+        "slug": "Lady_Zhen",
+        "url": "https://honor-of-kings.fandom.com/wiki/Lady_Zhen"
+      },
+      {
+        "name": "Lam",
+        "slug": "Lam",
+        "url": "https://honor-of-kings.fandom.com/wiki/Lam"
+      },
+      {
+        "name": "Lapulapu",
+        "slug": "Lapulapu",
+        "url": "https://honor-of-kings.fandom.com/wiki/Lapulapu"
+      },
+      {
+        "name": "Li Bai",
+        "slug": "Li_Bai",
+        "url": "https://honor-of-kings.fandom.com/wiki/Li_Bai"
+      },
+      {
+        "name": "Li Xin",
+        "slug": "Li_Xin",
+        "url": "https://honor-of-kings.fandom.com/wiki/Li_Xin"
+      },
+      {
+        "name": "Lian Po",
+        "slug": "Lian_Po",
+        "url": "https://honor-of-kings.fandom.com/wiki/Lian_Po"
+      },
+      {
+        "name": "Liang",
+        "slug": "Liang",
+        "url": "https://honor-of-kings.fandom.com/wiki/Liang"
+      },
+      {
+        "name": "Liu Bang",
+        "slug": "Liu_Bang",
+        "url": "https://honor-of-kings.fandom.com/wiki/Liu_Bang"
+      },
+      {
+        "name": "Liu Bei",
+        "slug": "Liu_Bei",
+        "url": "https://honor-of-kings.fandom.com/wiki/Liu_Bei"
+      },
+      {
+        "name": "Liu Shan",
+        "slug": "Liu_Shan",
+        "url": "https://honor-of-kings.fandom.com/wiki/Liu_Shan"
+      },
+      {
+        "name": "Lu Bu",
+        "slug": "Lu_Bu",
+        "url": "https://honor-of-kings.fandom.com/wiki/Lu_Bu"
+      },
+      {
+        "name": "Luara",
+        "slug": "Luara",
+        "url": "https://honor-of-kings.fandom.com/wiki/Luara"
+      },
+      {
+        "name": "Luban No.7",
+        "slug": "Luban_No.7",
+        "url": "https://honor-of-kings.fandom.com/wiki/Luban_No.7"
+      },
+      {
+        "name": "Luna",
+        "slug": "Luna",
+        "url": "https://honor-of-kings.fandom.com/wiki/Luna"
+      },
+      {
+        "name": "Mai Shiranui",
+        "slug": "Mai_Shiranui",
+        "url": "https://honor-of-kings.fandom.com/wiki/Mai_Shiranui"
+      },
+      {
+        "name": "Marco Polo",
+        "slug": "Marco_Polo",
+        "url": "https://honor-of-kings.fandom.com/wiki/Marco_Polo"
+      },
+      {
+        "name": "Master Luban",
+        "slug": "Master_Luban",
+        "url": "https://honor-of-kings.fandom.com/wiki/Master_Luban"
+      },
+      {
+        "name": "Mayene",
+        "slug": "Mayene",
+        "url": "https://honor-of-kings.fandom.com/wiki/Mayene"
+      },
+      {
+        "name": "Meng Ya",
+        "slug": "Meng_Ya",
+        "url": "https://honor-of-kings.fandom.com/wiki/Meng_Ya"
+      },
+      {
+        "name": "Menki",
+        "slug": "Menki",
+        "url": "https://honor-of-kings.fandom.com/wiki/Menki"
+      },
+      {
+        "name": "Mi Yue",
+        "slug": "Mi_Yue",
+        "url": "https://honor-of-kings.fandom.com/wiki/Mi_Yue"
+      },
+      {
+        "name": "Milady",
+        "slug": "Milady",
+        "url": "https://honor-of-kings.fandom.com/wiki/Milady"
+      },
+      {
+        "name": "Ming",
+        "slug": "Ming",
+        "url": "https://honor-of-kings.fandom.com/wiki/Ming"
+      },
+      {
+        "name": "Mozi",
+        "slug": "Mozi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Mozi"
+      },
+      {
+        "name": "Mulan",
+        "slug": "Mulan",
+        "url": "https://honor-of-kings.fandom.com/wiki/Mulan"
+      },
+      {
+        "name": "Musashi",
+        "slug": "Musashi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Musashi"
+      },
+      {
+        "name": "Nakoruru",
+        "slug": "Nakoruru",
+        "url": "https://honor-of-kings.fandom.com/wiki/Nakoruru"
+      },
+      {
+        "name": "Nezha",
+        "slug": "Nezha",
+        "url": "https://honor-of-kings.fandom.com/wiki/Nezha"
+      },
+      {
+        "name": "Nuwa",
+        "slug": "Nuwa",
+        "url": "https://honor-of-kings.fandom.com/wiki/Nuwa"
+      },
+      {
+        "name": "Pei",
+        "slug": "Pei",
+        "url": "https://honor-of-kings.fandom.com/wiki/Pei"
+      },
+      {
+        "name": "Sakeer",
+        "slug": "Sakeer",
+        "url": "https://honor-of-kings.fandom.com/wiki/Sakeer"
+      },
+      {
+        "name": "Shangguan",
+        "slug": "Shangguan",
+        "url": "https://honor-of-kings.fandom.com/wiki/Shangguan"
+      },
+      {
+        "name": "Shi",
+        "slug": "Shi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Shi"
+      },
+      {
+        "name": "Shouyue",
+        "slug": "Shouyue",
+        "url": "https://honor-of-kings.fandom.com/wiki/Shouyue"
+      },
+      {
+        "name": "Sima Yi",
+        "slug": "Sima_Yi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Sima_Yi"
+      },
+      {
+        "name": "Sun Bin",
+        "slug": "Sun_Bin",
+        "url": "https://honor-of-kings.fandom.com/wiki/Sun_Bin"
+      },
+      {
+        "name": "Sun Ce",
+        "slug": "Sun_Ce",
+        "url": "https://honor-of-kings.fandom.com/wiki/Sun_Ce"
+      },
+      {
+        "name": "The rise of Omniscient",
+        "slug": "The_rise_of_Omniscient",
+        "url": "https://honor-of-kings.fandom.com/wiki/The_rise_of_Omniscient"
+      },
+      {
+        "name": "Ukyo Tachibana",
+        "slug": "Ukyo_Tachibana",
+        "url": "https://honor-of-kings.fandom.com/wiki/Ukyo_Tachibana"
+      },
+      {
+        "name": "Umbrosa",
+        "slug": "Umbrosa",
+        "url": "https://honor-of-kings.fandom.com/wiki/Umbrosa"
+      },
+      {
+        "name": "Wang Wei",
+        "slug": "Wang_Wei",
+        "url": "https://honor-of-kings.fandom.com/wiki/Wang_Wei"
+      },
+      {
+        "name": "Wang Zhaojun",
+        "slug": "Wang_Zhaojun",
+        "url": "https://honor-of-kings.fandom.com/wiki/Wang_Zhaojun"
+      },
+      {
+        "name": "Wukong",
+        "slug": "Wukong",
+        "url": "https://honor-of-kings.fandom.com/wiki/Wukong"
+      },
+      {
+        "name": "Wuyan",
+        "slug": "Wuyan",
+        "url": "https://honor-of-kings.fandom.com/wiki/Wuyan"
+      },
+      {
+        "name": "Xiang Yu",
+        "slug": "Xiang_Yu",
+        "url": "https://honor-of-kings.fandom.com/wiki/Xiang_Yu"
+      },
+      {
+        "name": "Xiao Qiao",
+        "slug": "Xiao_Qiao",
+        "url": "https://honor-of-kings.fandom.com/wiki/Xiao_Qiao"
+      },
+      {
+        "name": "Xuance",
+        "slug": "Xuance",
+        "url": "https://honor-of-kings.fandom.com/wiki/Xuance"
+      },
+      {
+        "name": "Yang Jian",
+        "slug": "Yang_Jian",
+        "url": "https://honor-of-kings.fandom.com/wiki/Yang_Jian"
+      },
+      {
+        "name": "Yango",
+        "slug": "Yango",
+        "url": "https://honor-of-kings.fandom.com/wiki/Yango"
+      },
+      {
+        "name": "Yao",
+        "slug": "Yao",
+        "url": "https://honor-of-kings.fandom.com/wiki/Yao"
+      },
+      {
+        "name": "Yaria",
+        "slug": "Yaria",
+        "url": "https://honor-of-kings.fandom.com/wiki/Yaria"
+      },
+      {
+        "name": "Ying",
+        "slug": "Ying",
+        "url": "https://honor-of-kings.fandom.com/wiki/Ying"
+      },
+      {
+        "name": "Yixing",
+        "slug": "Yixing",
+        "url": "https://honor-of-kings.fandom.com/wiki/Yixing"
+      },
+      {
+        "name": "Yuhuan",
+        "slug": "Yuhuan",
+        "url": "https://honor-of-kings.fandom.com/wiki/Yuhuan"
+      },
+      {
+        "name": "Zhang Fei",
+        "slug": "Zhang_Fei",
+        "url": "https://honor-of-kings.fandom.com/wiki/Zhang_Fei"
+      },
+      {
+        "name": "Zhou Yu",
+        "slug": "Zhou_Yu",
+        "url": "https://honor-of-kings.fandom.com/wiki/Zhou_Yu"
+      },
+      {
+        "name": "Zhuangzi",
+        "slug": "Zhuangzi",
+        "url": "https://honor-of-kings.fandom.com/wiki/Zhuangzi"
+      },
+      {
+        "name": "Zilong",
+        "slug": "Zilong",
+        "url": "https://honor-of-kings.fandom.com/wiki/Zilong"
+      },
+      {
+        "name": "Ziya",
+        "slug": "Ziya",
+        "url": "https://honor-of-kings.fandom.com/wiki/Ziya"
+      }
+    ]
+  },
+  "details": {
+    "lam": {
+      "timestamp": 1798022523572,
+      "data": {
+        "game": "hok",
+        "name": "Lam",
+        "role": "Assassin / Fighter",
+        "lane": "Jungling",
+        "description": "Lam is a Assassin/Fighter hero in Honor of Kings.",
+        "image": "https://static.wikia.nocookie.net/honor-of-kings/images/a/a0/Lam-circle-big.png/revision/latest?cb=20250203052129",
+        "skills": [
+          {
+            "type": "Pasif",
+            "name": "Hunter",
+            "description": "Basic Attacks and skills deal extra true damage to targets with low Health",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://static.wikia.nocookie.net/honor-of-kings/images/6/6a/52800.png/revision/latest?cb=20240529142854"
+          },
+          {
+            "type": "Skill 1",
+            "name": "Wavebreaker",
+            "description": "Lam enters “Submerged” state, greatly increasing his Movement Speed for 3 seconds. When the duration ends, Lam leaps out of the water, immediately restoring 50% of this skill’s cooldown. While in Submerged state, casting the skill again will cause Lam to surface early, dealing 300 (+120% Bonus Physical Attack) Physical Damage to nearby enemies and slowing their Movement Speed by 50% for 1.5 seconds.\nPassive:\nWhile in river terrain, the Submerged state has no time limit. If an enemy hero with below 30% Health appears within 1500 range, Lam gains 450 Movement Speed.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://static.wikia.nocookie.net/honor-of-kings/images/2/28/52810.png/revision/latest?cb=20240529142856"
+          },
+          {
+            "type": "Skill 2",
+            "name": "Space Split",
+            "description": "Damages nearby enemies while gaining a mark. Basic Attacks spend marks to gain a dash and Health recovery effect. While submerged, Skill 2 has an extra dash effect.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://static.wikia.nocookie.net/honor-of-kings/images/4/4c/52820.png/revision/latest?cb=20240529142857"
+          },
+          {
+            "type": "Ultimate",
+            "name": "Death From Below",
+            "description": "Throws a dagger in the target direction, then dashes to the dagger after a short delay, dragging enemies in his path to the dagger and dealing damage to them. Submerged: Cancels the cast animation and skill delay.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://static.wikia.nocookie.net/honor-of-kings/images/d/d1/52830.png/revision/latest?cb=20240529142858"
+          }
+        ],
+        "source": "https://honor-of-kings.fandom.com/wiki/Lam"
+      }
+    },
+    "augran": {
+      "timestamp": 1798022651741,
+      "data": {
+        "game": "hok",
+        "name": "Augran",
+        "role": "Fighter",
+        "lane": "Jungling Clash Lane",
+        "description": "Augran is a Fighter hero in Honor of Kings.",
+        "image": "https://static.wikia.nocookie.net/honor-of-kings/images/3/39/Augran-big-circle.png/revision/latest?cb=20241102055117",
+        "skills": [
+          {
+            "type": "Pasif",
+            "name": "Soul Resonance",
+            "description": "Basic Attacks can connect to an enemy's soul, dealing damage continuously unless the enemy breaks free. When the connection ends, it deals a large amount of damage.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://static.wikia.nocookie.net/honor-of-kings/images/3/32/Soul_Resonance.png/revision/latest?cb=20241102055643"
+          },
+          {
+            "type": "Skill 1",
+            "name": "Path of Passing",
+            "description": "Slashes open a path to the afterlife, dealing damage to enemies hit. The path accelerates when it hits walls or the Life-Death Border, then deals extra damage. By traversing on the path, he can ignore terrain and gain Movement Speed. Hitting a wall for the first time generates an afterlife bridge, and he gains Movement Speed when crossing the bridge while enemies nearby are slowed. Using this skill again causes him to enter the Seer State.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://static.wikia.nocookie.net/honor-of-kings/images/8/83/Path_of_Passing.png/revision/latest?cb=20241102055650"
+          },
+          {
+            "type": "Skill 2",
+            "name": "Death's Precipice",
+            "description": "Deals damage and inflicts slow on enemies to the front, then generates a Life-Death Border which damages, slows, and marks enemies who touch it. His next Basic Attack additionally attacks up to 3 marked targets, dealing extra damage and recovering his Health.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://static.wikia.nocookie.net/honor-of-kings/images/9/90/Death%27s_Precipice.png/revision/latest?cb=20241102055658"
+          },
+          {
+            "type": "Ultimate",
+            "name": "Conductor of Souls",
+            "description": "Descends from the sky, damaging and knocking back nearby enemies. Hitting an enemy hero will recover his Health and summon their spirit counterpart to assist him. Enters the Seer State after, in which his Basic Attacks will kill targets with low Health instantly.",
+            "cooldown": null,
+            "cost": null,
+            "icon": "https://static.wikia.nocookie.net/honor-of-kings/images/e/ea/Conductor_of_Souls.png/revision/latest?cb=20241102055704"
+          }
+        ],
+        "source": "https://honor-of-kings.fandom.com/wiki/Augran"
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+import config from '../../config.js'
+/**
+ * @file plugins/owner/self.js
+ * @description Plugin untuk mengaktifkan mode self (hanya owner & bot)
+ */
+import { getDatabase } from '../../src/lib/vino-database.js'
+import te from '../../src/lib/vino-error.js'
+const pluginConfig = {
+    name: 'self',
+    alias: ['selfmode', 'private-mode'],
+    category: 'owner',
+    description: 'Mengaktifkan mode self (hanya owner & bot yang bisa akses)',
+    usage: '.self',
+    example: '.self',
+    isOwner: true,
+    isPremium: false,
+    isGroup: false,
+    isPrivate: false,
+    cooldown: 3,
+    energi: 0,
+    isEnabled: true
+};
+
+/**
+ * Handler untuk command self
+ */
+async function handler(m, { sock }) {
+    try {
+        const isRealOwner = validateOwner(m);
+        if (!isRealOwner) {
+            return await m.reply('🚫 *ᴀᴋsᴇs ᴅɪᴛᴏʟᴀᴋ*\n\n> Hanya owner yang bisa mengubah mode bot!');
+        }
+        const db = getDatabase();
+        if (db.setting('chatAccessMode') === 'owner') {
+            return await m.reply('ℹ️ Bot sudah dalam mode *self*');
+        }
+        config.mode = 'self';
+        db.setting('chatAccessMode', 'owner');
+        db.setting('onlyGc', false);
+        db.setting('onlyPc', false);
+        db.save();
+        
+        const responseText = `🔒 *ᴍᴏᴅᴇ sᴇʟꜰ ᴀᴋᴛɪꜰ*\n\n` +
+            `> Bot sekarang hanya merespon:\n` +
+            `> • Owner bot\n` +
+            `> • Bot sendiri (fromMe)\n\n` +
+            `_Guvinon .public untuk membuka akses_`;
+        await m.reply(responseText);
+        console.log(`[Mode] Changed to SELF by ${m.pushName} (${m.sender})`);
+    } catch (error) {
+        console.error('[Self Command Error]', error);
+        await m.reply(te(m.prefix, m.command, m.pushName));
+    }
+}
+
+/**
+ * Validasi owner dengan multiple checks
+ */
+function validateOwner(m) {
+    if (!m.isOwner) return false;
+    if (m.fromMe) return true;
+    const senderNumber = m.sender?.replace(/[^0-9]/g, '') || '';
+    const ownerNumbers = config.owner?.number || [];
+    
+    const isInOwnerList = ownerNumbers.some(owner => {
+        const cleanOwner = owner.replace(/[^0-9]/g, '');
+        return senderNumber.includes(cleanOwner) || cleanOwner.includes(senderNumber);
+    });
+    if (!isInOwnerList) return false;
+    if (!m.sender || !m.sender.includes('@')) return false;
+    return true;
+}
+
+export { pluginConfig as config, handler }

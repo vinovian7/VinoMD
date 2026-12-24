@@ -1,0 +1,51 @@
+{
+  "_comment": "Pterodactyl egg for WeixiMD",
+  "meta": {
+    "version": "PTDL_v2",
+    "update_url": null
+  },
+  "name": "WeixiMD",
+  "author": "support@vemzo.local",
+  "description": "WhatsApp fun game bot dengan balance virtual JSON.",
+  "features": [],
+  "docker_images": {
+    "Node.js 20": "ghcr.io/parkervcp/yolks:nodejs_20"
+  },
+  "file_denylist": [],
+  "startup": "npm run start:pterodactyl",
+  "config": {
+    "files": "{}",
+    "startup": "{\r\n  \"done\": \"All subsystems are fully operational\"\r\n}",
+    "logs": "{}",
+    "stop": "^C"
+  },
+  "scripts": {
+    "installation": {
+      "script": "#!/bin/bash\nset -e\ncd /mnt/server\nnpm install --legacy-peer-deps\n",
+      "container": "ghcr.io/parkervcp/yolks:nodejs_20",
+      "entrypoint": "bash"
+    }
+  },
+  "variables": [
+    {
+      "name": "LOGIN_METHOD",
+      "description": "Login melalui pairing atau QR.",
+      "env_variable": "LOGIN_METHOD",
+      "default_value": "pairing",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "required|in:pairing,qr",
+      "field_type": "text"
+    },
+    {
+      "name": "NODE_VERSION",
+      "description": "Versi Node.js.",
+      "env_variable": "NODE_VERSION",
+      "default_value": "20",
+      "user_viewable": true,
+      "user_editable": false,
+      "rules": "required|string",
+      "field_type": "text"
+    }
+  ]
+}
